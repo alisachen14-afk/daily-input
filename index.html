@@ -189,10 +189,22 @@
             <div class="note">${item.note || ""}</div>
             ${item.logicChain ? `<div class="note"><strong>逻辑链：</strong>${item.logicChain}</div>` : ""}
                     ${item.writingSentence ? `<div class="note"><strong>造句示范：</strong>${item.writingSentence}</div>` : ""}
-                    <div class="note" style="margin-top:8px;">
-                        <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;" placeholder="在这里用这个表达造句..."></textarea>
-                        <button type="button" class="ai-check-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" style="margin-top:4px;padding:3px 8px;border:1px solid #000;background:#fff;cursor:pointer;">单句 AI 批改 ↗</button>
-                    </div>
+                    ${item.category === "speaking" ? `
+                        <div class="note" style="margin-top:8px;">
+                            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                                <button type="button" class="rec-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" style="padding:3px 10px;border:1px solid #000;background:#fff;cursor:pointer;">开始录音</button>
+                                <span class="rec-status" data-id="${item.id}" style="font-size:12px;color:#555;"></span>
+                            </div>
+                            <audio class="rec-audio" data-id="${item.id}" controls style="display:none;width:100%;margin-top:6px;height:32px;"></audio>
+                            <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;margin-top:6px;" placeholder="录音时会自动转写英文（也可以手动补充修改）..."></textarea>
+                            <button type="button" class="ai-check-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" data-cat="speaking" style="margin-top:4px;padding:3px 8px;border:1px solid #000;background:#fff;cursor:pointer;">单句口语 AI 批改 ↗</button>
+                        </div>
+                    ` : `
+                        <div class="note" style="margin-top:8px;">
+                            <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;" placeholder="在这里用这个表达造句..."></textarea>
+                            <button type="button" class="ai-check-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" data-cat="writing" style="margin-top:4px;padding:3px 8px;border:1px solid #000;background:#fff;cursor:pointer;">单句写作 AI 批改 ↗</button>
+                        </div>
+                    `}
           </article>
         `;
       }).join("")
@@ -211,6 +223,10 @@ const MY_SENTENCE_KEY = "daily_input_my_sentences_v1";
         let mySentences = {};
         try { mySentences = JSON.parse(localStorage.getItem(MY_SENTENCE_KEY) || "{}"); } catch {}
 
+        let activeRecorder = null;
+        let activeRecognition = null;
+        let activeRecId = null;
+
         function saveSentences() {
             localStorage.setItem(MY_SENTENCE_KEY, JSON.stringify(mySentences));
             updateDailyCount();
@@ -218,7 +234,9 @@ const MY_SENTENCE_KEY = "daily_input_my_sentences_v1";
 
         function updateDailyCount() {
             const today = new Date().toISOString().slice(0, 10);
-            const count = Object.values(mySentences).filter(v => v.date === today && v.text && v.text.trim()).length;
+            const todayRows = Object.values(mySentences).filter(v => v.date === today && v.text && v.text.trim());
+            const writingCount = todayRows.filter(v => v.category !== "speaking").length;
+            const speakingCount = todayRows.filter(v => v.category === "speaking").length;
             let bar = document.getElementById("daily-practice-bar");
             if (!bar) {
                 bar = document.createElement("div");
@@ -226,14 +244,24 @@ const MY_SENTENCE_KEY = "daily_input_my_sentences_v1";
                 bar.style.cssText = "margin:10px 0;padding:8px 10px;border:1px solid #000;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;";
                 listEl.parentNode.insertBefore(bar, listEl);
             }
-            bar.innerHTML = `<span>今日造句进度：<strong>${count} / 10</strong></span><button type="button" id="copy-today-btn" style="padding:4px 10px;border:1px solid #000;background:#fff;cursor:pointer;">复制今日造句去 AI 批改</button>`;
-            document.getElementById("copy-today-btn").onclick = () => {
-                const rows = Object.values(mySentences).filter(v => v.date === today && v.text && v.text.trim());
-                if (!rows.length) { alert("今天还没有写造句哦"); return; }
-                const prompt = "请作为雅思写作考官，逐句批改我今天练习的造句（按语法准确性、搭配地道程度、逻辑清晰度给出修改建议和更自然的 6.5-7.5 分表达，不要用表格）：\n\n" +
-                    rows.map((r, i) => `${i + 1}. 表达：${r.term}\n   我的造句：${r.text}`).join("\n\n");
-                navigator.clipboard.writeText(prompt).then(() => alert(`已复制今日 ${rows.length} 个造句和批改指令，直接粘贴给 Gemini 即可！`));
-            };
+            bar.innerHTML = `
+                <span>写作造句：<strong>${writingCount} / 10</strong> | 口语录音：<strong>${speakingCount} / 10</strong></span>
+                <span style="display:flex;gap:6px;flex-wrap:wrap;">
+                    <button type="button" id="copy-writing-btn" style="padding:4px 10px;border:1px solid #000;background:#fff;cursor:pointer;">复制今日写作批改</button>
+                    <button type="button" id="copy-speaking-btn" style="padding:4px 10px;border:1px solid #000;background:#fff;cursor:pointer;">复制今日口语批改</button>
+                </span>
+            `;
+            document.getElementById("copy-writing-btn").onclick = () => copyBatch(todayRows.filter(v => v.category !== "speaking"), "writing");
+            document.getElementById("copy-speaking-btn").onclick = () => copyBatch(todayRows.filter(v => v.category === "speaking"), "speaking");
+        }
+
+        function copyBatch(rows, cat) {
+            if (!rows.length) { alert(cat === "speaking" ? "今天还没有口语录音转写哦" : "今天还没有写作造句哦"); return; }
+            const role = cat === "speaking"
+                ? "请作为雅思口语考官，逐条批改我今天录音练习的口语表达（按流利自然度、搭配地道程度、语法准确性给出改进建议和更自然的 6.5-7.5 分口语表达，不要用表格）："
+                : "请作为雅思写作考官，逐句批改我今天练习的造句（按语法准确性、搭配地道程度、逻辑清晰度给出修改建议和更自然的 6.5-7.5 分表达，不要用表格）：";
+            const prompt = role + "\n\n" + rows.map((r, i) => `${i + 1}. 表达：${r.term}\n   我的回答：${r.text}`).join("\n\n");
+            navigator.clipboard.writeText(prompt).then(() => alert(`已复制今日 ${rows.length} 条${cat === "speaking" ? "口语" : "写作"}练习，直接粘贴给 Gemini 即可！`));
         }
 
         listEl.addEventListener("input", e => {
@@ -243,18 +271,99 @@ const MY_SENTENCE_KEY = "daily_input_my_sentences_v1";
             mySentences[id] = {
                 text: e.target.value,
                 term: item ? item.term : "",
+                category: item ? item.category : "writing",
                 date: new Date().toISOString().slice(0, 10)
             };
             saveSentences();
         });
 
-        listEl.addEventListener("click", e => {
+        listEl.addEventListener("click", async e => {
+            if (e.target.classList.contains("rec-btn")) {
+                const btn = e.target;
+                const id = btn.dataset.id;
+                const statusEl = listEl.querySelector(`.rec-status[data-id="${id}"]`);
+                const audioEl = listEl.querySelector(`.rec-audio[data-id="${id}"]`);
+                const textEl = listEl.querySelector(`.my-sentence[data-id="${id}"]`);
+
+                if (activeRecorder && activeRecId === id) {
+                    activeRecorder.stop();
+                    if (activeRecognition) activeRecognition.stop();
+                    return;
+                }
+                if (activeRecorder) {
+                    alert("请先结束当前正在进行的录音");
+                    return;
+                }
+
+                try {
+                    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                    const chunks = [];
+                    activeRecorder = new MediaRecorder(stream);
+                    activeRecId = id;
+                    btn.textContent = "停止录音";
+                    if (statusEl) statusEl.textContent = "录音中...";
+
+                    activeRecorder.ondataavailable = ev => { if (ev.data.size > 0) chunks.push(ev.data); };
+                    activeRecorder.onstop = () => {
+                        const blob = new Blob(chunks, { type: "audio/webm" });
+                        if (audioEl) {
+                            audioEl.src = URL.createObjectURL(blob);
+                            audioEl.style.display = "block";
+                        }
+                        stream.getTracks().forEach(t => t.stop());
+                        btn.textContent = "重新录音";
+                        if (statusEl) statusEl.textContent = "已录完（可回放）";
+                        activeRecorder = null;
+                        activeRecId = null;
+                    };
+                    activeRecorder.start();
+
+                    const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+                    if (SpeechRec) {
+                        activeRecognition = new SpeechRec();
+                        activeRecognition.lang = "en-US";
+                        activeRecognition.continuous = true;
+                        activeRecognition.interimResults = true;
+                        let finalText = (textEl && textEl.value.trim()) ? textEl.value.trim() + " " : "";
+                        activeRecognition.onresult = ev => {
+                            let interim = "";
+                            for (let i = ev.resultIndex; i < ev.results.length; i++) {
+                                if (ev.results[i].isFinal) finalText += ev.results[i][0].transcript + " ";
+                                else interim += ev.results[i][0].transcript;
+                            }
+                            if (textEl) {
+                                textEl.value = (finalText + interim).trim();
+                                const item = allItems.find(x => x.id === id);
+                                mySentences[id] = {
+                                    text: textEl.value,
+                                    term: item ? item.term : "",
+                                    category: "speaking",
+                                    date: new Date().toISOString().slice(0, 10)
+                                };
+                                saveSentences();
+                            }
+                        };
+                        activeRecognition.onerror = () => {};
+                        activeRecognition.onend = () => { activeRecognition = null; };
+                        activeRecognition.start();
+                    } else if (statusEl) {
+                        statusEl.textContent = "录音中（当前浏览器不支持自动转文字，录完可手动填）";
+                    }
+                } catch {
+                    alert("无法打开麦克风，请检查浏览器麦克风权限");
+                }
+                return;
+            }
+
             if (!e.target.classList.contains("ai-check-btn")) return;
             const id = e.target.dataset.id;
             const term = e.target.dataset.term || "";
+            const cat = e.target.dataset.cat || "writing";
             const text = (mySentences[id] && mySentences[id].text || "").trim();
-            if (!text) { alert("先在输入框里写一个句子再批改哦"); return; }
-            const q = `请作为雅思写作考官批改这个句子（目标表达：${term}）。我的造句：${text}。请指出语法或搭配问题，并给出更地道的修改版本。`;
+            if (!text) { alert(cat === "speaking" ? "先录音或填写你的口语回答再批改哦" : "先在输入框里写一个句子再批改哦"); return; }
+            const q = cat === "speaking"
+                ? `请作为雅思口语考官批改这个口语回答（目标表达：${term}）。我的回答：${text}。请指出语法或搭配问题，并给出更自然地道的口语修改版本。`
+                : `请作为雅思写作考官批改这个句子（目标表达：${term}）。我的造句：${text}。请指出语法或搭配问题，并给出更地道的修改版本。`;
             window.open(`https://www.google.com/search?hl=zh-CN&q=${encodeURIComponent(q)}`, "_blank");
         });
 
