@@ -1358,5 +1358,677 @@
     "id": 168,
     "date": "2026-12-28",
     "session": "noon"
+  },
+  {
+    "term": "to clear up misunderstandings",
+    "subtitle": "澄清误解",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-05",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:25",
+    "quoteMain": "Open communication is vital <mark>to clear up misunderstandings</mark> in everyday conversations.",
+    "examples": [
+      {
+        "text": "The meeting helped to clear up any misunderstandings about the new project.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "适合雅思口语 Part 3 讨论人际交往、职场沟通时自然输出。",
+    "saved": false,
+    "id": 169,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to catch someone off guard",
+    "subtitle": "令某人措手不及",
+    "category": "speaking",
+    "source": "BBC Learning English · 2026-11-12",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/",
+    "duration": "0:32",
+    "quoteMain": "The sudden question about my future career plan <mark>caught me off guard</mark>.",
+    "examples": [
+      {
+        "text": "The news caught her completely off guard.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "适合 Part 1 或 Part 2 描述意料之外的事情或尴尬瞬间。",
+    "saved": false,
+    "id": 170,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to keep one's options open",
+    "subtitle": "保留选择余地",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-20",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:28",
+    "quoteMain": "Instead of rushing into a final decision, I prefer <mark>to keep my options open</mark>.",
+    "examples": [
+      {
+        "text": "I haven't applied for just one university; I want to keep my options open.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Part 3 探讨职业规划、教育选择或生活态度时的地道表达。",
+    "saved": false,
+    "id": 171,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to make ends meet",
+    "subtitle": "勉强维持生计",
+    "category": "speaking",
+    "source": "Freakonomics Radio · 2026-11-18",
+    "sourceCode": "NR",
+    "sourceUrl": "https://freakonomics.com/podcast/",
+    "duration": "0:40",
+    "quoteMain": "Many urban families struggle <mark>to make ends meet</mark> due to soaring housing costs.",
+    "examples": [
+      {
+        "text": "When we were first married, we had to work two jobs just to make ends meet.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "适合 Part 1 谈论城市生活压力或 Part 3 经济话题。",
+    "saved": false,
+    "id": 172,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to speak one's mind",
+    "subtitle": "直抒己见",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-25",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:30",
+    "quoteMain": "It takes courage <mark>to speak your mind</mark> in front of a large group of people.",
+    "examples": [
+      {
+        "text": "She has a reputation for always speaking her mind.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "适合 Part 2 描述性格坦率的朋友或 Part 3 探讨职场沟通文化。",
+    "saved": false,
+    "id": 173,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to lose track of time",
+    "subtitle": "忘记时间",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-02",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:22",
+    "quoteMain": "I always <mark>lose track of time</mark> whenever I get deeply immersed in reading a good book.",
+    "examples": [
+      {
+        "text": "I was so absorbed in my work that I lost track of time.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 或 Part 2 谈论爱好、阅读或休闲活动时的高频自然搭配。",
+    "saved": false,
+    "id": 174,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to beat around the bush",
+    "subtitle": "拐弯抹角",
+    "category": "speaking",
+    "source": "BBC Learning English · 2026-12-08",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/",
+    "duration": "0:27",
+    "quoteMain": "Stop <mark>beating around the bush</mark> and tell me what you really think about the proposal.",
+    "examples": [
+      {
+        "text": "Stop beating around the bush and get to the point.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "适合 Part 3 讨论不同文化背景下的沟通风格（直接 vs 含蓄）。",
+    "saved": false,
+    "id": 175,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to cost a fortune",
+    "subtitle": "代价极高、花费巨资",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-10",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:29",
+    "quoteMain": "Owning a vintage car can <mark>cost a fortune</mark> in maintenance fees.",
+    "examples": [
+      {
+        "text": "That vacation to Europe must have cost a fortune.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1/2 谈论购买昂贵物品或奢华生活方式时替代 expensive。",
+    "saved": false,
+    "id": 176,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to burn the candle at both ends",
+    "subtitle": "过度劳累、起早贪黑",
+    "category": "speaking",
+    "source": "NPR Life Kit · 2026-12-12",
+    "sourceCode": "NR",
+    "sourceUrl": "https://www.npr.org/lifekit",
+    "duration": "0:38",
+    "quoteMain": "Students often <mark>burn the candle at both ends</mark> during final exam weeks.",
+    "examples": [
+      {
+        "text": "Working and studying at the same time, she's been burning the candle at both ends.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论学习工作节奏或 Part 3 探讨现代人的生活焦虑。",
+    "saved": false,
+    "id": 177,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to feel at home",
+    "subtitle": "感到宾至如归、自在",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-14",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:24",
+    "quoteMain": "The warm hospitality of the local residents made me <mark>feel at home</mark> instantly.",
+    "examples": [
+      {
+        "text": "She quickly made me feel at home in her apartment.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Part 2 描述住宿、旅行或搬到新城市时的情感表达。",
+    "saved": false,
+    "id": 178,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to break the ice",
+    "subtitle": "打破僵局、化解尴尬",
+    "category": "speaking",
+    "source": "BBC Learning English · 2026-12-15",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/",
+    "duration": "0:26",
+    "quoteMain": "Sharing a lighthearted joke is a great way <mark>to break the ice</mark> at a meeting.",
+    "examples": [
+      {
+        "text": "Someone told a joke to break the ice.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 或 Part 3 谈论社交活动或如何与陌生人相处。",
+    "saved": false,
+    "id": 179,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to miss out on",
+    "subtitle": "错过（好机会、体验等）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-18",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:30",
+    "quoteMain": "With so many exciting workshops, I didn't want <mark>to miss out on</mark> anything.",
+    "examples": [
+      {
+        "text": "Don't miss out on our special summer offers.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1/3 探讨体验新事物或社交媒体带来的 FOMO 现象。",
+    "saved": false,
+    "id": 180,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to take things for granted",
+    "subtitle": "把……视为理所当然",
+    "category": "speaking",
+    "source": "NPR · 2026-12-20",
+    "sourceCode": "NR",
+    "sourceUrl": "https://www.npr.org/",
+    "duration": "0:33",
+    "quoteMain": "We should never <mark>take our health for granted</mark>.",
+    "examples": [
+      {
+        "text": "It's easy to take your parents for granted when you live with them.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 探讨亲情、健康或社会福利时的观点表达。",
+    "saved": false,
+    "id": 181,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to keep pace with",
+    "subtitle": "跟上……的步伐",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-24",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:28",
+    "quoteMain": "It's challenging <mark>to keep pace with</mark> rapidly evolving digital technology.",
+    "examples": [
+      {
+        "text": "Salaries have not kept pace with inflation.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 探讨科技发展、快节奏生活的高频高级搭配。",
+    "saved": false,
+    "id": 182,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to put one's best foot forward",
+    "subtitle": "全力以赴、展现最佳状态",
+    "category": "speaking",
+    "source": "BBC Learning English · 2026-12-26",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/",
+    "duration": "0:29",
+    "quoteMain": "During the job interview, it's essential <mark>to put your best foot forward</mark>.",
+    "examples": [
+      {
+        "text": "You need to put your best foot forward if you want to impress the judges.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Part 2/3 讨论面试、比赛或重要公共活动时表现自己。",
+    "saved": false,
+    "id": 183,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to exacerbate systemic vulnerabilities",
+    "subtitle": "加剧系统性脆弱",
+    "category": "writing",
+    "source": "The Economist · 2026-12-19 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/",
+    "duration": "0:45",
+    "quoteMain": "Unregulated economic shocks tend <mark>to exacerbate systemic vulnerabilities</mark> across emerging markets.",
+    "examples": [
+      {
+        "text": "The drought will severely exacerbate systemic vulnerabilities in the agricultural sector.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Task 2 宏观经济与社会治理话题的 7.5+ 黄金高分写作语料。",
+    "saved": false,
+    "id": 184,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to catalyse paradigm shifts",
+    "subtitle": "催生范式转变（根本性变革）",
+    "category": "writing",
+    "source": "The Financial Times · 2026-12-18",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/",
+    "duration": "0:40",
+    "quoteMain": "Artificial intelligence innovations continue <mark>to catalyse paradigm shifts</mark> in traditional industries.",
+    "examples": [
+      {
+        "text": "Such breakthrough discoveries helped to catalyse paradigm shifts in modern medicine.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Task 2 科技发展与社会进步类话题的高端动宾搭配。",
+    "saved": false,
+    "id": 185,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to orchestrate a coordinated response",
+    "subtitle": "统筹协调应对措施",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-17",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/",
+    "duration": "0:42",
+    "quoteMain": "Governments worldwide must <mark>orchestrate a coordinated response</mark> to combat global health crises.",
+    "examples": [
+      {
+        "text": "International agencies failed to orchestrate a coordinated response to the disaster.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 应对全球性挑战（如气候变化、传染病）的得分句式。",
+    "saved": false,
+    "id": 186,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to bear the brunt of",
+    "subtitle": "首当其冲承受（冲击/负面影响）",
+    "category": "writing",
+    "source": "The New York Times · 2026-12-16",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/",
+    "duration": "0:38",
+    "quoteMain": "Low-income communities often <mark>bear the brunt of</mark> environmental pollution and economic downturns.",
+    "examples": [
+      {
+        "text": "The civilian population has borne the brunt of the bombing.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Task 2 分析弱势群体或社会不平等现象的高频利器。",
+    "saved": false,
+    "id": 187,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to foster socioeconomic resilience",
+    "subtitle": "培育社会经济韧性",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-15",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com/",
+    "duration": "0:50",
+    "quoteMain": "Policymakers should prioritize investments that <mark>foster socioeconomic resilience</mark> in vulnerable regions.",
+    "examples": [
+      {
+        "text": "Diversifying local industries helps foster socioeconomic resilience against global shocks.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Task 2 结尾段提出建设性解决方案的高级学术表达。",
+    "saved": false,
+    "id": 188,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to undermine social cohesion",
+    "subtitle": "破坏社会凝聚力",
+    "category": "writing",
+    "source": "BBC News · 2026-12-14",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.com/news",
+    "duration": "0:35",
+    "quoteMain": "Unchecked income inequality can seriously <mark>undermine social cohesion</mark>.",
+    "examples": [
+      {
+        "text": "Misinformation on digital platforms threatens to undermine social cohesion.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 讨论贫富差距、虚假信息或族群撕裂的负面影响。",
+    "saved": false,
+    "id": 189,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to optimize resource allocation",
+    "subtitle": "优化资源配置",
+    "category": "writing",
+    "source": "The Economist · 2026-12-12 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/",
+    "duration": "0:36",
+    "quoteMain": "Digital transformation enables businesses <mark>to optimize resource allocation</mark> and reduce waste.",
+    "examples": [
+      {
+        "text": "Market competition helps to optimize resource allocation across different sectors.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Task 2 经济、商业或教育资源分配类文章的标配短语。",
+    "saved": false,
+    "id": 190,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to mitigate unforeseen risks",
+    "subtitle": "减轻/防范未预见的风险",
+    "category": "writing",
+    "source": "The Financial Times · 2026-12-11",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/",
+    "duration": "0:39",
+    "quoteMain": "Robust regulatory frameworks are necessary <mark>to mitigate unforeseen risks</mark> in financial markets.",
+    "examples": [
+      {
+        "text": "Early planning can help mitigate unforeseen risks during project execution.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Task 2 讨论政府监管、技术研发或商业策略时的论证句式。",
+    "saved": false,
+    "id": 191,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to precipitate widespread unrest",
+    "subtitle": "引发大范围动荡",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-10",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/",
+    "duration": "0:44",
+    "quoteMain": "Abrupt spikes in basic food prices could <mark>precipitate widespread unrest</mark> in urban areas.",
+    "examples": [
+      {
+        "text": "The harsh austerity measures threatened to precipitate widespread unrest.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 分析严重负面后果时的学术动宾搭配。",
+    "saved": false,
+    "id": 192,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to reconcile competing demands",
+    "subtitle": "调和相互冲突的需求",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-09",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com/",
+    "duration": "0:41",
+    "quoteMain": "Urban planners must strive <mark>to reconcile competing demands</mark> for green space and commercial development.",
+    "examples": [
+      {
+        "text": "The government faces the difficult task of reconciling competing economic and environmental demands.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Task 2 探讨城市规划、环境保护与经济发展平衡时的万能表达。",
+    "saved": false,
+    "id": 193,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to marginalize vulnerable populations",
+    "subtitle": "将弱势群体边缘化",
+    "category": "writing",
+    "source": "The New York Times · 2026-12-08",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/",
+    "duration": "0:37",
+    "quoteMain": "Rapid technological advancement risks <mark>marginalizing vulnerable populations</mark> who lack digital literacy.",
+    "examples": [
+      {
+        "text": "Outdated social policies continue to marginalize vulnerable populations.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Task 2 剖析技术鸿沟、教育不公或城市化弊端的批判性观点。",
+    "saved": false,
+    "id": 194,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to cultivate critical thinking skills",
+    "subtitle": "培养批判性思维能力",
+    "category": "writing",
+    "source": "BBC News · 2026-12-06",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.com/news",
+    "duration": "0:35",
+    "quoteMain": "Modern education systems must move beyond rote memorization <mark>to cultivate critical thinking skills</mark>.",
+    "examples": [
+      {
+        "text": "Classroom discussions are designed to cultivate critical thinking skills among students.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 教育类话题（应试教育 vs 素质教育）的必备金句。",
+    "saved": false,
+    "id": 195,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to dismantle institutional barriers",
+    "subtitle": "打破制度性壁垒",
+    "category": "writing",
+    "source": "The Economist · 2026-12-04 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/",
+    "duration": "0:43",
+    "quoteMain": "Achieving true gender equality requires concerted efforts <mark>to dismantle institutional barriers</mark>.",
+    "examples": [
+      {
+        "text": "Reformers are fighting to dismantle institutional barriers in the labor market.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Task 2 讨论消除歧视、促进就业公平或社会流动时的得分亮点。",
+    "saved": false,
+    "id": 196,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to unleash boundless potential",
+    "subtitle": "释放无限潜力",
+    "category": "writing",
+    "source": "The Financial Times · 2026-12-03",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/",
+    "duration": "0:38",
+    "quoteMain": "Providing universal access to quality education can <mark>unleash boundless potential</mark> in the younger generation.",
+    "examples": [
+      {
+        "text": "Mentorship programs help young entrepreneurs unleash their boundless potential.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "Task 2 阐述青年发展、教育投资或人才培养积极影响的范文词汇。",
+    "saved": false,
+    "id": 197,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to exacerbate generational divides",
+    "subtitle": "加剧代际鸿沟",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-01",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/",
+    "duration": "0:36",
+    "quoteMain": "Rapid adoption of digital communication tools can sometimes <mark>exacerbate generational divides</mark>.",
+    "examples": [
+      {
+        "text": "Changing cultural values often exacerbate generational divides within immigrant families.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 探讨科技对代际关系或传统文化冲击时的精准表达。",
+    "saved": false,
+    "id": 198,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to incentivize sustainable practices",
+    "subtitle": "以激励措施推动可持续做法",
+    "category": "writing",
+    "source": "The Atlantic · 2026-11-28",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com/",
+    "duration": "0:42",
+    "quoteMain": "Governments ought <mark>to incentivize sustainable practices</mark> through tax breaks and green subsidies.",
+    "examples": [
+      {
+        "text": "New policies were introduced to incentivize sustainable practices in manufacturing.",
+        "src": "Oxford Advanced Learner's Dictionary"
+      }
+    ],
+    "note": "Task 2 环保、政府干预与企业社会责任类题目的经典论点。",
+    "saved": false,
+    "id": 199,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to curtail environmental degradation",
+    "subtitle": "遏制环境退化",
+    "category": "writing",
+    "source": "The New York Times · 2026-11-26",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/",
+    "duration": "0:40",
+    "quoteMain": "Stricter carbon emission caps are vital <mark>to curtail environmental degradation</mark>.",
+    "examples": [
+      {
+        "text": "Immediate global cooperation is required to curtail environmental degradation.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 环境保护类大作文的极佳替换高级短语。",
+    "saved": false,
+    "id": 200,
+    "date": "2026-12-28",
+    "session": "noon"
   }
 ]
