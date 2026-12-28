@@ -170,9 +170,10 @@
                 ${isSaved ? "已收藏" : "收藏"}
               </button>
             </div>
-            <div class="meta">
-              ${item.date || ""} · ${item.session || ""} · ${item.category || ""} · ${item.source || ""}
-            </div>
+           <div class="meta">
+           ${item.date || ""} · ${item.session || ""} · ${item.category || ""} · ${item.source || ""}
+           ${item.sourceUrl ? ` · <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">查看原句 ↗</a>` : ""}
+         </div>
             <div class="quote">${item.quoteMain || ""}</div>
             ${ex}
             <div class="note">${item.note || ""}</div>
