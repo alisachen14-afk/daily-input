@@ -4,6 +4,26 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
+import xml.etree.ElementTree as ET
+
+def fetch_bbc_6min_episodes(limit=15):
+    rss_url = "https://podcasts.files.bbci.co.uk/p02pc9tn.rss"
+    try:
+        r = requests.get(rss_url, timeout=20)
+        r.raise_for_status()
+        root = ET.fromstring(r.content)
+        episodes = []
+        for item in root.findall("./channel/item")[:limit]:
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            pub_date = (item.findtext("pubDate") or "").strip()[:16]
+            desc = (item.findtext("description") or "").strip()[:180]
+            if title and link:
+                episodes.append(f"- 期名: {title} | 日期: {pub_date} | 链接: {link} | 简介: {desc}")
+        return "\n".join(episodes)
+    except Exception as e:
+        print("抓取 BBC RSS 失败，将使用默认模式:", e)
+        return ""
 
 DATA_FILE = Path("data.json")
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -38,6 +58,7 @@ existing_terms = [item.get("term", "") for item in existing]
 recent_avoid = ", ".join(existing_terms[-120:])
 next_id = max([int(item.get("id", 0)) for item in existing], default=100) + 1
 
+bbc_list = fetch_bbc_6min_episodes(15)
 prompt = f"""
 请你作为资深雅思教研编辑，为 {today_str} 的 {session} 时段生成 34 条高质量英文表达与句式：
 - 17 条 category 为 "speaking"（适合雅思口语 Part 1-3 自然输出）
@@ -49,9 +70,11 @@ prompt = f"""
    - term: 核心英文表达或短语
    - subtitle: 简洁中文释义
    - category: "speaking" 或 "writing"
-   - source: 必须明确标注**具体刊物名称 + 期数/发布日期/期号**（例如 "The Economist · 2026-12-19 期" 或 "BBC 6 Minute English · 2026-11-12"）
+   - source: 必须包含**具体刊物/节目名称 + 期名/日期**（如为 BBC 6 Minute English，格式为 "BBC 6 Minute English · 《期名》"）
    - sourceCode: 2位大写字母缩写（如 BB、TE、TG、NY、FT、NR）
-   - sourceUrl: 该刊物对应文章/单集的超链接 URL（请务必输出真实有效的完整 https:// 链接；若无法确定单篇精确 URL，可提供该刊物官方栏目或站内检索该表达/主题的真实 https:// 链接）
+   - sourceUrl: 如为 BBC 6 Minute English，必须原样使用下方真实节目列表中对应的单期链接（不要只填主站）；其他刊物若无单篇精确 URL 可留空
+   - 对于来自 BBC 6 Minute English 的表达，必须从以下真实节目列表中挑选并原样填入对应的期名和链接：
+{bbc_list}
    - duration: 如 "0:30"
    - quoteMain: 含 <mark>...</mark> 高亮核心表达的英文原句
    - examples: 数组，必须包含 1 条**权威词典**（Oxford / Cambridge / Collins / Longman / Merriam-Webster）针对该表达或其核心词汇的例句，格式为 {{"text": "...", "src": "Cambridge Dictionary"}}
