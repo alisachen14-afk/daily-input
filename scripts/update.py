@@ -138,7 +138,12 @@ if resp is None:
 raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
 raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
 raw_text = re.sub(r"\s*```$", "", raw_text)
-
+raw_text = raw_text.strip()
+if raw_text.startswith("```"):
+    raw_text = raw_text.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+if not raw_text:
+    raise ValueError("模型返回了空内容")
+print("模型返回开头预览:", raw_text[:200])
 new_items = json.loads(raw_text)
 if not isinstance(new_items, list):
     raise ValueError("模型返回的不是 JSON 数组。")
