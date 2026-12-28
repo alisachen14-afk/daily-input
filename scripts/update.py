@@ -100,6 +100,8 @@ prompt = f"""
       {{"text": "例句 3（外媒或雅思高分语境）", "src": "The Economist"}}
     ],
   "note": "Part 2 讲述行程小意外却带来惊喜时的经典收尾习语。",
+  "logicChain": "原因/背景 → 中间机制 → 最终结果（话题：教育/科技/环保等）",
+    "writingSentence": "一句把该表达自然嵌进上述逻辑链的雅思写作完整示范句。",
   "saved": false
 }}
 """
