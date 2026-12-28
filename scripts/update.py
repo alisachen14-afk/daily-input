@@ -83,8 +83,17 @@ print("当前 Key 支持的模型有:", available_models)
 if not available_models:
     raise RuntimeError("该 API Key 没有返回任何支持 generateContent 的模型。")
 
-# 优先挑选带 flash 的模型，否则用第一个可用模型
-chosen_model = next((m for m in available_models if "flash" in m.lower()), available_models[0])
+# 过滤掉语音、TTS、画图、转录等非纯文本生成模型
+exclude_words = ("tts", "audio", "image", "imagen", "veo", "transcribe", "computer-use", "embedding", "antigravity")
+text_models = [m for m in available_models if not any(w in m.lower() for w in exclude_words)]
+if not text_models:
+    raise RuntimeError(f"没有找到可用的文本生成模型，完整列表为: {available_models}")
+
+# 优先选带 gemini 和 flash 的文本模型，其次任意 gemini 文本模型，否则第一个文本模型
+chosen_model = next(
+    (m for m in text_models if "gemini" in m.lower() and "flash" in m.lower()),
+    next((m for m in text_models if "gemini" in m.lower()), text_models[0])
+)
 print("本次自动选用的模型:", chosen_model)
 
 # 2. 调用选中的模型生成内容
