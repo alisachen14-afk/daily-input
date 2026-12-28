@@ -2681,5 +2681,719 @@
     "id": 231,
     "date": "2026-12-28",
     "session": "evening"
+  },
+  {
+    "term": "be in two minds",
+    "subtitle": "犹豫不决",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-05",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:45",
+    "quoteMain": "I’m <mark>in two minds</mark> about whether to live in a big city or a small town.",
+    "examples": [
+      {
+        "text": "I was in two minds about whether to go with him.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 描述个人偏好或 Part 3 讨论复杂选择时的地道表达。",
+    "saved": false,
+    "id": 232,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "get the hang of",
+    "subtitle": "掌握...的窍门",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-10-12",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:30",
+    "quoteMain": "It's a bit tricky at first, but you'll soon <mark>get the hang of</mark> it.",
+    "examples": [
+      {
+        "text": "I'm starting to get the hang of this game.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述学习新技能或使用新科技产品的经历。",
+    "saved": false,
+    "id": 233,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "hit the nail on the head",
+    "subtitle": "一针见血",
+    "category": "speaking",
+    "source": "NPR News · 2026-11-20",
+    "sourceCode": "NR",
+    "sourceUrl": "https://www.npr.org/sections/news/",
+    "duration": "0:40",
+    "quoteMain": "You <mark>hit the nail on the head</mark> when you said this city needs better transport.",
+    "examples": [
+      {
+        "text": "I think Mick hit the nail on the head when he said that what's lacking in this company is a feeling of confidence.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 赞同考官观点或引用他人精辟见解时的极佳习语。",
+    "saved": false,
+    "id": 234,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "take it with a grain of salt",
+    "subtitle": "持保留态度",
+    "category": "speaking",
+    "source": "Freakonomics Radio · Ep. 724",
+    "sourceCode": "NR",
+    "sourceUrl": "https://freakonomics.com/series/freakonomics-radio/",
+    "duration": "1:00",
+    "quoteMain": "You have to <mark>take these statistics with a grain of salt</mark> because the sample size is small.",
+    "examples": [
+      {
+        "text": "You have to take everything she says with a grain of salt, because she tends to exaggerate.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Part 3 讨论社交媒体信息可靠性或新闻真实性时的万能句式。",
+    "saved": false,
+    "id": 235,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "go the extra mile",
+    "subtitle": "加倍努力",
+    "category": "speaking",
+    "source": "The New York Times · 2026-12-01",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/learning",
+    "duration": "0:35",
+    "quoteMain": "To succeed in this competitive market, you need to <mark>go the extra mile</mark>.",
+    "examples": [
+      {
+        "text": "He's always willing to go the extra mile to help his friends.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述敬业的人或描述自己为了目标付出额外努力的场景。",
+    "saved": false,
+    "id": 236,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "keep your chin up",
+    "subtitle": "别灰心；振作起来",
+    "category": "speaking",
+    "source": "BBC News · 2026-11-15",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.com/news",
+    "duration": "0:25",
+    "quoteMain": "It’s been a tough year, but we’re trying to <mark>keep our chins up</mark>.",
+    "examples": [
+      {
+        "text": "Keep your chin up! Things will get better soon.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 2 描述一次困难的经历或 Part 1 谈论如何面对压力。",
+    "saved": false,
+    "id": 237,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "out of your depth",
+    "subtitle": "能力不及；力不从心",
+    "category": "speaking",
+    "source": "The Atlantic · 2026-10-22",
+    "sourceCode": "AT",
+    "sourceUrl": "https://www.theatlantic.com/education/",
+    "duration": "0:50",
+    "quoteMain": "I felt a bit <mark>out of my depth</mark> when they started discussing advanced physics.",
+    "examples": [
+      {
+        "text": "I was out of my depth in the advanced class, so I moved to the intermediate one.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述挑战或 Part 1 谈论不擅长的学科/领域。",
+    "saved": false,
+    "id": 238,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "play it by ear",
+    "subtitle": "见机行事；随兴所至",
+    "category": "speaking",
+    "source": "NPR · Life Kit · 2026-12-05",
+    "sourceCode": "NR",
+    "sourceUrl": "https://www.npr.org/lifekit",
+    "duration": "0:40",
+    "quoteMain": "We don't have a fixed itinerary; we'll just <mark>play it by ear</mark>.",
+    "examples": [
+      {
+        "text": "We can't make a decision yet. Let's just play it by ear.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Part 1 & 2 描述旅行计划或周末安排，体现生活化的口语风格。",
+    "saved": false,
+    "id": 239,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "call it a day",
+    "subtitle": "收工；到此为止",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-09-30",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/",
+    "duration": "0:30",
+    "quoteMain": "We've been working for ten hours; let's <mark>call it a day</mark>.",
+    "examples": [
+      {
+        "text": "I'm getting a bit tired now - let's call it a day.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述繁忙的一天或 Part 1 谈论工作习惯。",
+    "saved": false,
+    "id": 240,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "lose your touch",
+    "subtitle": "水准下降；不再擅长",
+    "category": "speaking",
+    "source": "The New York Times · 2026-11-18",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/style",
+    "duration": "0:45",
+    "quoteMain": "He used to be a great cook, but it seems he's <mark>losing his touch</mark>.",
+    "examples": [
+      {
+        "text": "It's good to see that you haven't lost your touch.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 2 描述某人的技能或 Part 1 谈论自己的爱好变化。",
+    "saved": false,
+    "id": 241,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "sit on the fence",
+    "subtitle": "观望；迟疑不决",
+    "category": "speaking",
+    "source": "The Guardian · 2026-12-10",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/politics",
+    "duration": "0:55",
+    "quoteMain": "You can't <mark>sit on the fence</mark> forever; you need to choose a side.",
+    "examples": [
+      {
+        "text": "He tends to sit on the fence at meetings.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论争议性话题时，描述大众或政府犹豫的态度。",
+    "saved": false,
+    "id": 242,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "wrap your head around",
+    "subtitle": "理解（复杂事物）",
+    "category": "speaking",
+    "source": "NPR · Science Friday · 2026-11-28",
+    "sourceCode": "NR",
+    "sourceUrl": "https://www.npr.org/podcasts/445676442/science-friday",
+    "duration": "1:00",
+    "quoteMain": "It’s hard to <mark>wrap your head around</mark> the scale of the universe.",
+    "examples": [
+      {
+        "text": "I just couldn't wrap my head around what had happened.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Part 1 & 2 描述学习复杂学科或听到令人惊讶的消息。",
+    "saved": false,
+    "id": 243,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "cut a long story short",
+    "subtitle": "长话短说",
+    "category": "speaking",
+    "source": "BBC · The English We Speak · 2026-10-08",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak",
+    "duration": "0:20",
+    "quoteMain": "Anyway, to <mark>cut a long story short</mark>, we missed the flight.",
+    "examples": [
+      {
+        "text": "To cut a long story short, we didn't get the house.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 讲故事时的必备衔接语，用于跳过细节进入高潮或结局。",
+    "saved": false,
+    "id": 244,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "on the same page",
+    "subtitle": "达成共识；想法一致",
+    "category": "speaking",
+    "source": "Financial Times · 2026-12-15",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/management",
+    "duration": "0:40",
+    "quoteMain": "We need to make sure everyone is <mark>on the same page</mark> before we start.",
+    "examples": [
+      {
+        "text": "The meeting was to ensure that we were all on the same page.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论团队合作、国际协作或家庭决策时的常用语。",
+    "saved": false,
+    "id": 245,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "think outside the box",
+    "subtitle": "打破常规；有创意",
+    "category": "speaking",
+    "source": "The Economist · 2026-11-21",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/business",
+    "duration": "0:50",
+    "quoteMain": "To solve this crisis, we need to <mark>think outside the box</mark>.",
+    "examples": [
+      {
+        "text": "You won't come up with good ideas unless you think outside the box.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论教育、创新或解决社会问题时的常用表达。",
+    "saved": false,
+    "id": 246,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "get a head start",
+    "subtitle": "占得先机",
+    "category": "speaking",
+    "source": "The New York Times · 2026-12-12",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/education",
+    "duration": "0:35",
+    "quoteMain": "Learning a second language early helps children <mark>get a head start</mark>.",
+    "examples": [
+      {
+        "text": "You can get a head start on your revision by reading these books now.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论学习习惯，或 Part 3 讨论早教的利弊。",
+    "saved": false,
+    "id": 247,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "keep an eye out for",
+    "subtitle": "留意；关注",
+    "category": "speaking",
+    "source": "BBC News · 2026-11-29",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.com/news/technology",
+    "duration": "0:30",
+    "quoteMain": "You should <mark>keep an eye out for</mark> any new job openings.",
+    "examples": [
+      {
+        "text": "Keep an eye out for the signpost.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论购物或找工作，Part 2 描述寻找某个特定目标的经历。",
+    "saved": false,
+    "id": 248,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be contingent upon",
+    "subtitle": "取决于；以...为前提",
+    "category": "writing",
+    "source": "The Economist · 2026-12-19 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/finance-and-economics",
+    "duration": "1:00",
+    "quoteMain": "The success of the policy is <mark>contingent upon</mark> public cooperation.",
+    "examples": [
+      {
+        "text": "Outdoor activities are, as ever, contingent on the weather.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于取代 'depend on'，增加论述的逻辑严密性与学术性。",
+    "saved": false,
+    "id": 249,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "exert a deleterious effect on",
+    "subtitle": "对...产生有害影响",
+    "category": "writing",
+    "source": "The New York Times · 2026-12-08",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/science",
+    "duration": "1:05",
+    "quoteMain": "Excessive screen time may <mark>exert a deleterious effect on</mark> adolescent mental health.",
+    "examples": [
+      {
+        "text": "The deleterious effects of smoking are well documented.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "替代 'have a bad influence on'，是写作 7.5+ 的高阶词汇。",
+    "saved": false,
+    "id": 250,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be in stark contrast to",
+    "subtitle": "与...形成鲜明对比",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-20",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/world",
+    "duration": "0:55",
+    "quoteMain": "The rapid growth in urban areas stands <mark>in stark contrast to</mark> the stagnation of rural economies.",
+    "examples": [
+      {
+        "text": "The luxurious lifestyle of the rich is in stark contrast to the poverty of the slums.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于 Task 2 对比段落，增强对比的力度和修辞效果。",
+    "saved": false,
+    "id": 251,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "lend credence to",
+    "subtitle": "使...更可信",
+    "category": "writing",
+    "source": "The Atlantic · 2026-11-30",
+    "sourceCode": "AT",
+    "sourceUrl": "https://www.theatlantic.com/ideas/",
+    "duration": "1:10",
+    "quoteMain": "Recent scientific discoveries <mark>lend credence to</mark> the theory of climate cycles.",
+    "examples": [
+      {
+        "text": "Historical evidence lends credence to his claims.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "用于引证论据，提升论点说服力。",
+    "saved": false,
+    "id": 252,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "delineate",
+    "subtitle": "勾勒；详细阐述",
+    "category": "writing",
+    "source": "The Economist · 2026-12-05 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/books-and-arts",
+    "duration": "1:00",
+    "quoteMain": "The report fails to clearly <mark>delineate</mark> the responsibilities of each department.",
+    "examples": [
+      {
+        "text": "The boundary of the park is clearly delineated by a high fence.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于开头段或主体段，表示“明确区分”或“详细描述”。",
+    "saved": false,
+    "id": 253,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be a precursor to",
+    "subtitle": "是...的前兆/先驱",
+    "category": "writing",
+    "source": "The New York Times · 2026-11-25",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/technology",
+    "duration": "1:00",
+    "quoteMain": "Economic instability is often <mark>a precursor to</mark> social unrest.",
+    "examples": [
+      {
+        "text": "Sulphur dioxide is a precursor to acid rain.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于分析因果关系，取代简单的 'lead to'。",
+    "saved": false,
+    "id": 254,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "engender a sense of",
+    "subtitle": "产生一种...的感觉",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-02",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/society",
+    "duration": "0:50",
+    "quoteMain": "Community projects can <mark>engender a sense of</mark> belonging among residents.",
+    "examples": [
+      {
+        "text": "The vice-president's speech did not engender much confidence.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于讨论社会、教育或心理话题，增加表达的优雅度。",
+    "saved": false,
+    "id": 255,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be commensurate with",
+    "subtitle": "与...相称/成比例",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-15",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/work-careers",
+    "duration": "0:45",
+    "quoteMain": "Salary should <mark>be commensurate with</mark> experience and qualifications.",
+    "examples": [
+      {
+        "text": "A punishment that is commensurate with the offence.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "在讨论就业、法律或资源分配时，这是一个非常正式的表达。",
+    "saved": false,
+    "id": 256,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "obviate the need for",
+    "subtitle": "消除...的必要性",
+    "category": "writing",
+    "source": "The Economist · 2026-10-24 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/science-and-technology",
+    "duration": "1:15",
+    "quoteMain": "New automation technologies may <mark>obviate the need for</mark> manual labor in factories.",
+    "examples": [
+      {
+        "text": "A peaceful solution would obviate the need for sending a UN force.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于论述科技进步或政策改进带来的正面变化。",
+    "saved": false,
+    "id": 257,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be diametrically opposed to",
+    "subtitle": "截然相反",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-14",
+    "sourceCode": "AT",
+    "sourceUrl": "https://www.theatlantic.com/politics/",
+    "duration": "1:00",
+    "quoteMain": "His views on education are <mark>diametrically opposed to</mark> mine.",
+    "examples": [
+      {
+        "text": "The two theories are diametrically opposed.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于 Task 2 讨论双方观点的题目，强调立场的完全对立。",
+    "saved": false,
+    "id": 258,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "yield tangible results",
+    "subtitle": "取得实质性成果",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-05",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/global-economy",
+    "duration": "0:50",
+    "quoteMain": "Government investments in green energy are finally starting to <mark>yield tangible results</mark>.",
+    "examples": [
+      {
+        "text": "We cannot predict whether these talks will yield any tangible results.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于结论段或主体段，评估政策或措施的有效性。",
+    "saved": false,
+    "id": 259,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "bolster the argument that",
+    "subtitle": "支持...的论点",
+    "category": "writing",
+    "source": "The Economist · 2026-11-07 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/international",
+    "duration": "1:10",
+    "quoteMain": "Evidence from recent studies <mark>bolsters the argument that</mark> remote work increases productivity.",
+    "examples": [
+      {
+        "text": "More money is needed to bolster the industry.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于加强论证，替代 'support the idea'。",
+    "saved": false,
+    "id": 260,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be a cornerstone of",
+    "subtitle": "是...的基石/核心",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-18",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/commentisfree",
+    "duration": "1:00",
+    "quoteMain": "Freedom of speech is <mark>a cornerstone of</mark> any democratic society.",
+    "examples": [
+      {
+        "text": "In most countries, the family unit is still the cornerstone of society.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于强调某事物在社会、经济或教育体系中的重要性。",
+    "saved": false,
+    "id": 261,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "perpetuate a cycle of",
+    "subtitle": "使...恶性循环持续下去",
+    "category": "writing",
+    "source": "The New York Times · 2026-11-12",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/opinion",
+    "duration": "1:05",
+    "quoteMain": "Poor educational facilities only serve to <mark>perpetuate a cycle of</mark> poverty.",
+    "examples": [
+      {
+        "text": "Increasing the supply of weapons will only perpetuate the violence.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于讨论贫困、暴力或社会不公等负面现象。",
+    "saved": false,
+    "id": 262,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "manifest itself in",
+    "subtitle": "表现在...方面",
+    "category": "writing",
+    "source": "The Economist · 2026-12-01 期",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com/culture",
+    "duration": "0:55",
+    "quoteMain": "The discontent of the youth <mark>manifests itself in</mark> frequent protests.",
+    "examples": [
+      {
+        "text": "The illness first manifested itself as/in a severe headache.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于描述抽象问题如何通过具体的行为或现象体现出来。",
+    "saved": false,
+    "id": 263,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "be synonymous with",
+    "subtitle": "等同于；与...密不可分",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-28",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com/companies",
+    "duration": "0:45",
+    "quoteMain": "In many cultures, success is <mark>synonymous with</mark> financial wealth.",
+    "examples": [
+      {
+        "text": "Nixon's name has become synonymous with political scandal.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于定义概念或批判某种普遍认知。",
+    "saved": false,
+    "id": 264,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "exert a stabilizing influence",
+    "subtitle": "发挥稳定作用",
+    "category": "writing",
+    "source": "The New York Times · 2026-12-22",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/world",
+    "duration": "1:00",
+    "quoteMain": "International organizations can <mark>exert a stabilizing influence</mark> on global markets.",
+    "examples": [
+      {
+        "text": "The presence of the police exerted a stabilizing influence on the crowd.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "常用于讨论政府职能、法律或国际关系的作用。",
+    "saved": false,
+    "id": 265,
+    "date": "2026-12-28",
+    "session": "evening"
   }
 ]
