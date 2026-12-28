@@ -170,10 +170,19 @@
                 ${isSaved ? "已收藏" : "收藏"}
               </button>
             </div>
-           <div class="meta">
-           ${item.date || ""} · ${item.session || ""} · ${item.category || ""} · ${item.source || ""}
-           ${item.sourceUrl ? ` · <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">查看原句 ↗</a>` : ""}
-         </div>
+          <div class="meta">
+              ${item.date || ""} · ${item.session || ""} · ${item.category || ""} · ${item.source || ""}
+              ${(() => {
+                const q = encodeURIComponent(item.term || "");
+                const dictUrl = `https://dictionary.cambridge.org/dictionary/english/${q}`;
+                const aiUrl = `https://www.google.com/search?udm=50&q=${q}`;
+                const hasArticle = item.sourceUrl && /^https?:\/\/.+/.test(item.sourceUrl) && item.sourceUrl.split('/').length > 4;
+                if (hasArticle) {
+                  return ` · <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">查看原句 ↗</a>`;
+                }
+                return ` · <a href="${aiUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">Google AI 解释 ↗</a> · <a href="${dictUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">剑桥词典 ↗</a>`;
+              })()}
+            </div>
             <div class="quote">${item.quoteMain || ""}</div>
             ${ex}
             <div class="note">${item.note || ""}</div>
