@@ -96,8 +96,7 @@ chosen_model = next(
 )
 print("本次自动选用的模型:", chosen_model)
 
-# 2. 调用选中的模型生成内容
-url = f"https://generativelanguage.googleapis.com/v1beta/{chosen_model}:generateContent?key={API_KEY}"
+# 2. 按顺序尝试可用的文本模型，遇到 503/429 自动切换下一个
 payload = {
     "contents": [{"parts": [{"text": prompt}]}],
     "generationConfig": {
@@ -106,10 +105,19 @@ payload = {
     }
 }
 
-resp = requests.post(url, json=payload, timeout=120)
-if resp.status_code != 200:
-    print("接口报错详情:", resp.status_code, resp.text)
-    resp.raise_for_status()
+resp = None
+for model in text_models:
+    url = f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
+    print(f"正在尝试模型: {model}")
+    r = requests.post(url, json=payload, timeout=120)
+    if r.status_code == 200:
+        resp = r
+        print(f"模型 {model} 调用成功！")
+        break
+    print(f"模型 {model} 失败 ({r.status_code}): {r.text[:200]}")
+
+if resp is None:
+    raise RuntimeError("所有可用文本模型都暂时不可用或报错，请稍后重试。")
 
 raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
 raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
