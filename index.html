@@ -176,7 +176,7 @@
                 const q = encodeURIComponent(item.term || "");
                 const cleanTerm = (item.term || "").replace(/^to\s+/i, "").trim().toLowerCase();
                 const dictUrl = `https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q=${encodeURIComponent(cleanTerm)}`;
-                const aiUrl = `https://www.google.com/search?hl=zh-CN&q=${encodeURIComponent(rawTerm + " 意思 语感 用法 例句")}`;
+                const aiUrl = `https://www.google.com/search?hl=zh-CN&q=${encodeURIComponent((item.term || "") + " 意思 语感 用法 例句")}`;
                 const hasArticle = item.sourceUrl && /^https?:\/\/.+/.test(item.sourceUrl) && item.sourceUrl.split('/').length > 4;
                 if (hasArticle) {
                   return ` · <a href="${item.sourceUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">查看原句 ↗</a>`;
