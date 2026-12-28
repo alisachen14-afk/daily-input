@@ -5,138 +5,193 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daily Input · Auto-Synced IELTS Archive</title>
   <style>
-    :root {
-      --bg-page: #F9F7F2;
-      --bg-sidebar: #F2EFE8;
-      --bg-surface: #FFFFFF;
-      --bg-soft: #EFECE5;
-      --bg-quote: #F7F3EC;
-      --border: #E2DCD0;
-      --border-strong: #D2C9B8;
-      --text-primary: #2B2825;
-      --text-secondary: #6B655B;
-      --text-muted: #968F82;
-      --accent: #B35A33;
-      --accent-hover: #964927;
-      --accent-soft: #F3E8E1;
-      --accent-badge: #EEDAD0;
-      --sage: #6B7C82;
-      --sage-soft: #EBF0F0;
-      --shadow-card: 0 8px 28px rgba(43, 40, 37, 0.045);
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-sm: 10px;
-    }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-primary);
-      line-height: 1.65;
-      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #FFFFFF;
+      color: #111111;
+      font-size: 14px;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid #111111;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    header h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+    .status { font-size: 12px; color: #444444; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+      align-items: center;
+    }
+    button, select, input {
+      font-size: 13px;
+      padding: 6px 10px;
+      border: 1px solid #111111;
+      background: #FFFFFF;
+      color: #111111;
+      cursor: pointer;
+    }
+    input[type="search"] { cursor: text; min-width: 180px; flex: 1; }
+    button.active { background: #111111; color: #FFFFFF; }
+    .card {
+      border: 1px solid #111111;
+      padding: 16px;
+      margin-bottom: 14px;
+      background: #FFFFFF;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .term { font-size: 17px; font-weight: 700; }
+    .subtitle { font-size: 13px; color: #333333; margin-left: 8px; font-weight: 400; }
+    .meta { font-size: 12px; color: #555555; margin-bottom: 8px; }
+    .quote { font-size: 14px; margin-bottom: 8px; padding-left: 10px; border-left: 2px solid #111111; }
+    .quote mark { background: none; font-weight: 700; text-decoration: underline; }
+    .example { font-size: 13px; color: #333333; margin-bottom: 6px; font-style: italic; }
+    .note { font-size: 13px; color: #222222; }
+    .empty { padding: 40px 0; text-align: center; color: #555555; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Daily Input · IELTS Archive</h1>
+        <div class="status" id="status">正在同步 data.json...</div>
+      </div>
+      <button id="refreshBtn" type="button">刷新同步</button>
+    </header>
+
+    <div class="controls">
+      <select id="dateFilter"><option value="all">全部日期</option></select>
+      <select id="catFilter">
+        <option value="all">全部分类</option>
+        <option value="speaking">Speaking</option>
+        <option value="writing">Writing</option>
+      </select>
+      <button id="savedOnlyBtn" type="button">仅看收藏</button>
+      <input id="searchInput" type="search" placeholder="搜索表达、释义或例句..." />
+    </div>
+
+    <main id="list"><div class="empty">加载中...</div></main>
+  </div>
+
+  <script>
+    let allItems = [];
+    let savedIds = new Set(JSON.parse(localStorage.getItem("daily_input_saved") || "[]"));
+    let savedOnly = false;
+
+    const statusEl = document.getElementById("status");
+    const listEl = document.getElementById("list");
+    const dateFilter = document.getElementById("dateFilter");
+    const catFilter = document.getElementById("catFilter");
+    const searchInput = document.getElementById("searchInput");
+    const savedOnlyBtn = document.getElementById("savedOnlyBtn");
+
+    async function loadData() {
+      statusEl.textContent = "正在同步 data.json...";
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        allItems = await res.json();
+        populateDates();
+        statusEl.textContent = `已同步 ${allItems.length} 条表达`;
+        render();
+      } catch (err) {
+        statusEl.textContent = `同步失败：${err.message}`;
+        listEl.innerHTML = `<div class="empty">无法读取 data.json，请确认 GitHub Pages 已完成部署后刷新。</div>`;
+      }
     }
 
-    .app { display: grid; grid-template-columns: 276px 1fr; min-height: 100vh; }
-    .sidebar {
-      background-color: var(--bg-sidebar);
-      border-right: 1px solid var(--border);
-      padding: 24px 18px 20px;
-      display: flex; flex-direction: column; gap: 18px;
-      position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    function populateDates() {
+      const current = dateFilter.value;
+      const dates = [...new Set(allItems.map(x => x.date).filter(Boolean))].sort().reverse();
+      dateFilter.innerHTML = `<option value="all">全部日期</option>` +
+        dates.map(d => `<option value="${d}">${d}</option>`).join("");
+      if (dates.includes(current)) dateFilter.value = current;
     }
-    .brand { display: flex; align-items: center; gap: 10px; padding: 0 4px; }
-    .brand-icon {
-      width: 30px; height: 30px; border-radius: 50%;
-      background-color: var(--accent-soft); border: 1px solid var(--accent-badge);
-      color: var(--accent); display: flex; align-items: center; justify-content: center;
-      font-size: 16px; font-weight: 700; font-family: Georgia, serif;
+
+    function toggleSave(id) {
+      if (savedIds.has(id)) savedIds.delete(id);
+      else savedIds.add(id);
+      localStorage.setItem("daily_input_saved", JSON.stringify([...savedIds]));
+      render();
     }
-    .brand-title { font-family: Georgia, serif; font-size: 19px; font-weight: 700; }
 
-    .search-box { position: relative; }
-    .search-box input {
-      width: 100%; padding: 9px 14px 9px 34px; border-radius: 999px;
-      border: 1px solid var(--border); background-color: var(--bg-surface);
-      color: var(--text-primary); font-size: 13px; outline: none;
+    function render() {
+      const d = dateFilter.value;
+      const c = catFilter.value;
+      const q = searchInput.value.trim().toLowerCase();
+
+      const filtered = allItems.filter(item => {
+        if (d !== "all" && item.date !== d) return false;
+        if (c !== "all" && item.category !== c) return false;
+        if (savedOnly && !savedIds.has(item.id)) return false;
+        if (q) {
+          const hay = `${item.term} ${item.subtitle} ${item.quoteMain} ${item.note} ${item.source}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).reverse();
+
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="empty">当前筛选条件下暂无内容。</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(item => {
+        const isSaved = savedIds.has(item.id);
+        const ex = (item.examples && item.examples[0])
+          ? `<div class="example">${item.examples[0].text} (${item.examples[0].src || ""})</div>`
+          : "";
+        return `
+          <article class="card">
+            <div class="card-header">
+              <div>
+                <span class="term">${item.term || ""}</span>
+                <span class="subtitle">${item.subtitle || ""}</span>
+              </div>
+              <button type="button" class="${isSaved ? "active" : ""}" onclick="toggleSave(${item.id})">
+                ${isSaved ? "已收藏" : "收藏"}
+              </button>
+            </div>
+            <div class="meta">
+              ${item.date || ""} · ${item.session || ""} · ${item.category || ""} · ${item.source || ""}
+            </div>
+            <div class="quote">${item.quoteMain || ""}</div>
+            ${ex}
+            <div class="note">${item.note || ""}</div>
+          </article>
+        `;
+      }).join("");
     }
-    .search-box input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-    .search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 14px; }
 
-    .nav-section { display: flex; flex-direction: column; gap: 4px; }
-    .section-header { display: flex; align-items: center; justify-content: space-between; padding: 0 8px 4px; font-size: 12px; color: var(--text-muted); }
-    .section-header strong { color: var(--text-secondary); font-weight: 600; }
+    document.getElementById("refreshBtn").addEventListener("click", loadData);
+    dateFilter.addEventListener("change", render);
+    catFilter.addEventListener("change", render);
+    searchInput.addEventListener("input", render);
+    savedOnlyBtn.addEventListener("click", () => {
+      savedOnly = !savedOnly;
+      savedOnlyBtn.classList.toggle("active", savedOnly);
+      render();
+    });
 
-    .nav-item {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 8px 12px; border-radius: var(--radius-sm);
-      border: 1px solid transparent; background: transparent;
-      color: var(--text-secondary); font-size: 13.5px; cursor: pointer;
-      transition: all 0.16s ease; text-align: left; width: 100%;
-    }
-    .nav-item:hover { background-color: var(--bg-soft); color: var(--text-primary); }
-    .nav-item.active {
-      background-color: var(--bg-surface); color: var(--accent); font-weight: 600;
-      box-shadow: 0 2px 8px rgba(43, 40, 37, 0.05); border-color: var(--border);
-    }
-    .nav-left { display: flex; align-items: center; gap: 9px; }
-    .dot { width: 7px; height: 7px; border-radius: 50%; background-color: var(--border-strong); }
-    .nav-item.active .dot { background-color: var(--accent); }
-    .count { font-size: 12px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-    .nav-item.active .count { color: var(--accent); }
-
-    .week-strip { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; }
-    .day-cell { padding: 6px 2px; border-radius: 9px; cursor: pointer; border: 1px solid transparent; transition: all 0.15s; }
-    .day-cell:hover { background-color: var(--bg-soft); }
-    .day-cell .weekday { display: block; font-size: 10px; color: var(--text-muted); margin-bottom: 2px; }
-    .day-cell .date-num { display: block; font-size: 12.5px; font-weight: 600; color: var(--text-secondary); }
-    .day-cell .mini-dot { display: block; width: 4px; height: 4px; border-radius: 50%; background-color: transparent; margin: 4px auto 0; }
-    .day-cell.has-data .mini-dot { background-color: var(--border-strong); }
-    .day-cell.active { background-color: var(--bg-surface); border-color: var(--accent-badge); }
-    .day-cell.active .date-num { color: var(--accent); }
-    .day-cell.active .mini-dot { background-color: var(--accent); }
-
-    .sidebar-footer { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 6px; }
-    .date-picker-mini {
-      border: 1px solid var(--border); background: var(--bg-surface); color: var(--text-secondary);
-      border-radius: 8px; padding: 5px 8px; font-size: 12px; cursor: pointer; width: 100%;
-    }
-    .sync-status { font-size: 11px; color: var(--text-muted); padding: 0 2px; }
-
-    .main { padding: 32px 42px 64px; max-width: 960px; width: 100%; margin: 0 auto; }
-    .page-topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
-    .page-subtitle { font-size: 13.5px; color: var(--text-muted); }
-    .page-subtitle strong { color: var(--text-primary); font-family: Georgia, serif; font-size: 17px; margin-right: 6px; }
-    .page-subtitle span { color: var(--accent); font-weight: 600; }
-
-    .topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .pill-btn {
-      padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border);
-      background-color: var(--bg-surface); color: var(--text-secondary);
-      font-size: 12.5px; cursor: pointer; transition: all 0.15s;
-    }
-    .pill-btn.active, .pill-btn.primary { background-color: var(--accent); border-color: var(--accent); color: #FFFFFF; }
-
-    .cards-stack { display: flex; flex-direction: column; gap: 24px; }
-    .date-divider { font-family: Georgia, serif; font-size: 15px; color: var(--text-secondary); padding-bottom: 6px; border-bottom: 1px dashed var(--border-strong); margin-top: 8px; }
-    .entry-card { background-color: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 26px 30px; box-shadow: var(--shadow-card); }
-    .entry-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
-    .entry-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .num-badge { background-color: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-badge); font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 8px; }
-    .cat-badge { background-color: var(--sage-soft); color: var(--sage); font-size: 11px; padding: 2px 8px; border-radius: 999px; font-weight: 600; text-transform: uppercase; }
-    .entry-title { font-family: Georgia, serif; font-size: 25px; font-weight: 700; line-height: 1.25; }
-    .entry-def { margin-top: 5px; font-size: 14px; color: var(--text-secondary); }
-
-    .focus-toggle {
-      background: transparent; border: 1px solid var(--border); border-radius: 999px;
-      width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;
-      cursor: pointer; color: var(--text-muted); font-size: 16px; flex-shrink: 0;
-    }
-    .focus-toggle.saved { background-color: var(--accent-soft); border-color: var(--accent-badge); color: var(--accent); }
-
-    .context-box { background-color: var(--bg-quote); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px 20px; margin-bottom: 14px; }
-    .context-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
-    .source-tag { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; }
-    .source-avatar {
-      width: 22px; height: 22px; border-radius: 6px; background-color: var(--sage-soft);
-      color: var(--sage); border
+    loadData();
+  </script>
+</body>
+</html>
