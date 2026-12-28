@@ -143,9 +143,7 @@
         if (c !== "all" && item.category !== c) return false;
         if (savedOnly && !savedIds.has(item.id)) return false;
         if (q) {
-          const hay = `${item.term} ${item.subtitle} ${item.quoteMain} ${item.note} ${item.source}`.toLowerCase();
-          ${item.logicChain ? `<div class="note"><strong>逻辑链：</strong>${item.logicChain}</div>` : ""}
-${item.writingSentence ? `<div class="note"><strong>造句示范：</strong>${item.writingSentence}</div>` : ""}
+          const hay = `${item.term} ${item.subtitle} ${item.quoteMain} ${item.note} ${item.source}`.toLowerCase()
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -189,6 +187,8 @@ ${item.writingSentence ? `<div class="note"><strong>造句示范：</strong>${it
             <div class="quote">${item.quoteMain || ""}</div>
             ${ex}
             <div class="note">${item.note || ""}</div>
+            ${item.logicChain ? `<div class="note"><strong>逻辑链：</strong>${item.logicChain}</div>` : ""}
+                    ${item.writingSentence ? `<div class="note"><strong>造句示范：</strong>${item.writingSentence}</div>` : ""}
           </article>
         `;
       }).join("")
