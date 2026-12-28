@@ -3395,5 +3395,677 @@
     "id": 265,
     "date": "2026-12-28",
     "session": "evening"
+  },
+  {
+    "term": "to find one's feet",
+    "subtitle": "逐渐适应新环境/掌握窍门",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-10",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:45",
+    "quoteMain": "It takes time to <mark>find your feet</mark> when you start a new job in a different city.",
+    "examples": [
+      {
+        "text": "Did it take you long to find your feet when you started your new job?",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于口语 Part 1 谈论学习或工作初期经历，表达从生疏到熟练的过程。",
+    "saved": false,
+    "id": 266,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be second to none",
+    "subtitle": "首屈一指；不亚于任何人",
+    "category": "speaking",
+    "source": "The Guardian · 2026-12-15",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/international",
+    "duration": "0:35",
+    "quoteMain": "The hospitality in this region is <mark>second to none</mark>, making it a top tourist destination.",
+    "examples": [
+      {
+        "text": "The condition of these manuscripts is second to none.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语中代替 'the best' 的地道表达，用于描述家乡、设施或某种技能。",
+    "saved": false,
+    "id": 267,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to push the envelope",
+    "subtitle": "挑战极限；突破常规",
+    "category": "speaking",
+    "source": "The Atlantic · 2026-12-05",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com/world/",
+    "duration": "0:50",
+    "quoteMain": "Modern architects are constantly <mark>pushing the envelope</mark> with sustainable designs.",
+    "examples": [
+      {
+        "text": "We're trying to push the envelope of what's possible in the world of computer graphics.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "适用于 Part 3 讨论科技、艺术或社会变革等严肃话题。",
+    "saved": false,
+    "id": 268,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to have a knack for",
+    "subtitle": "有...的天赋；擅长...",
+    "category": "speaking",
+    "source": "The Economist · 2026-12-19",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com",
+    "duration": "0:40",
+    "quoteMain": "She seems to <mark>have a knack for</mark> making people feel at ease in awkward situations.",
+    "examples": [
+      {
+        "text": "He has a knack for saying the wrong thing.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 描述个人特质或朋友能力时，比 'be good at' 更生动。",
+    "saved": false,
+    "id": 269,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to take it in one's stride",
+    "subtitle": "泰然处之；从容应对",
+    "category": "speaking",
+    "source": "Financial Times · 2026-12-20",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com",
+    "duration": "0:55",
+    "quoteMain": "Despite the unexpected challenges, the team managed to <mark>take it all in their stride</mark>.",
+    "examples": [
+      {
+        "text": "When the windows smashed, he took it in his stride.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述压力较大的经历或改变时，展示情绪控制能力的绝佳短语。",
+    "saved": false,
+    "id": 270,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be on the cards",
+    "subtitle": "极有可能发生",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-28",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:30",
+    "quoteMain": "A further increase in interest rates seems to <mark>be on the cards</mark> for next year.",
+    "examples": [
+      {
+        "text": "Experts say a change in the law is on the cards.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "预测未来（Part 1/3）时，代替 'likely to happen' 的非正式地道说法。",
+    "saved": false,
+    "id": 271,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be a breath of fresh air",
+    "subtitle": "令人耳目一新的人或事",
+    "category": "speaking",
+    "source": "The Economist · 2026-12-12",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com",
+    "duration": "0:45",
+    "quoteMain": "The new manager's approach to teamwork was <mark>a breath of fresh air</mark>.",
+    "examples": [
+      {
+        "text": "The new policy is a breath of fresh air for the local economy.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 2 描述一个有趣的人或一项新政策带来的积极变化。",
+    "saved": false,
+    "id": 272,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to hit the ground running",
+    "subtitle": "立即高效开展工作",
+    "category": "speaking",
+    "source": "New York Times · 2026-12-15",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com",
+    "duration": "0:50",
+    "quoteMain": "The new administration is expected to <mark>hit the ground running</mark> with its economic reforms.",
+    "examples": [
+      {
+        "text": "She studied the reports over the weekend so she could hit the ground running on Monday.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "口语中讨论职业生涯或项目启动，强调准备充分和效率高。",
+    "saved": false,
+    "id": 273,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to keep one's head above water",
+    "subtitle": "勉力维持（尤指财务或工作量）",
+    "category": "speaking",
+    "source": "The Guardian · 2026-12-22",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/uk",
+    "duration": "0:40",
+    "quoteMain": "With the rising cost of living, many families are struggling to <mark>keep their heads above water</mark>.",
+    "examples": [
+      {
+        "text": "The business is barely keeping its head above water.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "描述压力大或生活不易的场景，富有画面感。",
+    "saved": false,
+    "id": 274,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to take a back seat",
+    "subtitle": "退居二线；处于次要地位",
+    "category": "speaking",
+    "source": "Financial Times · 2026-12-18",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com",
+    "duration": "0:35",
+    "quoteMain": "He decided to <mark>take a back seat</mark> and let the younger generation lead the project.",
+    "examples": [
+      {
+        "text": "I was happy to take a back seat and let someone else take charge.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "谈论领导力、团队合作或职业规划时的常用表达。",
+    "saved": false,
+    "id": 275,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to go the whole hog",
+    "subtitle": "彻底地做；干脆做到底",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-15",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:45",
+    "quoteMain": "If we're going to renovate the kitchen, we might as well <mark>go the whole hog</mark> and do the bathroom too.",
+    "examples": [
+      {
+        "text": "Let's go the whole hog and order champagne.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1/2 描述购物、旅行或决定时的幽默/地道用语。",
+    "saved": false,
+    "id": 276,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be out of one's comfort zone",
+    "subtitle": "跳出舒适区",
+    "category": "speaking",
+    "source": "New York Times · 2026-12-01",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com",
+    "duration": "0:50",
+    "quoteMain": "Learning a new language always pushes me <mark>out of my comfort zone</mark>.",
+    "examples": [
+      {
+        "text": "You have to step out of your comfort zone if you want to grow.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "雅思口语高频话题（挑战、学习经验）的万能表达。",
+    "saved": false,
+    "id": 277,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to get to grips with",
+    "subtitle": "开始理解并处理（难题）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-12-05",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:40",
+    "quoteMain": "The government is finally <mark>getting to grips with</mark> the housing crisis.",
+    "examples": [
+      {
+        "text": "It took me a while to get to grips with the new software.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "描述学习过程中的困难及其解决，比 'learn' 更具动态感。",
+    "saved": false,
+    "id": 278,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be in the same boat",
+    "subtitle": "处境相同（通常指困境）",
+    "category": "speaking",
+    "source": "The Guardian · 2026-12-14",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/world",
+    "duration": "0:30",
+    "quoteMain": "We’re all <mark>in the same boat</mark> when it comes to navigating these new regulations.",
+    "examples": [
+      {
+        "text": "None of us has any money, so we're all in the same boat.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "用于谈论共同面临的问题，增加口语的自然交流感。",
+    "saved": false,
+    "id": 279,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to play it safe",
+    "subtitle": "稳扎稳打；不冒险",
+    "category": "speaking",
+    "source": "Financial Times · 2026-12-23",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com",
+    "duration": "0:35",
+    "quoteMain": "Investors are choosing to <mark>play it safe</mark> amid the market volatility.",
+    "examples": [
+      {
+        "text": "To play it safe, I'd suggest you bring an umbrella.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "讨论决策、金钱或旅行计划时的常见地道习语。",
+    "saved": false,
+    "id": 280,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be a different kettle of fish",
+    "subtitle": "完全是另一回事",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 2026-11-20",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
+    "duration": "0:40",
+    "quoteMain": "Knowing the theory is one thing, but applying it is <mark>a different kettle of fish</mark>.",
+    "examples": [
+      {
+        "text": "Having a dog is one thing, but having a baby is a whole different kettle of fish.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 进行对比论证时的地道口语表达。",
+    "saved": false,
+    "id": 281,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be on the tip of one's tongue",
+    "subtitle": "就在嘴边（却一时想不起来）",
+    "category": "speaking",
+    "source": "New York Times · 2026-12-10",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com",
+    "duration": "0:30",
+    "quoteMain": "Her name was <mark>on the tip of my tongue</mark>, but I just couldn't recall it.",
+    "examples": [
+      {
+        "text": "The answer was on the tip of my tongue.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "在口语考试中卡词时的完美救场表达，增加真实感。",
+    "saved": false,
+    "id": 282,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to exert an outsized influence",
+    "subtitle": "产生极大（不成比例）的影响",
+    "category": "writing",
+    "source": "The Economist · 2026-12-05",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com",
+    "duration": "1:00",
+    "quoteMain": "Social media platforms now <mark>exert an outsized influence</mark> on public political discourse.",
+    "examples": [
+      {
+        "text": "The tech industry exerts an outsized influence on the local economy.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "写作 Task 2 谈论媒体、名人或科技影响力的升级词汇。",
+    "saved": false,
+    "id": 283,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be at a crossroads",
+    "subtitle": "处于关键时刻；面临抉择",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-11",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com/commentisfree",
+    "duration": "0:55",
+    "quoteMain": "The global education system is <mark>at a crossroads</mark>, requiring urgent structural reforms.",
+    "examples": [
+      {
+        "text": "The country's economy is at a crossroads.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于开头段或结论段，强调某个社会问题已到不得不解决的转折点。",
+    "saved": false,
+    "id": 284,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to reach a tipping point",
+    "subtitle": "达到临界点",
+    "category": "writing",
+    "source": "New York Times · 2026-12-18",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com/section/climate",
+    "duration": "1:05",
+    "quoteMain": "Climate scientists warn that we are fast <mark>reaching a tipping point</mark> in Arctic ice melt.",
+    "examples": [
+      {
+        "text": "The Earth's climate may be near a tipping point.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "环境、社会趋势话题的重量级表达，指量变引起质变的瞬间。",
+    "saved": false,
+    "id": 285,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to carry significant weight",
+    "subtitle": "具有举足轻重的分量",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-08",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com/ideas/",
+    "duration": "0:50",
+    "quoteMain": "In the court of public opinion, celebrity endorsements often <mark>carry significant weight</mark>.",
+    "examples": [
+      {
+        "text": "His opinions carry great weight in the academic community.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "论证某个因素的重要性时，比 'be important' 更专业。",
+    "saved": false,
+    "id": 286,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to stem from",
+    "subtitle": "源于；起因于",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-15",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com",
+    "duration": "0:40",
+    "quoteMain": "Much of the current social unrest <mark>stems from</mark> deep-seated economic inequality.",
+    "examples": [
+      {
+        "text": "His problems stem from his difficult childhood.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "分析原因时的书面语，代替 'be caused by'。",
+    "saved": false,
+    "id": 287,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to hinge on",
+    "subtitle": "取决于；以...为转移",
+    "category": "writing",
+    "source": "New York Times · 2026-12-22",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com",
+    "duration": "0:50",
+    "quoteMain": "The success of the peace talks <mark>hinges on</mark> the willingness of both sides to compromise.",
+    "examples": [
+      {
+        "text": "The case against him hinged on the evidence of a single witness.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "表达条件关系的高级动词，强调核心决定因素。",
+    "saved": false,
+    "id": 288,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be a byproduct of",
+    "subtitle": "是...的副产品（伴随结果）",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-12",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com/technology/",
+    "duration": "0:55",
+    "quoteMain": "Urban congestion is often an unfortunate <mark>byproduct of</mark> rapid economic growth.",
+    "examples": [
+      {
+        "text": "The deep sense of dissatisfaction is a byproduct of modern life.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于分析社会现象的负面或意外后果。",
+    "saved": false,
+    "id": 289,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to cast a long shadow over",
+    "subtitle": "给...蒙上阴影；产生持久的负面影响",
+    "category": "writing",
+    "source": "The Economist · 2026-12-19",
+    "sourceCode": "TE",
+    "sourceUrl": "https://www.economist.com",
+    "duration": "1:10",
+    "quoteMain": "The memory of the financial crisis continues to <mark>cast a long shadow over</mark> banking regulations.",
+    "examples": [
+      {
+        "text": "The tragedy cast a long shadow over the entire community.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "文学性较强的书面表达，用于描述历史、事件对现状的负面笼罩。",
+    "saved": false,
+    "id": 290,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be the bedrock of",
+    "subtitle": "是...的基石",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-20",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com",
+    "duration": "0:45",
+    "quoteMain": "Mutual trust is <mark>the bedrock of</mark> any successful international partnership.",
+    "examples": [
+      {
+        "text": "Honesty is the bedrock of a good relationship.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作中强调基础、核心要素时的强力词汇。",
+    "saved": false,
+    "id": 291,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to give rise to",
+    "subtitle": "引起；导致",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-10",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com",
+    "duration": "0:40",
+    "quoteMain": "The rapid proliferation of AI tools has <mark>given rise to</mark> new ethical concerns.",
+    "examples": [
+      {
+        "text": "International problems can give rise to conflicts.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描述因果关系，尤其适用于引出新的现象或争议。",
+    "saved": false,
+    "id": 292,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to exert a cumulative effect",
+    "subtitle": "产生累积效应",
+    "category": "writing",
+    "source": "New York Times · 2026-12-14",
+    "sourceCode": "NY",
+    "sourceUrl": "https://www.nytimes.com",
+    "duration": "1:00",
+    "quoteMain": "Small lifestyle changes can <mark>exert a cumulative effect</mark> on long-term public health.",
+    "examples": [
+      {
+        "text": "The cumulative effect of using so many chemicals on the land could be disastrous.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "适用于讨论习惯、环境污染或政策长期影响的深度分析。",
+    "saved": false,
+    "id": 293,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be fraught with peril",
+    "subtitle": "充满危险",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-15",
+    "sourceCode": "TA",
+    "sourceUrl": "https://www.theatlantic.com",
+    "duration": "0:50",
+    "quoteMain": "The journey toward total decarbonization is <mark>fraught with peril</mark> and political hurdles.",
+    "examples": [
+      {
+        "text": "The icy roads were fraught with peril.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "比 'dangerous' 等级更高，常用于描述复杂的社会或政治挑战。",
+    "saved": false,
+    "id": 294,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to serve as a blueprint for",
+    "subtitle": "作为...的蓝图/典范",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-24",
+    "sourceCode": "FT",
+    "sourceUrl": "https://www.ft.com",
+    "duration": "0:55",
+    "quoteMain": "This successful urban project could <mark>serve as a blueprint for</mark> future smart cities.",
+    "examples": [
+      {
+        "text": "The report provides a blueprint for reform.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于提出建议或评价某个成功案例的参考价值。",
+    "saved": false,
+    "id": 295,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be a case in point",
+    "subtitle": "是一个典型的例子",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-16",
+    "sourceCode": "TG",
+    "sourceUrl": "https://www.theguardian.com",
+    "duration": "0:40",
+    "quoteMain": "The recent decline in traditional retail is <mark>a case in point</mark> of shifting consumer habits.",
+    "examples": [
+      {
+        "text": "Lack of planning is a case in point.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "举例时的地道转换词，放在句末或单独成句效果极佳。",
+    "saved": false,
+    "id": 296,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to act as a springboard for",
+    "subtitle": "作为...的跳板/出发点",
+    "category": "writing",
+    "source": "BBC News · 2026-12-17",
+    "sourceCode": "BB",
+    "sourceUrl": "https://www.bbc.com/news",
+    "duration": "0:50",
+    "quoteMain": "Internships can <mark>act as a springboard for</mark> a successful professional career.",
+    "examples": [
+      {
+        "text": "The meeting provided a springboard for further discussions.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "常用于教育或职业话题，描述初期阶段对长远发展的助力。",
+    "saved": false,
+    "id": 297,
+    "date": "2026-12-28",
+    "session": "evening"
   }
 ]
