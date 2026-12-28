@@ -1,0 +1,109 @@
+import json
+import os
+import re
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+import requests
+
+DATA_FILE = Path("data.json")
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+MANUAL_SESSION = os.environ.get("MANUAL_SESSION", "auto").strip().lower()
+
+if not API_KEY:
+    raise RuntimeError("缺少环境变量 GEMINI_API_KEY，请在 GitHub Secrets 中配置。")
+
+# 使用北京时间 (UTC+8) 确定日期和时段
+BJT = timezone(timedelta(hours=8))
+now_bjt = datetime.now(BJT)
+today_str = now_bjt.strftime("%Y-%m-%d")
+
+if MANUAL_SESSION in ("morning", "noon", "evening"):
+    session = MANUAL_SESSION
+else:
+    hour = now_bjt.hour
+    if 5 <= hour < 11:
+        session = "morning"
+    elif 11 <= hour < 17:
+        session = "noon"
+    else:
+        session = "evening"
+
+# 读取现有数据
+if DATA_FILE.exists():
+    existing = json.loads(DATA_FILE.read_text(encoding="utf-8") or "[]")
+else:
+    existing = []
+
+existing_terms = [item.get("term", "") for item in existing]
+recent_avoid = ", ".join(existing_terms[-120:])  # 传最近 120 条防止重复
+next_id = max([int(item.get("id", 0)) for item in existing], default=100) + 1
+
+prompt = f"""
+请你作为资深雅思教研编辑，为 {today_str} 的 {session} 时段生成 34 条高质量英文表达与句式：
+- 17 条 category 为 "speaking"（适合雅思口语 Part 1-3 自然输出）
+- 17 条 category 为 "writing"（适合雅思写作 Task 2 冲击 7.5+）
+
+要求：
+1. 必须源自或贴近 The Economist、BBC、The Guardian、NYT、FT、The Atlantic 或 NPR、BBC 6 Minute English、Freakonomics 等权威外媒/播客语境。
+2. 每条必须包含：term、subtitle（简洁中文释义）、source、sourceCode（2位大写字母缩写，如 BB、TE、TG、NY、FT、NR）、duration（如 "0:30"）、quoteMain（含 <mark>...</mark> 高亮核心表达的英文原句）、examples（含 1 条权威词典如 Oxford / Cambridge / Collins / Longman 的例句对象数组）、note（简洁中文用法点拨）、saved（false）。
+3. 严禁与以下近期已收录表达重复：{recent_avoid}
+
+请只输出合法的 JSON 数组（不要包含 Markdown 代码块或任何多余文字），每个元素格式如下：
+{{
+  "term": "a blessing in disguise",
+  "subtitle": "因祸得福",
+  "category": "speaking",
+  "source": "BBC · The Travel Show",
+  "sourceCode": "BB",
+  "duration": "0:30",
+  "quoteMain": "Missing the train turned out to be <mark>a blessing in disguise</mark>.",
+  "examples": [
+    {{ "text": "Losing that job was a blessing in disguise.", "src": "Cambridge Dictionary" }}
+  ],
+  "note": "Part 2 讲述行程小意外却带来惊喜时的经典收尾习语。",
+  "saved": false
+}}
+"""
+
+url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+payload = {
+    "contents": [{"parts": [{"text": prompt}]}],
+    "generationConfig": {
+        "temperature": 0.8,
+        "responseMimeType": "application/json"
+    }
+}
+
+resp = requests.post(url, json=payload, timeout=120)
+resp.raise_for_status()
+raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+
+# 兼容去掉可能残留的代码块包裹
+raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
+raw_text = re.sub(r"\s*```$", "", raw_text)
+
+new_items = json.loads(raw_text)
+if not isinstance(new_items, list):
+    raise ValueError("模型返回的不是 JSON 数组。")
+
+existing_keys = {f"{x.get('date')}|{x.get('term', '').lower()}" for x in existing}
+added_count = 0
+
+for item in new_items:
+    term = str(item.get("term", "")).strip()
+    if not term:
+        continue
+    key = f"{today_str}|{term.lower()}"
+    if key in existing_keys:
+        continue
+    item["id"] = next_id
+    next_id += 1
+    item["date"] = today_str
+    item["session"] = session
+    item.setdefault("saved", False)
+    existing.append(item)
+    existing_keys.add(key)
+    added_count += 1
+
+DATA_FILE.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
+print(f"[{today_str} {session}] 成功追加 {added_count} 条新表达，当前总计 {len(existing)} 条。")
