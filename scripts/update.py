@@ -44,8 +44,19 @@ prompt = f"""
 - 17 条 category 为 "writing"（适合雅思写作 Task 2 冲击 7.5+）
 
 要求：
-1. 必须源自或贴近 The Economist、BBC、The Guardian、NYT、FT、The Atlantic 或 NPR、BBC 6 Minute English、Freakonomics 等权威外媒/播客语境。
-2. 每条必须包含：term、subtitle（简洁中文释义）、source、sourceCode（2位大写字母缩写，如 BB、TE、TG、NY、FT、NR）、duration（如 "0:30"）、quoteMain（含 <mark>...</mark> 高亮核心表达的英文原句）、examples（含 1 条权威词典如 Oxford / Cambridge / Collins / Longman 的例句对象数组）、note（简洁中文用法点拨）、saved（false）。
+1. 必须源自 The Economist、BBC、The Guardian、NYT、FT、The Atlantic 或 NPR、BBC 6 Minute English、Freakonomics 等权威外媒/播客语境。
+2. 字段要求：
+   - term: 核心英文表达或短语
+   - subtitle: 简洁中文释义
+   - category: "speaking" 或 "writing"
+   - source: 必须明确标注**具体刊物名称 + 期数/发布日期/期号**（例如 "The Economist · 2026-12-19 期" 或 "BBC 6 Minute English · 2026-11-12"）
+   - sourceCode: 2位大写字母缩写（如 BB、TE、TG、NY、FT、NR）
+   - sourceUrl: 该刊物对应文章/单集的超链接 URL（请务必输出真实有效的完整 https:// 链接；若无法确定单篇精确 URL，可提供该刊物官方栏目或站内检索该表达/主题的真实 https:// 链接）
+   - duration: 如 "0:30"
+   - quoteMain: 含 <mark>...</mark> 高亮核心表达的英文原句
+   - examples: 数组，必须包含 1 条**权威词典**（Oxford / Cambridge / Collins / Longman / Merriam-Webster）针对该表达或其核心词汇的例句，格式为 {{"text": "...", "src": "Cambridge Dictionary"}}
+   - note: 简洁中文用法点拨
+   - saved: false
 3. 严禁与以下近期已收录表达重复：{recent_avoid}
 
 请只输出合法的 JSON 数组（不要包含 Markdown 代码块或任何多余文字），每个元素格式如下：
@@ -53,8 +64,9 @@ prompt = f"""
   "term": "a blessing in disguise",
   "subtitle": "因祸得福",
   "category": "speaking",
-  "source": "BBC · The Travel Show",
+  "source": "BBC 6 Minute English · 2026-10-15",
   "sourceCode": "BB",
+  "sourceUrl": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english",
   "duration": "0:30",
   "quoteMain": "Missing the train turned out to be <mark>a blessing in disguise</mark>.",
   "examples": [
