@@ -121,7 +121,7 @@ resp = None
 for model in text_models:
     url = f"https://generativelanguage.googleapis.com/v1beta/{model}:generateContent?key={API_KEY}"
     print(f"正在尝试模型: {model}")
-    r = requests.post(url, json=payload, timeout=120)
+    r = requests.post(url, json=payload, timeout=240)
     if r.status_code == 200:
         resp = r
         print(f"模型 {model} 调用成功！")
