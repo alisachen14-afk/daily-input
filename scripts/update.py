@@ -70,8 +70,10 @@ prompt = f"""
   "duration": "0:30",
   "quoteMain": "Missing the train turned out to be <mark>a blessing in disguise</mark>.",
   "examples": [
-    {{ "text": "Losing that job was a blessing in disguise.", "src": "Cambridge Dictionary" }}
-  ],
+      {{"text": "例句 1（日常或口语语境）", "src": "Cambridge Dictionary"}},
+      {{"text": "例句 2（学术或写作语境）", "src": "Oxford Learner's Dictionary"}},
+      {{"text": "例句 3（外媒或雅思高分语境）", "src": "The Economist"}}
+    ],
   "note": "Part 2 讲述行程小意外却带来惊喜时的经典收尾习语。",
   "saved": false
 }}
