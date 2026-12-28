@@ -189,6 +189,10 @@
             <div class="note">${item.note || ""}</div>
             ${item.logicChain ? `<div class="note"><strong>逻辑链：</strong>${item.logicChain}</div>` : ""}
                     ${item.writingSentence ? `<div class="note"><strong>造句示范：</strong>${item.writingSentence}</div>` : ""}
+                    <div class="note" style="margin-top:8px;">
+                        <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;" placeholder="在这里用这个表达造句..."></textarea>
+                        <button type="button" class="ai-check-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" style="margin-top:4px;padding:3px 8px;border:1px solid #000;background:#fff;cursor:pointer;">单句 AI 批改 ↗</button>
+                    </div>
           </article>
         `;
       }).join("")
@@ -203,7 +207,66 @@
       savedOnlyBtn.classList.toggle("active", savedOnly);
       render();
     });
+const MY_SENTENCE_KEY = "daily_input_my_sentences_v1";
+        let mySentences = {};
+        try { mySentences = JSON.parse(localStorage.getItem(MY_SENTENCE_KEY) || "{}"); } catch {}
 
+        function saveSentences() {
+            localStorage.setItem(MY_SENTENCE_KEY, JSON.stringify(mySentences));
+            updateDailyCount();
+        }
+
+        function updateDailyCount() {
+            const today = new Date().toISOString().slice(0, 10);
+            const count = Object.values(mySentences).filter(v => v.date === today && v.text && v.text.trim()).length;
+            let bar = document.getElementById("daily-practice-bar");
+            if (!bar) {
+                bar = document.createElement("div");
+                bar.id = "daily-practice-bar";
+                bar.style.cssText = "margin:10px 0;padding:8px 10px;border:1px solid #000;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;";
+                listEl.parentNode.insertBefore(bar, listEl);
+            }
+            bar.innerHTML = `<span>今日造句进度：<strong>${count} / 10</strong></span><button type="button" id="copy-today-btn" style="padding:4px 10px;border:1px solid #000;background:#fff;cursor:pointer;">复制今日造句去 AI 批改</button>`;
+            document.getElementById("copy-today-btn").onclick = () => {
+                const rows = Object.values(mySentences).filter(v => v.date === today && v.text && v.text.trim());
+                if (!rows.length) { alert("今天还没有写造句哦"); return; }
+                const prompt = "请作为雅思写作考官，逐句批改我今天练习的造句（按语法准确性、搭配地道程度、逻辑清晰度给出修改建议和更自然的 6.5-7.5 分表达，不要用表格）：\n\n" +
+                    rows.map((r, i) => `${i + 1}. 表达：${r.term}\n   我的造句：${r.text}`).join("\n\n");
+                navigator.clipboard.writeText(prompt).then(() => alert(`已复制今日 ${rows.length} 个造句和批改指令，直接粘贴给 Gemini 即可！`));
+            };
+        }
+
+        listEl.addEventListener("input", e => {
+            if (!e.target.classList.contains("my-sentence")) return;
+            const id = e.target.dataset.id;
+            const item = allItems.find(x => x.id === id);
+            mySentences[id] = {
+                text: e.target.value,
+                term: item ? item.term : "",
+                date: new Date().toISOString().slice(0, 10)
+            };
+            saveSentences();
+        });
+
+        listEl.addEventListener("click", e => {
+            if (!e.target.classList.contains("ai-check-btn")) return;
+            const id = e.target.dataset.id;
+            const term = e.target.dataset.term || "";
+            const text = (mySentences[id] && mySentences[id].text || "").trim();
+            if (!text) { alert("先在输入框里写一个句子再批改哦"); return; }
+            const q = `请作为雅思写作考官批改这个句子（目标表达：${term}）。我的造句：${text}。请指出语法或搭配问题，并给出更地道的修改版本。`;
+            window.open(`https://www.google.com/search?hl=zh-CN&q=${encodeURIComponent(q)}`, "_blank");
+        });
+
+        const origRender = render;
+        render = function () {
+            origRender();
+            document.querySelectorAll(".my-sentence").forEach(el => {
+                const saved = mySentences[el.dataset.id];
+                if (saved && saved.text) el.value = saved.text;
+            });
+            updateDailyCount();
+        };
     loadData();
   </script>
 </body>
