@@ -6434,5 +6434,625 @@
     "id": 392,
     "date": "2026-12-28",
     "session": "evening"
+  },
+  {
+    "term": "to take something at face value",
+    "subtitle": "只看表面，轻信表象",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:32",
+    "quoteMain": "It is unwise to <mark>take something at face value</mark> without examining the underlying statistics.",
+    "examples": [
+      {
+        "text": "You shouldn't take everything you read in advertisements at face value.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "She took his promise at face value and was deeply disappointed later.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Investors often take initial corporate reports at face value.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "适合口语 Part 3 谈论媒体素养、虚假信息或人际交往。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 393,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to throw caution to the wind",
+    "subtitle": "抛开顾虑，放手一搏",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is ignoring someone ever OK?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:30",
+    "quoteMain": "Sometimes you just have to <mark>throw caution to the wind</mark> and try something completely new.",
+    "examples": [
+      {
+        "text": "He threw caution to the wind and quit his stable job to travel the world.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "She threw caution to the wind and invested all her savings.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Entrepreneurs often throw caution to the wind during early startups.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "适合口语 Part 2 谈论冒险经历或人生转折点。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 394,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to blur the lines",
+    "subtitle": "模糊界限",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is Gen Z getting less intelligent?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:35",
+    "quoteMain": "Digital technologies tend to <mark>blur the lines</mark> between professional and personal life.",
+    "examples": [
+      {
+        "text": "Online learning platforms blur the lines between formal and informal education.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The new regulations blur the lines of corporate accountability.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Remote work blurs the lines between office hours and leisure time.",
+        "src": "BBC"
+      }
+    ],
+    "note": "适合口语 Part 3 探讨科技、生活方式或教育变革。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 395,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to stand the test of time",
+    "subtitle": "经受住时间的考验",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:31",
+    "quoteMain": "Traditional wisdom passed down by grandparents has <mark>stood the test of time</mark>.",
+    "examples": [
+      {
+        "text": "Classic literature and architecture have stood the test of time.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "These moral principles continue to stand the test of time.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Certain institutional structures have stood the test of time.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "适合口语 Part 2/3 讨论传统文化、经典艺术或经久不衰的事物。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 396,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to cut through the noise",
+    "subtitle": "排除干扰，直击核心",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What should you eat for a better night’s sleep?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:30",
+    "quoteMain": "It is difficult for reliable scientific research to <mark>cut through the noise</mark> of social media misinformation.",
+    "examples": [
+      {
+        "text": "Effective branding helps a company cut through the noise in a crowded market.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The journalist managed to cut through the noise and report the facts.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Policy makers need data that cuts through the political noise.",
+        "src": "BBC"
+      }
+    ],
+    "note": "适合口语 Part 3 讨论信息爆炸或媒介传播。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 397,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to run counter to",
+    "subtitle": "与……背道而驰，相违背",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are people drinking less alcohol?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:32",
+    "quoteMain": "Modern lifestyle habits often <mark>run counter to</mark> traditional health recommendations.",
+    "examples": [
+      {
+        "text": "His decision to resign ran counter to his family's expectations.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The new policy runs counter to the principle of free enterprise.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Such practices run counter to international carbon emission targets.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "适合口语 Part 3 讨论政策冲突、代际观念差异。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 398,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to leave a lasting impression",
+    "subtitle": "留下持久的印象",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why does heartbreak hurt so much?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:31",
+    "quoteMain": "Emotional hardships from our early years often <mark>leave a lasting impression</mark> on our adult behavior.",
+    "examples": [
+      {
+        "text": "The inspiring speech left a lasting impression on the graduating students.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Visiting the historical museum left a lasting impression on her.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Cultural exchanges leave a lasting impression on international relations.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "适合口语 Part 2 描述难忘的经历、旅行或人际交往。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 399,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to spark a debate",
+    "subtitle": "引发争论/辩论",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why do we itch?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:26",
+    "quoteMain": "New scientific discoveries can quickly <mark>spark a debate</mark> among medical professionals.",
+    "examples": [
+      {
+        "text": "The government's proposal sparked a heated debate in parliament.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The study sparked a debate about workplace automation.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Modern art exhibitions frequently spark a debate on public funding.",
+        "src": "BBC"
+      }
+    ],
+    "note": "适合口语 Part 3 讨论社会争议话题、科技伦理等。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 400,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to fall by the wayside",
+    "subtitle": "被淘汰，半途而废，不再流行",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:34",
+    "quoteMain": "Many traditional customs tend to <mark>fall by the wayside</mark> in fast-paced modern societies.",
+    "examples": [
+      {
+        "text": "Many small local shops have fallen by the wayside due to online retail competition.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "His fitness goals fell by the wayside after only two weeks.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Obsolete technologies inevitably fall by the wayside.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "适合口语 Part 3 探讨文化变迁、传统消亡或商业竞争。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 401,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to gain traction",
+    "subtitle": "获得进展，获得认可，逐渐流行",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:33",
+    "quoteMain": "Outdoor winter wellness activities are beginning to <mark>gain traction</mark> across urban areas.",
+    "examples": [
+      {
+        "text": "The idea of a four-day work week is steadily gaining traction in corporate sectors.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Electric vehicle sales are finally gaining traction in developing countries.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Sustainable tourism initiatives continue to gain traction.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "适合口语 Part 3 讨论新观念、新科技或生活方式的普及。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 402,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to serve as a double-edged sword",
+    "subtitle": "是一把双刃剑",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-01",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:31",
+    "quoteMain": "Globalisation <mark>serves as a double-edged sword</mark> for local cultural preservation.",
+    "examples": [
+      {
+        "text": "Social media serves as a double-edged sword for interpersonal communication.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Tourism development serves as a double-edged sword for heritage conservation.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Automation serves as a double-edged sword in manufacturing sectors.",
+        "src": "The Atlantic"
+      }
+    ],
+    "note": "写作 Task 2 分析利弊类题目的经典破题高分句型。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：科技/全球化）",
+    "writingSentence": "While digital connectivity enhances global communication, it serves as a double-edged sword that simultaneously threatens individual privacy and data security.",
+    "saved": false,
+    "id": 403,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to act as a deterrent against",
+    "subtitle": "起到对……的威慑/阻止作用",
+    "category": "writing",
+    "source": "The Economist · 2026-11-28",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:34",
+    "quoteMain": "Stricter legal penalties can <mark>act as a deterrent against</mark> corporate corruption.",
+    "examples": [
+      {
+        "text": "High taxation on carbon emissions acts as a deterrent against industrial pollution.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Visible security measures act as a deterrent against petty crime.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "International sanctions act as a deterrent against aggressive military actions.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "写作 Task 2 犯罪/法律/环保类高分短语。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：犯罪/法律）",
+    "writingSentence": "Implementing stringent regulatory penalties can act as a deterrent against corporate corruption, safeguarding public trust in financial markets.",
+    "saved": false,
+    "id": 404,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be inextricably bound up with",
+    "subtitle": "与……密不可分",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-20",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:33",
+    "quoteMain": "Economic progress is <mark>inextricably bound up with</mark> investment in scientific research.",
+    "examples": [
+      {
+        "text": "Cultural identity is inextricably bound up with linguistic heritage.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Individual well-being is inextricably bound up with community health.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "National security is inextricably bound up with energy independence.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作 Task 2 高级因果关联句型，展现词汇丰富度。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：经济/科技）",
+    "writingSentence": "Modern economic progress is inextricably bound up with continuous investment in scientific research, driving long-term national competitiveness.",
+    "saved": false,
+    "id": 405,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to impose an undue burden on",
+    "subtitle": "对……施加不必要的负担",
+    "category": "writing",
+    "source": "The Guardian · 2026-11-15",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Excessive taxation can <mark>impose an undue burden on</mark> small and medium-sized enterprises.",
+    "examples": [
+      {
+        "text": "Rigid bureaucracy imposes an undue burden on startup founders.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Overregulation imposes an undue burden on healthcare workers.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Heavy compliance costs impose an undue burden on developing economies.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "写作 Task 2 政府/经济类议论文常用高级短语。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：政府/经济）",
+    "writingSentence": "Overly stringent bureaucratic procedures impose an undue burden on small and medium-sized enterprises, stifling innovation and market dynamism.",
+    "saved": false,
+    "id": 406,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be central to the preservation of",
+    "subtitle": "对于……的保护至关重要",
+    "category": "writing",
+    "source": "BBC News · 2026-11-05",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:32",
+    "quoteMain": "Community engagement is <mark>central to the preservation of</mark> local cultural heritage.",
+    "examples": [
+      {
+        "text": "Biodiversity conservation is central to the preservation of global ecosystems.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Historical archives are central to the preservation of national memory.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Traditional arts are central to the preservation of indigenous identities.",
+        "src": "BBC"
+      }
+    ],
+    "note": "写作 Task 2 文化/环保类高分论点支撑句式。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：文化/环保）",
+    "writingSentence": "Active community engagement is central to the preservation of local cultural heritage, ensuring that traditional practices survive modern globalization.",
+    "saved": false,
+    "id": 407,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to be instrumental in driving",
+    "subtitle": "在推动……方面起决定性作用",
+    "category": "writing",
+    "source": "The Economist · 2026-10-20",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Private sector investments have been <mark>instrumental in driving</mark> technological breakthroughs.",
+    "examples": [
+      {
+        "text": "Public policies were instrumental in driving down carbon emissions.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "International cooperation has been instrumental in driving economic recovery.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Venture capital is instrumental in driving startup innovation.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "写作 Task 2 经济/科技类高分形容词短语。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：经济/科技）",
+    "writingSentence": "Targeted venture capital investments have been instrumental in driving technological breakthroughs across emerging green energy sectors.",
+    "saved": false,
+    "id": 408,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to trigger a domino effect across",
+    "subtitle": "在……范围内引发多米诺骨牌效应",
+    "category": "writing",
+    "source": "Financial Times · 2026-10-15",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:34",
+    "quoteMain": "Supply chain disruptions can <mark>trigger a domino effect across</mark> global manufacturing industries.",
+    "examples": [
+      {
+        "text": "A sudden banking crisis triggered a domino effect across international markets.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Local factory closures triggered a domino effect across regional employment.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Trade tariffs triggered a domino effect across import-dependent nations.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作 Task 2 经济/全球化负面影响类论证的高级表达。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：经济/全球化）",
+    "writingSentence": "Severe supply chain disruptions can trigger a domino effect across global manufacturing industries, resulting in widespread commodity shortages and inflation.",
+    "saved": false,
+    "id": 409,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to demand a paradigm shift in",
+    "subtitle": "要求对……进行范式转变/根本变革",
+    "category": "writing",
+    "source": "The Guardian · 2026-10-10",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:33",
+    "quoteMain": "Addressing climate change effectively <mark>demands a paradigm shift in</mark> global energy consumption.",
+    "examples": [
+      {
+        "text": "Modern educational reform demands a paradigm shift in teaching methodologies.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Cybersecurity threats demand a paradigm shift in corporate data management.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Urban mobility demands a paradigm shift in public transport planning.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "写作 Task 2 提出解决方案或结论段时的重磅句式。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：环保/教育）",
+    "writingSentence": "Tackling escalating environmental degradation demands a paradigm shift in global energy consumption, moving away from fossil fuels toward sustainable alternatives.",
+    "saved": false,
+    "id": 410,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to give precedence to",
+    "subtitle": "优先考虑，给予优先权",
+    "category": "writing",
+    "source": "The New York Times · 2026-10-05",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Governments should <mark>give precedence to</mark> public health over commercial interests during a crisis.",
+    "examples": [
+      {
+        "text": "Infrastructure development projects often give precedence to urban over rural areas.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The committee decided to give precedence to urgent environmental petitions.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Policymakers must give precedence to long-term sustainability.",
+        "src": "The New York Times"
+      }
+    ],
+    "note": "写作 Task 2 政府决策类题目的高级同义替换词组。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：政府/社会）",
+    "writingSentence": "In times of public health crises, municipal authorities must give precedence to community welfare over short-term economic gains to prevent catastrophic loss of life.",
+    "saved": false,
+    "id": 411,
+    "date": "2026-12-28",
+    "session": "evening"
+  },
+  {
+    "term": "to unlock the full potential of",
+    "subtitle": "释放……的全部潜力",
+    "category": "writing",
+    "source": "BBC News · 2026-10-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:31",
+    "quoteMain": "Comprehensive educational reforms are necessary to <mark>unlock the full potential of</mark> disadvantaged students.",
+    "examples": [
+      {
+        "text": "Digital infrastructure helps unlock the full potential of remote workers.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Mentorship programs unlock the full potential of young professionals.",
+        "src": "Oxford Learner's Dictionary"
+      },
+      {
+        "text": "Open-access research unlocks the full potential of scientific collaboration.",
+        "src": "BBC"
+      }
+    ],
+    "note": "写作 Task 2 教育/科技/人才类写作的高频正面词汇。",
+    "logicChain": "前提/原因 → 中间机制 → 最终结果（话题：教育/科技）",
+    "writingSentence": "Implementing inclusive educational policies and modern digital tools is essential to unlock the full potential of disadvantaged students in rural areas.",
+    "saved": false,
+    "id": 412,
+    "date": "2026-12-28",
+    "session": "evening"
   }
 ]
