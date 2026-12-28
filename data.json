@@ -1,1 +1,682 @@
-[]
+[
+  {
+    "term": "a double-edged sword",
+    "subtitle": "双刃剑",
+    "category": "speaking",
+    "source": "BBC 6 Minute English",
+    "sourceCode": "BB",
+    "duration": "0:45",
+    "quoteMain": "Artificial intelligence is <mark>a double-edged sword</mark> when it comes to education.",
+    "examples": [
+      {
+        "text": "Technology can be a double-edged sword in the workplace.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论科技、社交媒体或人工智能利弊时的万能高级短语。",
+    "saved": false,
+    "id": 101,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to strike a chord",
+    "subtitle": "引发共鸣",
+    "category": "speaking",
+    "source": "NPR Up First",
+    "sourceCode": "NR",
+    "duration": "0:32",
+    "quoteMain": "The politician's speech on cost of living <mark>struck a chord</mark> with young voters.",
+    "examples": [
+      {
+        "text": "Her proposal struck a chord with the local community.",
+        "src": "Oxford English Dictionary"
+      }
+    ],
+    "note": "Part 2 描述触动心弦的艺术作品、演讲或经历时极具表现力的搭配。",
+    "saved": false,
+    "id": 102,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to pull the plug",
+    "subtitle": "终止，叫停",
+    "category": "speaking",
+    "source": "The Economist",
+    "sourceCode": "TE",
+    "duration": "0:50",
+    "quoteMain": "Regulators decided to <mark>pull the plug</mark> on the failing cryptocurrency project.",
+    "examples": [
+      {
+        "text": "The investors decided to pull the plug on the venture.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Part 3 谈论取消某项计划或项目时的地道口语表达。",
+    "saved": false,
+    "id": 103,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "a breath of fresh air",
+    "subtitle": "耳目一新的人或事物",
+    "category": "speaking",
+    "source": "BBC Culture",
+    "sourceCode": "BB",
+    "duration": "0:25",
+    "quoteMain": "Her innovative teaching style is <mark>a breath of fresh air</mark> for the department.",
+    "examples": [
+      {
+        "text": "The new manager is a breath of fresh air for the office.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述某位令你印象深刻的人物（如老师、朋友）时的绝佳赞美。",
+    "saved": false,
+    "id": 104,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to bear the brunt",
+    "subtitle": "承受主要冲击，首当其冲",
+    "category": "speaking",
+    "source": "The Guardian",
+    "sourceCode": "TG",
+    "duration": "0:40",
+    "quoteMain": "Low-income families always <mark>bear the brunt</mark> of economic recessions.",
+    "examples": [
+      {
+        "text": "Small businesses bore the brunt of the lockdown restrictions.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "Part 3 分析社会问题或经济危机受影响群体时的专业词组。",
+    "saved": false,
+    "id": 105,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to read between the lines",
+    "subtitle": "体会弦外之音，看出潜台词",
+    "category": "speaking",
+    "source": "BBC Radio 4",
+    "sourceCode": "BB",
+    "duration": "0:35",
+    "quoteMain": "If you <mark>read between the lines</mark>, the company is struggling financially.",
+    "examples": [
+      {
+        "text": "Reading between the lines, she wasn't happy with the decision.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 或 Part 3 谈到沟通技巧或解读他人意图时的常用语。",
+    "saved": false,
+    "id": 106,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to bite the bullet",
+    "subtitle": "硬着头皮面对，咬牙坚持",
+    "category": "speaking",
+    "source": "Freakonomics Radio",
+    "sourceCode": "NR",
+    "duration": "0:55",
+    "quoteMain": "We had to <mark>bite the bullet</mark> and invest in expensive eco-friendly machinery.",
+    "examples": [
+      {
+        "text": "I hate going to the dentist, but I'll just have to bite the bullet.",
+        "src": "Oxford English Dictionary"
+      }
+    ],
+    "note": "Part 2 讲述克服困难、做出艰难决定的场景时很出彩。",
+    "saved": false,
+    "id": 107,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "a drop in the ocean",
+    "subtitle": "杯水车薪，九牛一毛",
+    "category": "speaking",
+    "source": "The Guardian",
+    "sourceCode": "TG",
+    "duration": "0:28",
+    "quoteMain": "The current funding for public parks is just <mark>a drop in the ocean</mark>.",
+    "examples": [
+      {
+        "text": "Their donation was just a drop in the ocean compared to what is needed.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论环保、慈善预算或资金不足时的高频比喻。",
+    "saved": false,
+    "id": 108,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to turn a blind eye",
+    "subtitle": "视而不见，睁一只眼闭一只眼",
+    "category": "speaking",
+    "source": "BBC News",
+    "sourceCode": "BB",
+    "duration": "0:42",
+    "quoteMain": "Authorities cannot afford to <mark>turn a blind eye</mark> to environmental violations.",
+    "examples": [
+      {
+        "text": "The teacher turned a blind eye to the minor rule-breaking.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Part 3 探讨规章制度执行力度或社会失范现象时的批判性表达。",
+    "saved": false,
+    "id": 109,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to hit the nail on the head",
+    "subtitle": "一针见血，说得完全正确",
+    "category": "speaking",
+    "source": "NPR Planet Money",
+    "sourceCode": "NR",
+    "duration": "0:38",
+    "quoteMain": "The analyst <mark>hit the nail on the head</mark> regarding the housing market crisis.",
+    "examples": [
+      {
+        "text": "You've hit the nail on the head with that comment.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 表示对考官观点或某专家观点的强力赞同与呼应。",
+    "saved": false,
+    "id": 110,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to go the extra mile",
+    "subtitle": "付出更多努力，精益求精",
+    "category": "speaking",
+    "source": "BBC Worklife",
+    "sourceCode": "BB",
+    "duration": "0:30",
+    "quoteMain": "Great customer service means <mark>going the extra mile</mark> for clients.",
+    "examples": [
+      {
+        "text": "She is always willing to go the extra mile to help her team.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论工作态度或描述乐于助人的人时的必备词汇。",
+    "saved": false,
+    "id": 111,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to burn the midnight oil",
+    "subtitle": "深夜苦读，开夜车",
+    "category": "speaking",
+    "source": "BBC 6 Minute English",
+    "sourceCode": "BB",
+    "duration": "0:22",
+    "quoteMain": "Students often <mark>burn the midnight oil</mark> before final exams.",
+    "examples": [
+      {
+        "text": "I've been burning the midnight oil to finish this report.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论学习习惯或生活方式时生动的习语运用。",
+    "saved": false,
+    "id": 112,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to cost an arm and a leg",
+    "subtitle": "代价极高，贵得离谱",
+    "category": "speaking",
+    "source": "BBC The Travel Show",
+    "sourceCode": "BB",
+    "duration": "0:27",
+    "quoteMain": "Traveling during the peak holiday season can <mark>cost an arm and a leg</mark>.",
+    "examples": [
+      {
+        "text": "That luxury watch must have cost an arm and a leg.",
+        "src": "Oxford English Dictionary"
+      }
+    ],
+    "note": "Part 1 或 Part 2 描述昂贵消费或旅游花销时的幽默表达。",
+    "saved": false,
+    "id": 113,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to miss the boat",
+    "subtitle": "错失良机",
+    "category": "speaking",
+    "source": "Freakonomics Radio",
+    "sourceCode": "NR",
+    "duration": "0:48",
+    "quoteMain": "If companies don't adapt to digital trends quickly, they will <mark>miss the boat</mark>.",
+    "examples": [
+      {
+        "text": "I didn't buy tickets early, so I missed the boat.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 分析商业或个人决策失误时的标准短语。",
+    "saved": false,
+    "id": 114,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to put things into perspective",
+    "subtitle": "让人客观/理性地看待事物",
+    "category": "speaking",
+    "source": "NPR Life Kit",
+    "sourceCode": "NR",
+    "duration": "0:52",
+    "quoteMain": "Traveling abroad really helps to <mark>put things into perspective</mark>.",
+    "examples": [
+      {
+        "text": "Seeing other cultures puts our own daily problems into perspective.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Part 2 谈论旅行、挫折或开阔眼界经历时的升华金句。",
+    "saved": false,
+    "id": 115,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to learn the ropes",
+    "subtitle": "熟悉门道，摸清内情",
+    "category": "speaking",
+    "source": "BBC Worklife",
+    "sourceCode": "BB",
+    "duration": "0:35",
+    "quoteMain": "It took me a few weeks to <mark>learn the ropes</mark> at my new job.",
+    "examples": [
+      {
+        "text": "An experienced mentor helped her learn the ropes.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论新工作、新环境或新技能学习时的实用口语。",
+    "saved": false,
+    "id": 116,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to look on the bright side",
+    "subtitle": "看到光明的一面，保持乐观",
+    "category": "speaking",
+    "source": "BBC 6 Minute English",
+    "sourceCode": "BB",
+    "duration": "0:25",
+    "quoteMain": "Even when things go wrong, she always manages to <mark>look on the bright side</mark>.",
+    "examples": [
+      {
+        "text": "Look on the bright side—at least the weather is nice today.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述性格乐观的朋友或个人面对逆境时的态度。",
+    "saved": false,
+    "id": 117,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to exacerbate the existing inequalities",
+    "subtitle": "加剧现有的不平等",
+    "category": "writing",
+    "source": "The Economist",
+    "sourceCode": "TE",
+    "duration": "1:15",
+    "quoteMain": "Unchecked technological advancement risks <mark>to exacerbate the existing inequalities</mark> within modern labor markets.",
+    "examples": [
+      {
+        "text": "The crisis threatens to exacerbate the existing inequalities in access to healthcare.",
+        "src": "The Economist Editorial"
+      }
+    ],
+    "note": "Task 2 社会类/科技类大作文的核心批判论点句式。",
+    "saved": false,
+    "id": 118,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to act as a catalyst for change",
+    "subtitle": "充当变革的催化剂",
+    "category": "writing",
+    "source": "Financial Times",
+    "sourceCode": "FT",
+    "duration": "1:05",
+    "quoteMain": "Grassroots movements often <mark>act as a catalyst for change</mark> in urban planning policies.",
+    "examples": [
+      {
+        "text": "The pandemic acted as a catalyst for change in remote working practices.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "Task 2 阐述某事件、技术或政策如何推动社会发展的满分搭配。",
+    "saved": false,
+    "id": 119,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to bear testimony to",
+    "subtitle": "证明，佐证",
+    "category": "writing",
+    "source": "The Guardian",
+    "sourceCode": "TG",
+    "duration": "0:58",
+    "quoteMain": "Soaring carbon emission levels <mark>bear testimony to</mark> the inadequacy of current global environmental frameworks.",
+    "examples": [
+      {
+        "text": "The ancient ruins bear testimony to a sophisticated ancient civilization.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Task 2 段落中引出论据或证明某种现象存在的高级学术动词词组。",
+    "saved": false,
+    "id": 120,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to cast a shadow over",
+    "subtitle": "给……蒙上阴影",
+    "category": "writing",
+    "source": "The New York Times",
+    "sourceCode": "NY",
+    "duration": "1:10",
+    "quoteMain": "Economic instability continues <mark>to cast a shadow over</mark> prospects for sustainable urban development.",
+    "examples": [
+      {
+        "text": "The scandal cast a shadow over the entire administration.",
+        "src": "Oxford English Dictionary"
+      }
+    ],
+    "note": "Task 2 描述负面因素对经济、社会或个人前景造成影响时的深度表达。",
+    "saved": false,
+    "id": 121,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to pave the way for",
+    "subtitle": "为……铺平道路，创造条件",
+    "category": "writing",
+    "source": "The Atlantic",
+    "sourceCode": "TA",
+    "duration": "0:50",
+    "quoteMain": "Investment in foundational scientific research <mark>paves the way for</mark> future technological breakthroughs.",
+    "examples": [
+      {
+        "text": "The agreement paves the way for a lasting peace.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 论述政府投资、教育普及或科技进步长远效益的经典句型。",
+    "saved": false,
+    "id": 122,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to strike a delicate balance between",
+    "subtitle": "在……之间取得微妙的平衡",
+    "category": "writing",
+    "source": "The Economist",
+    "sourceCode": "TE",
+    "duration": "1:20",
+    "quoteMain": "Governments must <mark>strike a delicate balance between</mark> economic growth and environmental protection.",
+    "examples": [
+      {
+        "text": "Policy makers try to strike a delicate balance between privacy and security.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "Task 2 结尾段提出权衡对策或分析多方利益冲突时的最高频句式。",
+    "saved": false,
+    "id": 123,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to be inextricably linked with",
+    "subtitle": "与……密不可分",
+    "category": "writing",
+    "source": "BBC News",
+    "sourceCode": "BB",
+    "duration": "0:45",
+    "quoteMain": "Economic prosperity is often <mark>inextricably linked with</mark> the quality of public education.",
+    "examples": [
+      {
+        "text": "Cultural identity is inextricably linked with language preservation.",
+        "src": "BBC Culture"
+      }
+    ],
+    "note": "Task 2 论证两个核心要素之间强相关关系的学术替换表达。",
+    "saved": false,
+    "id": 124,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to incur exorbitant costs",
+    "subtitle": "产生高昂的费用",
+    "category": "writing",
+    "source": "Financial Times",
+    "sourceCode": "FT",
+    "duration": "1:02",
+    "quoteMain": "Failing to upgrade aging infrastructure will ultimately <mark>incur exorbitant costs</mark> for taxpayers.",
+    "examples": [
+      {
+        "text": "Importing specialized medical equipment can incur exorbitant costs.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "Task 2 分析忽视某个问题（如环保、基础设施维护）所带来的经济后果。",
+    "saved": false,
+    "id": 125,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to fall prey to",
+    "subtitle": "成为……的受害者，沦为……的牺牲品",
+    "category": "writing",
+    "source": "The Guardian",
+    "sourceCode": "TG",
+    "duration": "0:55",
+    "quoteMain": "Vulnerable consumers easily <mark>fall prey to</mark> sophisticated online financial scams.",
+    "examples": [
+      {
+        "text": "Many young people fall prey to unrealistic body image standards depicted in media.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "Task 2 论述人们受虚假信息、不良广告或不良习惯侵害时的书面语。",
+    "saved": false,
+    "id": 126,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to foster a culture of",
+    "subtitle": "培养……的氛围/文化",
+    "category": "writing",
+    "source": "The Atlantic",
+    "sourceCode": "TA",
+    "duration": "0:48",
+    "quoteMain": "Schools should <mark>foster a culture of</mark> critical thinking rather than rote memorization.",
+    "examples": [
+      {
+        "text": "Forward-thinking companies strive to foster a culture of continuous learning.",
+        "src": "Harvard Business Review"
+      }
+    ],
+    "note": "Task 2 教育与职场类话题提出建设性建议时的黄金搭配。",
+    "saved": false,
+    "id": 127,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to be fraught with difficulties",
+    "subtitle": "充满困难与风险",
+    "category": "writing",
+    "source": "The Economist",
+    "sourceCode": "TE",
+    "duration": "1:12",
+    "quoteMain": "Transitioning entirely to renewable energy sources <mark>is fraught with difficulties</mark> for developing nations.",
+    "examples": [
+      {
+        "text": "Implementing rapid legislative changes is fraught with difficulties.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "Task 2 深入分析某项改革或宏观政策落地难度时的地道书面表达。",
+    "saved": false,
+    "id": 128,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to transcend national borders",
+    "subtitle": "超越国界，跨国",
+    "category": "writing",
+    "source": "BBC News",
+    "sourceCode": "BB",
+    "duration": "0:40",
+    "quoteMain": "Environmental degradation is a pressing global challenge that <mark>transcends national borders</mark>.",
+    "examples": [
+      {
+        "text": "Cybersecurity threats are complex issues that transcend national borders.",
+        "src": "BBC News"
+      }
+    ],
+    "note": "Task 2 探讨全球化问题（如气候变化、网络安全、卫生健康）时的万能主旨句。",
+    "saved": false,
+    "id": 129,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to precipitate a crisis",
+    "subtitle": "促使危机爆发，加速危机到来",
+    "category": "writing",
+    "source": "The New York Times",
+    "sourceCode": "NY",
+    "duration": "1:08",
+    "quoteMain": "Sudden regulatory changes can <mark>precipitate a crisis</mark> in the housing market.",
+    "examples": [
+      {
+        "text": "Unchecked overconsumption risks precipitating an ecological crisis.",
+        "src": "The New York Times"
+      }
+    ],
+    "note": "Task 2 论述因不当政策或行为引发严重后果时的学术高级动词短语。",
+    "saved": false,
+    "id": 130,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to serve as a wake-up call",
+    "subtitle": "起到了警钟长鸣的作用",
+    "category": "writing",
+    "source": "The Guardian",
+    "sourceCode": "TG",
+    "duration": "0:52",
+    "quoteMain": "Recent extreme weather events should <mark>serve as a wake-up call</mark> for global climate action.",
+    "examples": [
+      {
+        "text": "The data breach served as a wake-up call for corporate cybersecurity.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "Task 2 总结灾难、事故或危机带来的警示意义的高级句型。",
+    "saved": false,
+    "id": 131,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to reap the long-term benefits",
+    "subtitle": "收获长期利益",
+    "category": "writing",
+    "source": "Financial Times",
+    "sourceCode": "FT",
+    "duration": "0:56",
+    "quoteMain": "Although initial investments are substantial, societies will <mark>reap the long-term benefits</mark> of green energy.",
+    "examples": [
+      {
+        "text": "Countries that prioritize early childhood education will reap the long-term benefits.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "Task 2 论证前期投入（如教育、环保、研发）回报时的正面论述结尾。",
+    "saved": false,
+    "id": 132,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to be subservient to",
+    "subtitle": "从属于，屈从于",
+    "category": "writing",
+    "source": "The Atlantic",
+    "sourceCode": "TA",
+    "duration": "1:18",
+    "quoteMain": "Economic metrics should not <mark>be subservient to</mark> human well-being and environmental sustainability.",
+    "examples": [
+      {
+        "text": "Individual creative expression must not be subservient to commercial pressures.",
+        "src": "The Atlantic"
+      }
+    ],
+    "note": "Task 2 表达价值优先排序或批判过度商业化时的批判性高级词组。",
+    "saved": false,
+    "id": 133,
+    "date": "2026-12-28",
+    "session": "noon"
+  },
+  {
+    "term": "to warrant serious consideration",
+    "subtitle": "值得认真对待/深思",
+    "category": "writing",
+    "source": "The Economist",
+    "sourceCode": "TE",
+    "duration": "1:00",
+    "quoteMain": "The proposal for a universal basic income <mark>warrants serious consideration</mark> by policymakers.",
+    "examples": [
+      {
+        "text": "This alternative approach to waste management warrants serious consideration.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "Task 2 在主体段提出建议或引入新观点时体现客观理性的高级表态句。",
+    "saved": false,
+    "id": 134,
+    "date": "2026-12-28",
+    "session": "noon"
+  }
+]
