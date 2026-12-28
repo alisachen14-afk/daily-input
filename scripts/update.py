@@ -79,6 +79,8 @@ prompt = f"""
    - quoteMain: 含 <mark>...</mark> 高亮核心表达的英文原句
    - examples: 数组，必须包含 1 条**权威词典**（Oxford / Cambridge / Collins / Longman / Merriam-Webster）针对该表达或其核心词汇的例句，格式为 {{"text": "...", "src": "Cambridge Dictionary"}}
    - note: 简洁中文用法点拨
+   - logicChain: 仅当 category 为 "writing" 时必填，用 "前提/原因 → 中间机制 → 最终结果" 的形式写出一条雅思 Task 2 因果推导链（对应教育/科技/文化/政府/职场/环保/人口/犯罪八大话题）；若为 "speaking" 则留空字符串 ""
+   - writingSentence: 仅当 category 为 "writing" 时必填，写出 1 句把该 term 自然嵌进上述 logicChain 的 6.5–7.5 分雅思写作完整示范句；若为 "speaking" 则留空字符串 ""
    - saved: false
 3. 严禁与以下近期已收录表达重复：{recent_avoid}
 
