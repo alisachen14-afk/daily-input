@@ -174,7 +174,8 @@
               ${item.date || ""} · ${item.session || ""} · ${item.category || ""} · ${item.source || ""}
               ${(() => {
                 const q = encodeURIComponent(item.term || "");
-                const dictUrl = `https://dictionary.cambridge.org/dictionary/english/${q}`;
+                const cleanTerm = (item.term || "").replace(/^to\s+/i, "").trim().toLowerCase();
+                const dictUrl = `https://dictionary.cambridge.org/search/direct/?datasetsearch=english&q=${encodeURIComponent(cleanTerm)}`;
                 const aiUrl = `https://www.google.com/search?udm=50&q=${q}`;
                 const hasArticle = item.sourceUrl && /^https?:\/\/.+/.test(item.sourceUrl) && item.sourceUrl.split('/').length > 4;
                 if (hasArticle) {
@@ -188,7 +189,7 @@
             <div class="note">${item.note || ""}</div>
           </article>
         `;
-      }).join("");
+      }).join("")
     }
 
     document.getElementById("refreshBtn").addEventListener("click", loadData);
