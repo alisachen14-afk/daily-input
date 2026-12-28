@@ -35,7 +35,7 @@ else:
     existing = []
 
 existing_terms = [item.get("term", "") for item in existing]
-recent_avoid = ", ".join(existing_terms[-120:])  # 传最近 120 条防止重复
+recent_avoid = ", ".join(existing_terms[-120:])
 next_id = max([int(item.get("id", 0)) for item in existing], default=100) + 1
 
 prompt = f"""
@@ -65,7 +65,30 @@ prompt = f"""
 }}
 """
 
-url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={API_KEY}"
+# 1. 自动查询当前 API Key 可用的模型列表
+list_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
+list_resp = requests.get(list_url, timeout=30)
+if list_resp.status_code != 200:
+    print("查询模型列表失败:", list_resp.status_code, list_resp.text)
+    list_resp.raise_for_status()
+
+available_models = []
+for m in list_resp.json().get("models", []):
+    methods = m.get("supportedGenerationMethods", [])
+    if "generateContent" in methods:
+        available_models.append(m["name"])  # 形如 "models/gemini-..."
+
+print("当前 Key 支持的模型有:", available_models)
+
+if not available_models:
+    raise RuntimeError("该 API Key 没有返回任何支持 generateContent 的模型。")
+
+# 优先挑选带 flash 的模型，否则用第一个可用模型
+chosen_model = next((m for m in available_models if "flash" in m.lower()), available_models[0])
+print("本次自动选用的模型:", chosen_model)
+
+# 2. 调用选中的模型生成内容
+url = f"https://generativelanguage.googleapis.com/v1beta/{chosen_model}:generateContent?key={API_KEY}"
 payload = {
     "contents": [{"parts": [{"text": prompt}]}],
     "generationConfig": {
@@ -75,10 +98,11 @@ payload = {
 }
 
 resp = requests.post(url, json=payload, timeout=120)
-resp.raise_for_status()
-raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+if resp.status_code != 200:
+    print("接口报错详情:", resp.status_code, resp.text)
+    resp.raise_for_status()
 
-# 兼容去掉可能残留的代码块包裹
+raw_text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
 raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
 raw_text = re.sub(r"\s*```$", "", raw_text)
 
