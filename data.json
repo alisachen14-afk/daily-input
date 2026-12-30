@@ -11749,5 +11749,787 @@
     "id": 581,
     "date": "2026-12-30",
     "session": "noon"
+  },
+  {
+    "term": "a sentimental value",
+    "subtitle": "情感价值",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "It's not about the price tag; a gift often carries <mark>a sentimental value</mark> that lasts forever.",
+    "examples": [
+      {
+        "text": "The ring wasn't worth much, but it had great sentimental value to her.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 1/2 谈论礼物或收藏品时，强调其精神意义而非物质价值。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 582,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "beat the winter blues",
+    "subtitle": "克服冬季抑郁",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:30",
+    "quoteMain": "Many people find it hard to <mark>beat the winter blues</mark> when the days get shorter and colder.",
+    "examples": [
+      {
+        "text": "A quick trip to the sun is often the best way to beat the winter blues.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "谈论季节或天气对情绪的影响时非常地道的表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 583,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "a morning pick-me-up",
+    "subtitle": "晨间提神物",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · The future of Vietnam’s coffee",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:30",
+    "quoteMain": "For most of us, a strong cup of coffee is the ultimate <mark>morning pick-me-up</mark>.",
+    "examples": [
+      {
+        "text": "I needed a pick-me-up, so I went out and bought some new clothes.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于 Part 1 谈论饮食习惯或日常作息（Routine）。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 584,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "leave someone hanging",
+    "subtitle": "让某人悬着/不回消息",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is ignoring someone ever OK?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:30",
+    "quoteMain": "It's quite rude to just <mark>leave someone hanging</mark> without a reply for days.",
+    "examples": [
+      {
+        "text": "Don't leave me hanging—what did she say?",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "描述社交场合或手机通讯中“不理人”的状态，比 ghosting 更温和一点点。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 585,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "information overload",
+    "subtitle": "信息过载",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is Gen Z getting less intelligent?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:30",
+    "quoteMain": "With social media, we are constantly dealing with <mark>information overload</mark>.",
+    "examples": [
+      {
+        "text": "The sheer amount of data available can lead to information overload.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论科技、媒体或教育负面影响的常用词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 586,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "single-use convenience",
+    "subtitle": "一次性便利",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are microplastics harming us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:30",
+    "quoteMain": "We have become far too reliant on <mark>single-use convenience</mark> at the expense of the planet.",
+    "examples": [
+      {
+        "text": "The government is banning single-use plastic straws and stirrers.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "讨论环保、购物或现代生活方式时非常地道的搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 587,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "mutual understanding",
+    "subtitle": "相互理解",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "Spending time together helps build <mark>mutual understanding</mark> between the young and the old.",
+    "examples": [
+      {
+        "text": "The two countries are trying to reach a mutual understanding.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "讨论人际关系、代沟或国际合作时的高频词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 588,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "a medical breakthrough",
+    "subtitle": "医学突破",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Could vaccines cure cancer?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:30",
+    "quoteMain": "This new research could be <mark>a medical breakthrough</mark> in the fight against serious diseases.",
+    "examples": [
+      {
+        "text": "Scientists are on the brink of a major breakthrough in cancer research.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 3 谈论科技进步、医疗或未来发展时必用。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 589,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "a blast of cold air",
+    "subtitle": "一阵冷风/冷气",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is aircon the answer to a heating world?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "There's nothing quite like <mark>a blast of cold air</mark> when you walk into a store on a hot day.",
+    "examples": [
+      {
+        "text": "The door opened and a blast of cold air swept into the room.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "地道描写体感，适用于 Part 1 天气或 Part 2 户外经历话题。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 590,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "a light snack",
+    "subtitle": "轻食/小零食",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What should you eat for a better night’s sleep?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:30",
+    "quoteMain": "If you're hungry before bed, try to have just <mark>a light snack</mark> like a banana.",
+    "examples": [
+      {
+        "text": "I only had time for a light snack at lunchtime.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论食物（Food）或晚间习惯时使用。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 591,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "store of value",
+    "subtitle": "价值储藏",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why has gold got so expensive?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:30",
+    "quoteMain": "People buy gold because it is seen as a reliable <mark>store of value</mark>.",
+    "examples": [
+      {
+        "text": "The currency has ceased to be a reliable store of value.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "讨论金钱、理财或传统观念时的高级表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 592,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "social lubricant",
+    "subtitle": "社交润滑剂",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are people drinking less alcohol?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:30",
+    "quoteMain": "For many, drinking alcohol acts as a <mark>social lubricant</mark> at parties.",
+    "examples": [
+      {
+        "text": "Food is a great social lubricant, helping people to relax and talk.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Part 3 讨论聚会、社交习惯或文化差异的绝佳词汇。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 593,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "wrenching pain",
+    "subtitle": "剧烈的痛苦",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why does heartbreak hurt so much?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:30",
+    "quoteMain": "Breaking up with someone can cause a truly <mark>wrenching pain</mark> that feels physical.",
+    "examples": [
+      {
+        "text": "It was a wrenching decision for him to leave his home country.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "描写强烈情感或艰难决定时的有力形容词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 594,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "an irresistible urge",
+    "subtitle": "不可抑制的冲动",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why do we itch?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:30",
+    "quoteMain": "When you have an itch, you feel <mark>an irresistible urge</mark> to scratch it.",
+    "examples": [
+      {
+        "text": "I had an almost irresistible urge to laugh.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描写习惯、冲动消费或生理反应时非常自然。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 595,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "fear of failure",
+    "subtitle": "对失败的恐惧",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is rejection good for us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pb0rd0",
+    "duration": "0:30",
+    "quoteMain": "Often, it's the <mark>fear of failure</mark> that stops us from trying new things.",
+    "examples": [
+      {
+        "text": "Many students fail because of a fear of failure rather than a lack of ability.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "谈论学习、工作挑战或个人成长（Growth）时的核心概念词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 596,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "a small gesture",
+    "subtitle": "小小的举动/心意",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "Even <mark>a small gesture</mark>, like a smile, can make an older person's day.",
+    "examples": [
+      {
+        "text": "They sent some flowers as a small gesture of thanks.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "谈论礼貌、乐于助人或社交礼仪时常用。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 597,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "unbearable heat",
+    "subtitle": "难以忍受的酷热",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is aircon the answer to a heating world?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "In some parts of the world, the <mark>unbearable heat</mark> makes it impossible to work outside.",
+    "examples": [
+      {
+        "text": "The heat was becoming unbearable, so we decided to go for a swim.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "形容极端天气的常用搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 598,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "a potent driver of",
+    "subtitle": "……的强力驱动力",
+    "category": "writing",
+    "source": "The Economist · 2026-12-15",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Technological innovation remains <mark>a potent driver of</mark> long-term economic growth.",
+    "examples": [
+      {
+        "text": "Advertising is a potent driver of consumer demand.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于取代 generic 的 'cause' 或 'reason'，语气更强有力且学术。",
+    "logicChain": "数字技术普及 → 提升产业生产效率 → 成为经济增长的强力驱动力",
+    "writingSentence": "The integration of artificial intelligence into manufacturing serves as a potent driver of industrial efficiency, ultimately bolstering national competitiveness.",
+    "saved": false,
+    "id": 599,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "the lifeblood of",
+    "subtitle": "……的生命线/命脉",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-20",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Data has become <mark>the lifeblood of</mark> the modern digital economy.",
+    "examples": [
+      {
+        "text": "Tourism is the lifeblood of the local economy.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "比喻修辞，强调某事物对整体运作的极端重要性。",
+    "logicChain": "高质量教育 → 培养创新人才 → 成为知识经济持续发展的命脉",
+    "writingSentence": "Specialized education is the lifeblood of a knowledge-based economy, as it provides the high-skilled workforce necessary for sustained innovation.",
+    "saved": false,
+    "id": 600,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "galvanizing public support for",
+    "subtitle": "激起公众对……的支持",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-05",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Recent environmental disasters have been instrumental in <mark>galvanizing public support for</mark> greener policies.",
+    "examples": [
+      {
+        "text": "The campaign succeeded in galvanizing public opinion against the new law.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于政府、社会运动及环保类话题，描述舆论转变。",
+    "logicChain": "极端天气频发 → 公众环保意识觉醒 → 激起对低碳政策的大力支持",
+    "writingSentence": "Documentaries highlighting the plight of endangered species are effective in galvanizing public support for more stringent conservation laws.",
+    "saved": false,
+    "id": 601,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "jeopardize the long-term viability of",
+    "subtitle": "危及……的长期可行性/生存",
+    "category": "writing",
+    "source": "The New York Times · 2026-10-12",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Over-exploitation of natural resources could <mark>jeopardize the long-term viability of</mark> local ecosystems.",
+    "examples": [
+      {
+        "text": "Excessive debt could jeopardize the viability of the entire project.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "用于分析负面趋势带来的深远后果，语气严谨。",
+    "logicChain": "过度城市化 → 挤占农田与自然资源 → 危及农业生产的长期生存能力",
+    "writingSentence": "If urban expansion remains unchecked, it may jeopardize the long-term viability of food security in developing regions.",
+    "saved": false,
+    "id": 602,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "foster a culture of innovation",
+    "subtitle": "培养创新文化",
+    "category": "writing",
+    "source": "The Atlantic · 2026-11-15",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Governments must invest in R&D to <mark>foster a culture of innovation</mark> within the private sector.",
+    "examples": [
+      {
+        "text": "The company aims to foster a culture of innovation and creativity among its employees.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "教育或科技类话题的高频固定搭配。",
+    "logicChain": "政府提供财政补贴 → 降低企业研发风险 → 在全社会培养创新文化",
+    "writingSentence": "By increasing investment in science and technology, a nation can foster a culture of innovation that drives future prosperity.",
+    "saved": false,
+    "id": 603,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "exacerbate the burden on",
+    "subtitle": "加重……的负担",
+    "category": "writing",
+    "source": "The Economist · 2026-12-28",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The aging population will inevitably <mark>exacerbate the burden on</mark> the public healthcare system.",
+    "examples": [
+      {
+        "text": "High interest rates only exacerbate the burden on small businesses.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于讨论社会压力、政府财政或公共设施面临的挑战。",
+    "logicChain": "人口老龄化加剧 → 慢性病发病率上升 → 加重公共医疗系统的财政负担",
+    "writingSentence": "The rapid influx of rural migrants into cities can exacerbate the burden on urban infrastructure, leading to traffic congestion and housing shortages.",
+    "saved": false,
+    "id": 604,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "bridge the yawning gap between",
+    "subtitle": "缩小……之间的巨大鸿沟",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-30",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Urgent reforms are needed to <mark>bridge the yawning gap between</mark> the rich and the poor.",
+    "examples": [
+      {
+        "text": "There is a yawning gap between the two sides in the dispute.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Yawning 形容“巨大的”，常用于描述贫富、教育或数字鸿沟。",
+    "logicChain": "普及远程教育 → 偏远地区获得优质资源 → 缩小城乡教育水平之间的巨大鸿沟",
+    "writingSentence": "Technological interventions in rural schools are essential to bridge the yawning gap between urban and rural educational outcomes.",
+    "saved": false,
+    "id": 605,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "be a precursor to",
+    "subtitle": "是……的前兆/先导",
+    "category": "writing",
+    "source": "The Guardian · 2026-10-25",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The decline in local traditional crafts may <mark>be a precursor to</mark> a wider loss of cultural identity.",
+    "examples": [
+      {
+        "text": "High blood pressure can be a precursor to more serious heart conditions.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于描述事物发展的因果联系或预测后续趋势。",
+    "logicChain": "青少年沉迷虚拟社交 → 现实社交能力退化 → 成为心理健康问题的先导",
+    "writingSentence": "A lack of physical exercise in childhood can be a precursor to chronic health conditions in later life.",
+    "saved": false,
+    "id": 606,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "reap the dividends of",
+    "subtitle": "收获……带来的红利",
+    "category": "writing",
+    "source": "The New York Times · 2026-12-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Nations that invest in green energy today will <mark>reap the dividends of</mark> a cleaner economy tomorrow.",
+    "examples": [
+      {
+        "text": "The company is starting to reap the dividends of its extensive research.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "比喻获得长期回报，常用于经济、教育或环保话题。",
+    "logicChain": "政府推行职业技能培训 → 提升劳动力素质 → 收获产业转型带来的红利",
+    "writingSentence": "Society will reap the dividends of early childhood education through reduced crime rates and a more competent workforce.",
+    "saved": false,
+    "id": 607,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "be a cornerstone of societal progress",
+    "subtitle": "是社会进步的基石",
+    "category": "writing",
+    "source": "The Atlantic · 2026-11-28",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Equal access to information must <mark>be a cornerstone of societal progress</mark> in the 21st century.",
+    "examples": [
+      {
+        "text": "Freedom of speech is the cornerstone of democracy.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "比喻核心支撑，用于强调某种价值观或制度的重要性。",
+    "logicChain": "完善法律制度 → 保护知识产权 → 成为社会技术进步的基石",
+    "writingSentence": "A robust legal system that protects intellectual property is widely considered to be a cornerstone of societal progress in any modern nation.",
+    "saved": false,
+    "id": 608,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "curb the spread of",
+    "subtitle": "抑制……的蔓延",
+    "category": "writing",
+    "source": "The Economist · 2026-12-10",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Strict regulations on digital content are necessary to <mark>curb the spread of</mark> fake news.",
+    "examples": [
+      {
+        "text": "Measures were taken to curb the spread of the disease.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "适用于犯罪、疾病、虚假信息或不良习气的治理话题。",
+    "logicChain": "提升网民媒介素养 → 增强对虚假信息的鉴别力 → 抑制谣言在社交媒体的蔓延",
+    "writingSentence": "Educational campaigns are more effective than censorship in helping to curb the spread of misinformation online.",
+    "saved": false,
+    "id": 609,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "incentivize the transition to",
+    "subtitle": "激励向……转型",
+    "category": "writing",
+    "source": "Financial Times · 2026-10-08",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Tax breaks are often used to <mark>incentivize the transition to</mark> electric vehicles.",
+    "examples": [
+      {
+        "text": "The government should incentivize people to use public transport.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于讨论政府政策如何引导企业或个人行为。",
+    "logicChain": "实施碳排放征税 → 增加化石能源使用成本 → 激励工业向清洁能源转型",
+    "writingSentence": "Financial rewards for sustainable farming can incentivize the transition to more eco-friendly agricultural practices.",
+    "saved": false,
+    "id": 610,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "exert a deleterious effect on",
+    "subtitle": "对……产生有害影响",
+    "category": "writing",
+    "source": "The Guardian · 2026-11-12",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Extended exposure to noise pollution can <mark>exert a deleterious effect on</mark> mental health.",
+    "examples": [
+      {
+        "text": "Divorce can have a deleterious effect on children.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Deleterious 是 harmful 的高级替代词，适合学术写作。",
+    "logicChain": "不规律的饮食习惯 → 干扰新陈代谢系统 → 对长期身体健康产生有害影响",
+    "writingSentence": "The excessive consumption of processed foods can exert a deleterious effect on children's physical development.",
+    "saved": false,
+    "id": 611,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "be a defining feature of",
+    "subtitle": "是……的一个显著特征",
+    "category": "writing",
+    "source": "The New York Times · 2026-12-20",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Cultural diversity has long <mark>be a defining feature of</mark> successful metropolitan areas.",
+    "examples": [
+      {
+        "text": "The use of bright colors is a defining feature of his painting style.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于概括某个时代、现象或社会的本质特征。",
+    "logicChain": "全球化加速 → 跨国人才流动频繁 → 成为现代都市多元文化的显著特征",
+    "writingSentence": "Technological integration has become a defining feature of modern education, reshaping how students interact with information.",
+    "saved": false,
+    "id": 612,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "underpin the foundations of",
+    "subtitle": "巩固……的基础",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-18",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Solid primary education is needed to <mark>underpin the foundations of</mark> lifelong learning.",
+    "examples": [
+      {
+        "text": "These statistics underpin the entire argument.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于说明某因素对另一事物（如成功、稳定、发展）的支撑作用。",
+    "logicChain": "重视基础科学研究 → 积累核心技术储备 → 巩固国家工业实力的基础",
+    "writingSentence": "Strong ethical values taught at home underpin the foundations of a responsible and harmonious society.",
+    "saved": false,
+    "id": 613,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "amplify the voices of",
+    "subtitle": "放大……的声音（使更受关注）",
+    "category": "writing",
+    "source": "The Economist · 2026-11-25",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Digital platforms have the potential to <mark>amplify the voices of</mark> marginalized communities.",
+    "examples": [
+      {
+        "text": "The campaign aims to amplify the voices of domestic workers.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "常用于讨论媒体、互联网对弱势群体或社会公平的影响。",
+    "logicChain": "社交媒体门槛降低 → 弱势群体获得发声渠道 → 放大底层民众对政策改革的声音",
+    "writingSentence": "Internet-based advocacy groups are crucial because they amplify the voices of those who are often ignored by mainstream media.",
+    "saved": false,
+    "id": 614,
+    "date": "2026-12-30",
+    "session": "evening"
+  },
+  {
+    "term": "be an essential component of",
+    "subtitle": "是……的一个必不可少的组成部分",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-05",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Critical thinking should <mark>be an essential component of</mark> the modern school curriculum.",
+    "examples": [
+      {
+        "text": "Self-discipline is an essential component of success.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "用于描述某要素在复杂系统或过程中的必要性。",
+    "logicChain": "国际贸易往来 → 资源跨国优化配置 → 成为全球经济复苏必不可少的组成部分",
+    "writingSentence": "International collaboration is an essential component of any effective strategy to combat climate change.",
+    "saved": false,
+    "id": 615,
+    "date": "2026-12-30",
+    "session": "evening"
   }
 ]
