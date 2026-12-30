@@ -12531,5 +12531,787 @@
     "id": 615,
     "date": "2026-12-30",
     "session": "evening"
+  },
+  {
+    "term": "tailor-made",
+    "subtitle": "量身定制的",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "A <mark>tailor-made</mark> gift shows that you have really thought about what the person likes.",
+    "examples": [
+      {
+        "text": "The project was tailor-made for his specific skills.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 谈论礼物或 Part 2 描述一件心爱之物时，强调礼物的高契合度。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 616,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "lift the spirits",
+    "subtitle": "提振精神；使心情愉悦",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:30",
+    "quoteMain": "Finding ways to <mark>lift the spirits</mark> during the dark winter months is essential for mental health.",
+    "examples": [
+      {
+        "text": "A warm cup of tea always helps to lift my spirits on a rainy day.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "适用于 Part 1 谈论天气、心情或爱好如何让人放松的场景。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 617,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "a caffeine hit",
+    "subtitle": "摄入咖啡因带来的快感/提神感",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · The future of Vietnam’s coffee",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:30",
+    "quoteMain": "Many office workers rely on <mark>a caffeine hit</mark> to get through the morning meeting.",
+    "examples": [
+      {
+        "text": "I really need a caffeine hit before I can start work.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 'Morning Routine' 或 'Coffee/Tea' 话题的绝佳地道表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 618,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "leave someone on read",
+    "subtitle": "已读不回",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is ignoring someone ever OK?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:30",
+    "quoteMain": "It can be very frustrating when a friend <mark>leaves you on read</mark> for days.",
+    "examples": [
+      {
+        "text": "I hate being left on read; it's just plain rude.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Part 1 社交媒体或 Part 3 人际沟通话题，描述现代通讯中的尴尬现象。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 619,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "a digital native",
+    "subtitle": "数字原住民",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is Gen Z getting less intelligent?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:30",
+    "quoteMain": "Being <mark>a digital native</mark> doesn't necessarily mean you have high levels of critical thinking.",
+    "examples": [
+      {
+        "text": "Digital natives are used to having information at their fingertips.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 探讨代际差异或科技对教育的影响时，指代从小接触互联网的年轻人。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 620,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "leach into",
+    "subtitle": "渗透进；渗漏入",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are microplastics harming us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:30",
+    "quoteMain": "Chemicals from plastic packaging can <mark>leach into</mark> our food and water.",
+    "examples": [
+      {
+        "text": "Pesticides used on farms can leach into the groundwater.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 3 环保或健康话题，描述污染物质进入生态系统或人体的地道动词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 621,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "pass the torch",
+    "subtitle": "传递火炬；移交责任/传统",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "It is important for older craftsmen to <mark>pass the torch</mark> to the younger generation.",
+    "examples": [
+      {
+        "text": "The CEO is ready to pass the torch to his successor after 20 years.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Part 3 讨论文化传承、职场更替或家庭价值观传递。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 622,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "a silver bullet",
+    "subtitle": "灵丹妙药；万能钥匙",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Could vaccines cure cancer?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:30",
+    "quoteMain": "While vaccines are promising, they are not <mark>a silver bullet</mark> for all types of cancer.",
+    "examples": [
+      {
+        "text": "There is no silver bullet for the country's economic problems.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论社会问题解决方案时，用于强调没有简单的解决方法。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 623,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "crank up the AC",
+    "subtitle": "调大空调",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is aircon the answer to a heating world?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "When the heatwave hits, most people just <mark>crank up the AC</mark> without thinking about the cost.",
+    "examples": [
+      {
+        "text": "It was so hot in the room that we had to crank up the air conditioning.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论夏日天气或 Part 3 探讨能源消耗时极具画面感的口语词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 624,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "drift off",
+    "subtitle": "不知不觉地睡着",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What should you eat for a better night’s sleep?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:30",
+    "quoteMain": "Drinking warm milk might help some people <mark>drift off</mark> more easily.",
+    "examples": [
+      {
+        "text": "I was just beginning to drift off when the phone rang.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 睡眠话题或 Part 2 描述一次疲惫的经历。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 625,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "a safe bet",
+    "subtitle": "稳妥的选择；十拿九稳的事",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why has gold got so expensive?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:30",
+    "quoteMain": "Investing in gold is often seen as <mark>a safe bet</mark> during times of economic uncertainty.",
+    "examples": [
+      {
+        "text": "It’s a safe bet that the company will make a profit this year.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论职业规划、投资或社会趋势时的地道习语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 626,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "stay sober",
+    "subtitle": "保持清醒；不喝酒",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are people drinking less alcohol?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:30",
+    "quoteMain": "More young people are choosing to <mark>stay sober</mark> at social events these days.",
+    "examples": [
+      {
+        "text": "I have to stay sober tonight because I'm driving.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 1 & 3 谈论社交习惯、健康生活方式或派对。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 627,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "tug at the heartstrings",
+    "subtitle": "触动心弦；引起同情",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why does heartbreak hurt so much?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:30",
+    "quoteMain": "Movies about lost pets always <mark>tug at the heartstrings</mark>.",
+    "examples": [
+      {
+        "text": "The story of the orphans really tugged at my heartstrings.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 描述电影、歌曲或书对自己的情感影响。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 628,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "have an itch to",
+    "subtitle": "渴望做某事",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why do we itch?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:30",
+    "quoteMain": "After two years at home, many people <mark>had an itch to</mark> travel abroad again.",
+    "examples": [
+      {
+        "text": "He has an itch to see the world before he settles down.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "Part 1 谈论旅行计划或个人爱好的生动表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 629,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "step out of one's comfort zone",
+    "subtitle": "走出舒适区",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is rejection good for us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pb0rd0",
+    "duration": "0:30",
+    "quoteMain": "Growth often happens when you are willing to <mark>step out of your comfort zone</mark>.",
+    "examples": [
+      {
+        "text": "You have to step out of your comfort zone if you want to achieve anything.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 2 描述一次挑战或 Part 3 讨论个人发展时的高频短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 630,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "go down a treat",
+    "subtitle": "大受欢迎；非常成功",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "The home-made cake <mark>went down a treat</mark> at the party.",
+    "examples": [
+      {
+        "text": "A cold beer would go down a treat right now.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论食物、礼物或 Part 2 描述聚会场景。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 631,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "brace oneself for",
+    "subtitle": "为（困难或不快）做准备",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:30",
+    "quoteMain": "Citizens must <mark>brace themselves for</mark> the coldest week of the year.",
+    "examples": [
+      {
+        "text": "The city is bracing itself for the arrival of the hurricane.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论考试压力或 Part 2 描述一次艰难的经历。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 632,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "a cornerstone of civic stability",
+    "subtitle": "公民稳定的基石",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-12",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Access to quality public education is widely regarded as <mark>a cornerstone of civic stability</mark>.",
+    "examples": [
+      {
+        "text": "Trust in the legal system is a cornerstone of a democratic society.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于教育或政府话题，强调某项制度对社会长治久安的决定性作用。",
+    "logicChain": "优质教育 → 培养批判性思维与共情能力 → 成为公民稳定的基石（教育/政府话题）",
+    "writingSentence": "Quality education fosters critical thinking and empathy among the youth, which ultimately acts as a cornerstone of civic stability in a diversifying society.",
+    "saved": false,
+    "id": 633,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "precipitate a decline in",
+    "subtitle": "导致...骤降/衰落",
+    "category": "writing",
+    "source": "The Economist · 2026-10-05",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Unregulated automation could <mark>precipitate a decline in</mark> middle-class employment opportunities.",
+    "examples": [
+      {
+        "text": "The crisis precipitated a decline in the value of the currency.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 描述负面因果关系的高级动词，比 'lead to' 更具学术深度。",
+    "logicChain": "不受监管的自动化 → 取代入门级岗位 → 导致社会流动性的骤降（科技/职场话题）",
+    "writingSentence": "Unregulated automation tends to replace entry-level jobs, which may precipitate a decline in social mobility for the next generation.",
+    "saved": false,
+    "id": 634,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "curtail the autonomy of",
+    "subtitle": "削减...的自主权",
+    "category": "writing",
+    "source": "The Guardian · 2026-09-18",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Excessive surveillance technologies may <mark>curtail the autonomy of</mark> individual citizens.",
+    "examples": [
+      {
+        "text": "The new law will significantly curtail the autonomy of local councils.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "适用于科技、法律或工作话题，探讨监控或管理对个体自由的影响。",
+    "logicChain": "过度监控 → 产生被时刻注视的心理负担 → 削减个体的行为自主权（科技/法律话题）",
+    "writingSentence": "Heavy surveillance creates a sense of constant monitoring, which inevitably curtails the autonomy of individuals in public spaces.",
+    "saved": false,
+    "id": 635,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "be symptomatic of",
+    "subtitle": "是...的征兆/表现",
+    "category": "writing",
+    "source": "New York Times · 2026-12-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "The rising levels of student anxiety are <mark>symptomatic of</mark> a hyper-competitive academic environment.",
+    "examples": [
+      {
+        "text": "The city's traffic problems are symptomatic of a deeper failure in urban planning.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于分析社会现象背后的深层原因。",
+    "logicChain": "青少年焦虑增加 → 反映出职场竞争的白热化 → 是现代社会压力的典型表现（社会话题）",
+    "writingSentence": "Increasing youth anxiety is often symptomatic of the hyper-competitive nature of modern job markets and the obsession with academic credentials.",
+    "saved": false,
+    "id": 636,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "engender a sense of communal belonging",
+    "subtitle": "产生社区归属感",
+    "category": "writing",
+    "source": "The Atlantic · 2026-08-22",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Public parks and libraries are essential to <mark>engender a sense of communal belonging</mark>.",
+    "examples": [
+      {
+        "text": "The festival helps to engender a sense of community among the residents.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "探讨城市规划、文化活动或社区建设时的加分表达。",
+    "logicChain": "社区绿地建设 → 提供社交互动场所 → 增强居民的社区归属感（建筑/社会话题）",
+    "writingSentence": "The provision of neighborhood green spaces provides vital venues for social interaction, thereby engendering a sense of communal belonging.",
+    "saved": false,
+    "id": 637,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "exert an overarching influence on",
+    "subtitle": "对...产生支配性/全局性影响",
+    "category": "writing",
+    "source": "The Economist · 2026-11-20",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Algorithms now <mark>exert an overarching influence on</mark> the information consumers receive.",
+    "examples": [
+      {
+        "text": "The weather exerts an overarching influence on the economy of this region.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "描述某种因素在全局范围内起主导作用。",
+    "logicChain": "数字算法 → 控制信息流向 → 对公众舆论产生支配性影响（科技/媒体话题）",
+    "writingSentence": "Digital algorithms now control the flow of information, exerting an overarching influence on public opinion and political discourse.",
+    "saved": false,
+    "id": 638,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "be instrumental in",
+    "subtitle": "在...中起重要作用",
+    "category": "writing",
+    "source": "Financial Times · 2026-07-15",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "International cooperation will <mark>be instrumental in</mark> meeting carbon reduction targets.",
+    "examples": [
+      {
+        "text": "She was instrumental in bringing about the new legislation.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "比 'play a role in' 更正式，强调工具性或关键性的贡献。",
+    "logicChain": "国际协作 → 整合资源与政策 → 在应对全球气候变化中起重要作用（环保话题）",
+    "writingSentence": "International cooperation is instrumental in addressing global climate change as it facilitates the sharing of green technologies.",
+    "saved": false,
+    "id": 639,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "exacerbate structural inequalities",
+    "subtitle": "加剧结构性不平等",
+    "category": "writing",
+    "source": "The Guardian · 2026-05-10",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "The digital divide threatens to <mark>exacerbate structural inequalities</mark> in the education system.",
+    "examples": [
+      {
+        "text": "The tax cuts will only exacerbate structural inequalities between the rich and the poor.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "讨论贫富差距、教育公平或性别话题时的深度词组。",
+    "logicChain": "技术获取不平等 → 拉大数字鸿沟 → 加剧教育领域的结构性不平等（教育/科技话题）",
+    "writingSentence": "Unequal access to technology leads to a widening digital divide, which further exacerbates structural inequalities in modern education.",
+    "saved": false,
+    "id": 640,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "underpin the viability of",
+    "subtitle": "支撑...的可行性/生存",
+    "category": "writing",
+    "source": "New York Times · 2026-04-12",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Reliable public transport is necessary to <mark>underpin the viability of</mark> mega-cities.",
+    "examples": [
+      {
+        "text": "Research data underpins the viability of the proposed new treatment.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于城市发展、经济政策或商业模式话题。",
+    "logicChain": "完善的基础设施 → 支持日常经济活动 → 支撑城市中心的可持续生存（城市话题）",
+    "writingSentence": "Robust infrastructure supports diverse economic activities, which underpins the viability of modern urban centers.",
+    "saved": false,
+    "id": 641,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "provide a safeguard against",
+    "subtitle": "为...提供保障/预防",
+    "category": "writing",
+    "source": "The Atlantic · 2026-03-30",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Universal basic income could <mark>provide a safeguard against</mark> poverty caused by AI automation.",
+    "examples": [
+      {
+        "text": "The new law provides a safeguard against unfair dismissal.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "探讨社会福利、法律保障或环境保护时的常用表达。",
+    "logicChain": "全民基本收入 → 确保最低财务底线 → 为人工智能导致的贫困提供保障（社会/科技话题）",
+    "writingSentence": "Universal basic income ensures a financial floor for all citizens, providing a safeguard against poverty caused by AI-driven job displacement.",
+    "saved": false,
+    "id": 642,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "stifle individual creativity",
+    "subtitle": "扼杀个人创造力",
+    "category": "writing",
+    "source": "The Economist · 2026-02-14",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Rote memorization and standardized testing often <mark>stifle individual creativity</mark>.",
+    "examples": [
+      {
+        "text": "Too many rules can stifle individual creativity in the workplace.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "教育话题批评传统教学模式的利器。",
+    "logicChain": "标准化考试 → 优先考虑死记硬背 → 扼杀学生的个人创造力（教育话题）",
+    "writingSentence": "An over-reliance on standardized testing prioritizes rote memorization, which ultimately stifles individual creativity in students.",
+    "saved": false,
+    "id": 643,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "be a prerequisite for",
+    "subtitle": "是...的前提条件",
+    "category": "writing",
+    "source": "Financial Times · 2026-01-20",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "A stable regulatory environment is <mark>a prerequisite for</mark> long-term foreign investment.",
+    "examples": [
+      {
+        "text": "Passing this exam is a prerequisite for the course.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "逻辑严密的写作必备词，强调某因素的必要性。",
+    "logicChain": "稳定的监管环境 → 吸引外国投资 → 成为国家经济增长的前提条件（政府/经济话题）",
+    "writingSentence": "A stable regulatory environment attracts significant foreign investment, which is a prerequisite for national economic growth.",
+    "saved": false,
+    "id": 644,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "distort the perception of",
+    "subtitle": "扭曲对...的认知",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-15",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Social media filters can <mark>distort the perception of</mark> beauty among teenagers.",
+    "examples": [
+      {
+        "text": "The media's coverage can distort the perception of the crime rate.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "分析媒体影响、社会偏见或心理健康话题。",
+    "logicChain": "社交媒体滤镜 → 展示被美化的现实 → 扭曲青少年对真实美感的认知（媒体/心理话题）",
+    "writingSentence": "Social media filters present idealized versions of reality, which often distort the perception of beauty among vulnerable teenagers.",
+    "saved": false,
+    "id": 645,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "promote the cross-pollination of ideas",
+    "subtitle": "促进思想的交叉融合",
+    "category": "writing",
+    "source": "New York Times · 2026-11-28",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Multicultural environments <mark>promote the cross-pollination of ideas</mark> and innovation.",
+    "examples": [
+      {
+        "text": "The conference was designed to promote the cross-pollination of ideas between different disciplines.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "讨论多元文化、职场多样性或学术交流的高级表达。",
+    "logicChain": "多元文化职场 → 汇聚不同视角 → 促进思想的交叉融合（文化/职场话题）",
+    "writingSentence": "Multicultural workplaces bring together diverse perspectives, which effectively promotes the cross-pollination of ideas and fosters innovation.",
+    "saved": false,
+    "id": 646,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "be contingent upon",
+    "subtitle": "取决于；以...为条件",
+    "category": "writing",
+    "source": "The Atlantic · 2026-10-10",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "The success of the policy is <mark>contingent upon</mark> the active participation of the public.",
+    "examples": [
+      {
+        "text": "Our success is contingent upon your support.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "表达条件关系时比 'depend on' 更具学术厚度。",
+    "logicChain": "成功的城市规划 → 整合交通与住房 → 取决于公共政策的有效执行（城市/政府话题）",
+    "writingSentence": "Successful urban planning is contingent upon the seamless integration of public transport networks and affordable housing.",
+    "saved": false,
+    "id": 647,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "mitigate the adverse effects of",
+    "subtitle": "缓解...的负面影响",
+    "category": "writing",
+    "source": "The Economist · 2026-09-05",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Carbon taxes are designed to <mark>mitigate the adverse effects of</mark> industrial pollution.",
+    "examples": [
+      {
+        "text": "The government has implemented measures to mitigate the adverse effects of the recession.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "描述政策或行动如何减轻问题。注意与 'alleviate' 的通用性。",
+    "logicChain": "征收碳税 → 遏制高排放行为 → 缓解全球变暖的负面影响（环保话题）",
+    "writingSentence": "Carbon taxes discourage high-emission behaviors, thereby helping to mitigate the adverse effects of global warming.",
+    "saved": false,
+    "id": 648,
+    "date": "2026-12-31",
+    "session": "morning"
+  },
+  {
+    "term": "fuel the proliferation of",
+    "subtitle": "刺激/助长...的激增",
+    "category": "writing",
+    "source": "Financial Times · 2026-08-12",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:45",
+    "quoteMain": "Easy access to credit can <mark>fuel the proliferation of</mark> household debt.",
+    "examples": [
+      {
+        "text": "The internet has fueled the proliferation of fake news.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "描述负面事物（如债务、谣言、武器等）快速增长的强力动词。",
+    "logicChain": "过度消费文化 → 鼓励借贷行为 → 助长了家庭债务的激增（经济/社会话题）",
+    "writingSentence": "A culture of over-consumption often encourages excessive borrowing, which fuels the proliferation of household debt.",
+    "saved": false,
+    "id": 649,
+    "date": "2026-12-31",
+    "session": "morning"
   }
 ]
