@@ -184,26 +184,30 @@
                 return ` · <a href="${aiUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">Google AI 解释 ↗</a> · <a href="${dictUrl}" target="_blank" rel="noopener noreferrer" style="color:#111111;text-decoration:underline;">剑桥词典 ↗</a>`;
               })()}
             </div>
-            <div class="quote">${item.quoteMain || ""}</div>
-            ${ex}
-            <div class="note">${item.note || ""}</div>
-            ${item.logicChain ? `<div class="note"><strong>逻辑链：</strong>${item.logicChain}</div>` : ""}
-                    ${item.writingSentence ? `<div class="note"><strong>造句示范：</strong>${item.writingSentence}</div>` : ""}
-                    ${item.category === "speaking" ? `
-                        <div class="note" style="margin-top:8px;">
-                            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
-                                <button type="button" class="rec-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" style="padding:3px 10px;border:1px solid #000;background:#fff;cursor:pointer;">开始录音</button>
-                                <span class="rec-status" data-id="${item.id}" style="font-size:12px;color:#555;"></span>
-                            </div>
-                            <audio class="rec-audio" data-id="${item.id}" controls style="display:none;width:100%;margin-top:6px;height:32px;"></audio>
-                            <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;margin-top:6px;" placeholder="录音时会自动转写英文（也可以手动补充修改）..."></textarea>
-                            <button type="button" class="ai-check-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" data-cat="speaking" style="margin-top:4px;padding:3px 8px;border:1px solid #000;background:#fff;cursor:pointer;">单句口语 AI 批改 ↗</button>
-                        </div>
-                    ` : `
-                        <div class="note" style="margin-top:8px;">
-                            <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;" placeholder="在这里用这个表达造句..."></textarea>
-                            <button type="button" class="ai-check-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" data-cat="writing" style="margin-top:4px;padding:3px 8px;border:1px solid #000;background:#fff;cursor:pointer;">单句写作 AI 批改 ↗</button>
-                        </div>
+         <div class="quote">${item.quoteMain || ""}</div>
+${ex}
+<div class="note">${item.note || ""}</div>
+${item.logicChain ? `<div class="note"><strong>逻辑链: </strong>${item.logicChain}</div>` : ""}
+${item.writingSentence ? `<details class="demo-box" style="margin-top:6px;"><summary style="cursor:pointer;font-size:12px;color:#333;">▸ 点击查看造句示范</summary><div class="note" style="margin-top:4px;padding:6px 8px;border-left:2px solid #000;">${item.writingSentence}</div></details>` : ""}
+<details class="practice-box" style="margin-top:8px;">
+    <summary style="cursor:pointer;font-size:12px;color:#333;">${item.category === "speaking" ? "▸ 展开口语录音练习" : "▸ 展开造句练习"}</summary>
+    ${item.category === "speaking" ? `
+        <div class="note" style="margin-top:6px;">
+            <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <button type="button" class="rec-btn" data-id="${item.id}" data-term="${(item.term || "").replace(/"/g, "&quot;")}" style="padding:3px 10px;border:1px solid #000;background:#fff;cursor:pointer;">开始录音</button>
+                <span class="rec-status" data-id="${item.id}" style="font-size:12px;color:#555;"></span>
+            </div>
+            <audio class="rec-audio" data-id="${item.id}" controls style="display:none;width:100%;margin-top:6px;height:32px;"></audio>
+            <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;margin-top:6px;" placeholder="录音时会自动转写英文（也可以手动补充修改）..."></textarea>
+        </div>
+    ` : `
+        <div class="note" style="margin-top:6px;">
+            <textarea data-id="${item.id}" class="my-sentence" rows="2" style="width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;font-family:inherit;" placeholder="在这里用这个表达造句..."></textarea>
+        </div>
+    `}
+</details>
+                        `}
+                    </details>
                     `}
           </article>
         `;
