@@ -14095,5 +14095,855 @@
     "id": 683,
     "date": "2026-12-31",
     "session": "noon"
+  },
+  {
+    "term": "hit the mark",
+    "subtitle": "达到目的；产生预期效果",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "If you give someone exactly what they want, you've definitely <mark>hit the mark</mark>.",
+    "examples": [
+      {
+        "text": "Her comments really hit the mark.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The marketing campaign failed to hit the mark with younger consumers.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语中形容礼物、建议或策略非常精准且有效，Part 1 谈论礼物或购物时极佳。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 684,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "hunker down",
+    "subtitle": "蹲守；准备长期应对（困难环境）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:45",
+    "quoteMain": "In the UK, many people just want to <mark>hunker down</mark> and wait for spring.",
+    "examples": [
+      {
+        "text": "We hunkered down in the cabin and waited for the blizzard to pass.",
+        "src": "Merriam-Webster"
+      },
+      {
+        "text": "The company is hunkering down for a long economic recession.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "生动描述在寒冷冬天或逆境中“宅”在家里或保存实力的状态。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 685,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a far cry from",
+    "subtitle": "与...有天壤之别",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · The future of Vietnam’s coffee",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:40",
+    "quoteMain": "Modern specialty coffee is <mark>a far cry from</mark> the instant coffee of the past.",
+    "examples": [
+      {
+        "text": "This flat is a far cry from the house they used to live in.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "The reality of the job was a far cry from the description in the ad.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 1 或 Part 3 比较过去与现在的巨大差异时，比 significantly different 更地道。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 686,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "ghost someone",
+    "subtitle": "突然断绝联系；玩消失",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is ignoring someone ever OK?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:50",
+    "quoteMain": "It’s becoming increasingly common for people to <mark>ghost someone</mark> after a first date.",
+    "examples": [
+      {
+        "text": "I thought the interview went well, but the company ghosted me.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "She was ghosted by a guy she'd been seeing for three months.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "现代社交媒体语境下的高频词，适合 Part 1 谈论友谊或社交习惯。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 687,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a thing of the past",
+    "subtitle": "成为过去式；不再存在之事",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is Gen Z getting less intelligent?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:35",
+    "quoteMain": "For many students today, physical textbooks are becoming <mark>a thing of the past</mark>.",
+    "examples": [
+      {
+        "text": "Giving up your seat to an elderly person seems to be a thing of the past.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "In many cities, the traditional post office is a thing of the past.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "讨论科技进步导致某些旧事物消亡时的万能句式。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 688,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "find its way into",
+    "subtitle": "渗透进；最终进入",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are microplastics harming us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:55",
+    "quoteMain": "Microplastics can easily <mark>find their way into</mark> the food we eat.",
+    "examples": [
+      {
+        "text": "Somehow the story found its way into the Sunday papers.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Chemicals find their way into the water supply through industrial waste.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描述某物（通常是负面或意外的事物）如何进入某个系统的地道表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 689,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "learn the ropes",
+    "subtitle": "摸索门道；学习办事规矩",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:45",
+    "quoteMain": "It takes a bit of time to <mark>learn the ropes</mark> when you start a new job.",
+    "examples": [
+      {
+        "text": "He's still learning the ropes, but he's a quick learner.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "It will take you a few weeks to learn the ropes of the business.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论工作或学习初期经历时的必备习语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 690,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a game changer",
+    "subtitle": "游戏规则改变者；重大变革",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Could vaccines cure cancer?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:30",
+    "quoteMain": "Personalised vaccines could be <mark>a game changer</mark> in the fight against cancer.",
+    "examples": [
+      {
+        "text": "The new software is a real game changer for the film industry.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "This technology is a game changer for remote workers.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于强调某项发明或决定具有划时代意义。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 691,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "keep one's cool",
+    "subtitle": "保持冷静；沉住气",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is aircon the answer to a heating world?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:40",
+    "quoteMain": "It’s hard to <mark>keep your cool</mark> when the temperature hits forty degrees.",
+    "examples": [
+      {
+        "text": "He managed to keep his cool despite the angry crowd.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "It's important to keep your cool during a job interview.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "一语双关，既可指身体凉爽，也可指情绪冷静。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 692,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "nod off",
+    "subtitle": "打瞌睡；不知不觉睡着",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What should you eat for a better night’s sleep?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:35",
+    "quoteMain": "I often <mark>nod off</mark> in front of the TV after a long day at work.",
+    "examples": [
+      {
+        "text": "He nodded off during the meeting and started snoring.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "I was just nodding off when the phone rang.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "比 fall asleep 更随意的表达，常用于 Part 1 谈论睡眠或工作疲劳。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 693,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a hedge against inflation",
+    "subtitle": "通货膨胀的对冲工具",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why has gold got so expensive?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:50",
+    "quoteMain": "Many investors see gold as <mark>a hedge against inflation</mark> when markets are volatile.",
+    "examples": [
+      {
+        "text": "Real estate is often seen as a good hedge against inflation.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Gold has historically been used as a hedge against inflation.",
+        "src": "Investopedia"
+      }
+    ],
+    "note": "Part 3 谈论经济、理财或黄金价值时的专业级口语表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 694,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "teetotal",
+    "subtitle": "滴酒不沾的",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are people drinking less alcohol?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:45",
+    "quoteMain": "An increasing number of young people are choosing to be <mark>teetotal</mark>.",
+    "examples": [
+      {
+        "text": "He’s been teetotal for twenty years.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "She decided to go teetotal to improve her health.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描述生活方式或健康习惯的高级形容词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 695,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "take a heavy toll on",
+    "subtitle": "对...造成严重负面影响/损失",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why does heartbreak hurt so much?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:50",
+    "quoteMain": "Emotional distress can <mark>take a heavy toll on</mark> your physical health.",
+    "examples": [
+      {
+        "text": "The stress of the job was taking a toll on his health.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "Years of heavy drinking had taken a toll on her liver.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描述压力、疾病或环境恶化对人或物造成伤害的万能动词短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 696,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "drive someone up the wall",
+    "subtitle": "使某人发疯/极其心烦",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why do we itch?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:40",
+    "quoteMain": "That constant itching sensation is enough to <mark>drive anyone up the wall</mark>.",
+    "examples": [
+      {
+        "text": "The loud music next door is driving me up the wall.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "His constant complaining drives her up the wall.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论噪音、交通或坏习惯时，替代 make me angry 的生动习语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 697,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "bounce back",
+    "subtitle": "（受挫后）迅速恢复/振作",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is rejection good for us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pb0rd0",
+    "duration": "0:45",
+    "quoteMain": "Children are often very resilient and <mark>bounce back</mark> quickly from disappointment.",
+    "examples": [
+      {
+        "text": "The stock market bounced back after a poor start to the week.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "She has a lot of energy and usually bounces back from illness quickly.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "Part 2 描述个人经历或挑战后的反弹，体现抗压能力。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 698,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "play it by ear",
+    "subtitle": "随兴而至；走一步看一步",
+    "category": "speaking",
+    "source": "NPR · Life Kit · 2026-12-10",
+    "sourceCode": "NR",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "We don’t have a strict itinerary for the trip; we’re just going to <mark>play it by ear</mark>.",
+    "examples": [
+      {
+        "text": "We can't decide yet, so let's just play it by ear.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "I'm not sure how long I'll stay, I'll just play it by ear.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "谈论旅行计划或不确定的安排时非常自然的口语表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 699,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "get a kick out of",
+    "subtitle": "从...中获得乐趣",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:35",
+    "quoteMain": "I really <mark>get a kick out of</mark> seeing the first snow of the year.",
+    "examples": [
+      {
+        "text": "She gets a kick out of seeing her name in print.",
+        "src": "Cambridge Dictionary"
+      },
+      {
+        "text": "He gets a kick out of performing in front of a large audience.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "比 I like... 高级得多的表达，适合谈论兴趣爱好。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 700,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be predicated on",
+    "subtitle": "取决于；以...为前提",
+    "category": "writing",
+    "source": "The Financial Times · 2026-11-20",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The success of the new economic policy is <mark>predicated on</mark> a stable global market.",
+    "examples": [
+      {
+        "text": "The sales forecast is predicated on the assumption that the economy will grow.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于取代 depends on，增加论证的严谨性和学术深度。",
+    "logicChain": "教育改革 → 与就业市场需求精准对接 → 经济的长期增长是取决于高素质劳动力队伍的。",
+    "writingSentence": "The sustained growth of a national economy is predicated on a well-educated workforce that can adapt to rapid technological shifts.",
+    "saved": false,
+    "id": 701,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "widen the chasm between",
+    "subtitle": "拉大...之间的鸿沟",
+    "category": "writing",
+    "source": "The Economist · 2026-12-05",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Unequal access to AI technology could <mark>widen the chasm between</mark> rich and poor nations.",
+    "examples": [
+      {
+        "text": "The new law will only widen the chasm between the two communities.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "比 widen the gap 更具视觉冲击力，常用于讨论社会不平等或数字鸿沟。",
+    "logicChain": "数字资源分配不均 → 贫困学生缺乏硬件支持 → 技术进步反而可能拉大不同社会阶层之间的教育鸿沟。",
+    "writingSentence": "Failure to provide equal internet access in rural areas may inadvertently widen the chasm between privileged and underprivileged students.",
+    "saved": false,
+    "id": 702,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "serve as a springboard for",
+    "subtitle": "作为...的跳板/起点",
+    "category": "writing",
+    "source": "The Guardian · 2026-10-15",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Early internship programs often <mark>serve as a springboard for</mark> successful professional careers.",
+    "examples": [
+      {
+        "text": "The success of the 1912 exhibition served as a springboard for her career.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "常用于教育和职业话题，描述某个经历对未来的助力。",
+    "logicChain": "实习经历 → 积累实践技能与人脉 → 早期的职场接触可以作为学生未来事业成功的跳板。",
+    "writingSentence": "Engaging in voluntary work during university can serve as a springboard for a graduate's entry into the competitive job market.",
+    "saved": false,
+    "id": 703,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "engender a climate of",
+    "subtitle": "造成/孕育一种...的氛围",
+    "category": "writing",
+    "source": "The New York Times · 2026-09-28",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Excessive surveillance in the workplace can <mark>engender a climate of</mark> mistrust among employees.",
+    "examples": [
+      {
+        "text": "The changes in the law have engendered a climate of fear.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "engender 是高级动词，climate 指代社会或心理氛围，适合政府与职场话题。",
+    "logicChain": "过度强调考试分数 → 师生压力激增 → 这种唯分数论的教育模式容易孕育一种过度竞争和焦虑的氛围。",
+    "writingSentence": "An over-reliance on standardized testing can engender a climate of anxiety that stifles students' genuine passion for learning.",
+    "saved": false,
+    "id": 704,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be at the vanguard of",
+    "subtitle": "处于...的最前沿",
+    "category": "writing",
+    "source": "The Economist · 2026-11-12",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Scandinavian countries have long been <mark>at the vanguard of</mark> environmental protection policies.",
+    "examples": [
+      {
+        "text": "The company is at the vanguard of the green energy revolution.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描述科技、政策或文化趋势的领先地位，比 leading 更具书面感。",
+    "logicChain": "政府加大科研投入 → 鼓励清洁能源创新 → 某些国家目前正处于全球应对气候变化行动的最前沿。",
+    "writingSentence": "Tech giants are often at the vanguard of developing artificial intelligence, but this position carries significant ethical responsibilities.",
+    "saved": false,
+    "id": 705,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "pose a formidable challenge to",
+    "subtitle": "对...构成艰巨挑战",
+    "category": "writing",
+    "source": "The Financial Times · 2026-12-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The rapid aging of the population <mark>poses a formidable challenge to</mark> the national pension system.",
+    "examples": [
+      {
+        "text": "The sheer size of the project poses a formidable challenge to the engineering team.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "取代 simple challenge，formidable 强调挑战的难度和规模。",
+    "logicChain": "人口结构失衡 → 劳动人口减少 → 这种人口老龄化趋势对国家的社会保障体系构成了艰巨挑战。",
+    "writingSentence": "The integration of refugees into the domestic labor market poses a formidable challenge to governments in many developed nations.",
+    "saved": false,
+    "id": 706,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "stifle the development of",
+    "subtitle": "扼杀/阻碍...的发展",
+    "category": "writing",
+    "source": "The Guardian · 2026-08-20",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Strict censorship laws can <mark>stifle the development of</mark> artistic creativity and free expression.",
+    "examples": [
+      {
+        "text": "High interest rates could stifle the development of small businesses.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "描述负面政策或环境对进步的阻碍作用。",
+    "logicChain": "过于僵化的规章制度 → 压制员工的创新灵感 → 企业内部的官僚主义往往会扼杀新思想的发展。",
+    "writingSentence": "Strict administrative controls on research funding may inadvertently stifle the development of groundbreaking scientific discoveries.",
+    "saved": false,
+    "id": 707,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be synonymous with",
+    "subtitle": "与...等同；成为...的代名词",
+    "category": "writing",
+    "source": "The Atlantic · 2026-10-05",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "In the digital age, 'influence' has become <mark>synonymous with</mark> the number of followers on social media.",
+    "examples": [
+      {
+        "text": "For many people, the brand name is synonymous with quality.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于定义某种社会现象或评价某种趋势的本质。",
+    "logicChain": "过度追求物质消费 → 资源浪费与环境破坏 → 在现代社会，物质财富往往被错误地等同于个人幸福。",
+    "writingSentence": "In many urban centers, progress has become synonymous with the construction of skyscrapers, often at the expense of historical heritage.",
+    "saved": false,
+    "id": 708,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "exert a transformative impact on",
+    "subtitle": "对...产生变革性的影响",
+    "category": "writing",
+    "source": "The New York Times · 2026-11-15",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The adoption of renewable energy will <mark>exert a transformative impact on</mark> global geopolitics.",
+    "examples": [
+      {
+        "text": "The internet has exerted a transformative impact on how we communicate.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "比 influence/impact 更进阶，强调影响的深度和根本性。",
+    "logicChain": "人工智能普及 → 自动化工作流程 → 这一技术革命将对全球就业市场产生变革性的影响。",
+    "writingSentence": "The widespread implementation of remote working models is likely to exert a transformative impact on urban planning and infrastructure.",
+    "saved": false,
+    "id": 709,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be the bedrock of",
+    "subtitle": "是...的基石/基础",
+    "category": "writing",
+    "source": "The Financial Times · 2026-12-20",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "A transparent legal system is <mark>the bedrock of</mark> a thriving market economy.",
+    "examples": [
+      {
+        "text": "Mutual trust is the bedrock of a relationship.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "替代 cornerstone 或 foundation，极具学术分量感。",
+    "logicChain": "社会福利体系 → 保障公民基本生活 → 一个健全的医疗保障制度是维护社会公平稳定的基石。",
+    "writingSentence": "Access to primary education is the bedrock of societal development, enabling individuals to escape the cycle of poverty.",
+    "saved": false,
+    "id": 710,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "perpetuate the cycle of",
+    "subtitle": "使...的恶性循环持续下去",
+    "category": "writing",
+    "source": "The Economist · 2026-09-10",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Inadequate funding for public schools tends to <mark>perpetuate the cycle of</mark> social inequality.",
+    "examples": [
+      {
+        "text": "These policies only serve to perpetuate the cycle of violence.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "讨论社会问题（如贫困、暴力、不平等）及其顽固性时的核心表达。",
+    "logicChain": "缺乏职业培训 → 长期失业 → 如果政府不干预，这种技能匮乏将使贫困的恶性循环持续下去。",
+    "writingSentence": "Without targeted intervention, the lack of educational resources in rural areas will perpetuate the cycle of intergenerational poverty.",
+    "saved": false,
+    "id": 711,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be inextricably linked to",
+    "subtitle": "与...密不可分",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-15",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The health of the economy is <mark>inextricably linked to</mark> the stability of the global climate.",
+    "examples": [
+      {
+        "text": "The history of the island is inextricably linked to the history of the mainland.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于描述两个事物之间极强的相关性或因果关系。",
+    "logicChain": "工业化进程 → 温室气体排放 → 全球变暖的加剧与人类的工业活动是密不可分的。",
+    "writingSentence": "The preservation of cultural identity is inextricably linked to the survival of indigenous languages in a globalized world.",
+    "saved": false,
+    "id": 712,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "manifest itself in",
+    "subtitle": "在...中体现出来",
+    "category": "writing",
+    "source": "The New York Times · 2026-11-02",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "The growing concern for the environment has <mark>manifested itself in</mark> a surge of eco-friendly products.",
+    "examples": [
+      {
+        "text": "The disease manifests itself in a variety of symptoms.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "描述一种趋势、观念或现象如何具体转化为可见的形式。",
+    "logicChain": "全球化进程 → 跨文化交流频繁 → 这种文化融合最明显地体现在年轻一代饮食习惯的多样化上。",
+    "writingSentence": "The influence of Western media often manifests itself in the changing lifestyle preferences of urban youths in developing countries.",
+    "saved": false,
+    "id": 713,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be detrimental to",
+    "subtitle": "对...有害",
+    "category": "writing",
+    "source": "The Atlantic · 2026-12-10",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Excessive consumption of sugar is <mark>detrimental to</mark> long-term cardiovascular health.",
+    "examples": [
+      {
+        "text": "These changes could be detrimental to the company’s reputation.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "取代 common harmful，是雅思写作中描述负面影响的标准高级词汇。",
+    "logicChain": "久坐不动的生活方式 → 身体机能下降 → 缺乏体育锻炼对青少年的生长发育是非常有害的。",
+    "writingSentence": "The excessive use of chemical fertilizers is ultimately detrimental to soil fertility and long-term agricultural sustainability.",
+    "saved": false,
+    "id": 714,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "call into question",
+    "subtitle": "对...产生质疑",
+    "category": "writing",
+    "source": "The Financial Times · 2026-11-30",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Recent data breaches have <mark>called into question</mark> the security of cloud-based storage.",
+    "examples": [
+      {
+        "text": "The results of the study call into question the effectiveness of the drug.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "用于引出对现有观点、政策或技术可靠性的怀疑。",
+    "logicChain": "网络犯罪频发 → 个人隐私泄露 → 频繁的数据泄露事件使公众对数字化生活的安全性产生了质疑。",
+    "writingSentence": "The rising cost of higher education has called into question the traditional belief that a degree is a guaranteed path to financial success.",
+    "saved": false,
+    "id": 715,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "reap the fruits of",
+    "subtitle": "收获...的成果",
+    "category": "writing",
+    "source": "The Economist · 2026-12-25",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Future generations will <mark>reap the fruits of</mark> today’s investments in sustainable infrastructure.",
+    "examples": [
+      {
+        "text": "After years of hard work, she is finally reaping the fruits of her labor.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "描述长期努力或投资后获得的回报，比 get benefits 更具修辞色彩。",
+    "logicChain": "持续研发投入 → 科学技术突破 → 后代将能够收获当今绿色能源技术研发所带来的成果。",
+    "writingSentence": "Societies that prioritize long-term scientific research are more likely to reap the fruits of innovation in the coming decades.",
+    "saved": false,
+    "id": 716,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "warp the understanding of",
+    "subtitle": "扭曲对...的理解",
+    "category": "writing",
+    "source": "The Guardian · 2026-10-22",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:00",
+    "quoteMain": "Misleading information on social media can <mark>warp the public's understanding of</mark> complex scientific issues.",
+    "examples": [
+      {
+        "text": "The media's obsession with celebrity can warp our understanding of reality.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "讨论媒体影响、虚假信息或偏见时非常精准的动词词组。",
+    "logicChain": "社交媒体算法 → 信息茧房 → 碎片化的信息可能会扭曲公众对复杂政治议题的全面理解。",
+    "writingSentence": "Biased media coverage can warp the understanding of foreign cultures, leading to deep-seated stereotypes and social fragmentation.",
+    "saved": false,
+    "id": 717,
+    "date": "2026-12-31",
+    "session": "noon"
   }
 ]
