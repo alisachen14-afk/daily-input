@@ -15968,5 +15968,787 @@
     "id": 750,
     "date": "2026-12-31",
     "session": "evening"
+  },
+  {
+    "term": "take the edge off",
+    "subtitle": "缓和、减弱（负面影响或感觉）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why can alcohol make you anxious?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfv2d",
+    "duration": "0:30",
+    "quoteMain": "Many people use a drink to <mark>take the edge off</mark> their social anxiety.",
+    "examples": [
+      {
+        "text": "A cup of hot tea really helped to take the edge off the bitter cold.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 1/3 中谈及应对压力、缓解疲劳或紧张情绪时的地道谓宾搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 751,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "at face value",
+    "subtitle": "仅仅根据表面现象、轻信",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:45",
+    "quoteMain": "We shouldn't always take surprise requests <mark>at face value</mark>.",
+    "examples": [
+      {
+        "text": "You shouldn't take everything he says at face value.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "适合口语 Part 3 讨论媒体信息、人际交往或批判性思维时使用。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 752,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "wrap up warm",
+    "subtitle": "穿暖和、保暖",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:25",
+    "quoteMain": "It is essential to <mark>wrap up warm</mark> before heading outside in December.",
+    "examples": [
+      {
+        "text": "Make sure you wrap up warm if you are going out in the snow.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论季节、天气或户外活动时的实用生活短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 753,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "bear the brunt of",
+    "subtitle": "首当其冲承受（坏结果或冲击）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · The future of Vietnam’s coffee",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:35",
+    "quoteMain": "Small coffee farmers often <mark>bear the brunt of</mark> unpredictable weather patterns.",
+    "examples": [
+      {
+        "text": "Local residents have borne the brunt of the noise and disruption.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨农业、气候变化或经济危机影响弱势群体时的精炼表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 754,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "leave on read",
+    "subtitle": "已读不回",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is ignoring someone ever OK?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:40",
+    "quoteMain": "Leaving someone's message <mark>on read</mark> can cause unnecessary tension in modern relationships.",
+    "examples": [
+      {
+        "text": "She got annoyed because he left her message on read for hours.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论社交软件习惯或现代人际沟通问题时的时尚表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 755,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "fall by the wayside",
+    "subtitle": "被淘汰、半途而废、不再流行",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is Gen Z getting less intelligent?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:50",
+    "quoteMain": "Traditional study methods often <mark>fall by the wayside</mark> in the digital age.",
+    "examples": [
+      {
+        "text": "English grammar rules seem to have fallen by the wayside in casual texting.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 分析传统习惯随科技发展而消亡的经典句式。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 756,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "slip under the radar",
+    "subtitle": "悄然发生、未被察觉",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are microplastics harming us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:30",
+    "quoteMain": "Many small environmental hazards tend to <mark>slip under the radar</mark> until it's too late.",
+    "examples": [
+      {
+        "text": "The subtle changes in his behavior slipped under the radar for months.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 探讨环境隐患或慢性健康问题时的生动隐喻。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 757,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "bridge the generational divide",
+    "subtitle": "弥合代沟",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:35",
+    "quoteMain": "Shared family activities can help <mark>bridge the generational divide</mark>.",
+    "examples": [
+      {
+        "text": "Community projects are wonderful opportunities to bridge the generational divide.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2 或 Part 3 讲述老年人与年轻人交流时的满分固定搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 758,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "a quantum leap",
+    "subtitle": "巨大的飞跃、重大突破",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Could vaccines cure cancer?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:45",
+    "quoteMain": "Modern medical research represents <mark>a quantum leap</mark> forward in public health.",
+    "examples": [
+      {
+        "text": "The new software update is a quantum leap in terms of processing speed.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 评价科技、医学创新成果时的学术感词汇。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 759,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "bear the brunt of climate extremes",
+    "subtitle": "承受极端气候的首当其冲冲击",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is aircon the answer to a heating world?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "Urban areas often <mark>bear the brunt of climate extremes</mark> during summer heatwaves.",
+    "examples": [
+      {
+        "text": "Coastal cities bear the brunt of climate extremes every rainy season.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 谈论全球变暖与城市热岛效应时的优秀短语组合。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 760,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "wind down",
+    "subtitle": "放松、松弛、逐渐平静下来",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What should you eat for a better night’s sleep?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:25",
+    "quoteMain": "Reading a book before bed helps me <mark>wind down</mark> after a busy day.",
+    "examples": [
+      {
+        "text": "Listen to some soft music to help you wind down after work.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 1 谈论业余爱好、日常放松方式的高频自然动词短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 761,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "store of value",
+    "subtitle": "价值储藏手段",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why has gold got so expensive?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:40",
+    "quoteMain": "Gold has long been regarded as a reliable <mark>store of value</mark> during economic uncertainty.",
+    "examples": [
+      {
+        "text": "Real estate is often considered a safe store of value.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 讨论投资、理财或经济话题时的专业名词词组。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 762,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "buck the trend",
+    "subtitle": "逆势而动、打破常规趋势",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are people drinking less alcohol?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:35",
+    "quoteMain": "Younger generations tend to <mark>buck the trend</mark> of heavy social drinking.",
+    "examples": [
+      {
+        "text": "Some independent bookstores managed to buck the trend of retail decline.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 描述年轻人行为变化或商业反常规现象时的精彩动宾短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 763,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "a heavy emotional toll",
+    "subtitle": "沉重的感情创伤、心理代价",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why does heartbreak hurt so much?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:30",
+    "quoteMain": "Emotional loss can take <mark>a heavy emotional toll</mark> on an individual's well-being.",
+    "examples": [
+      {
+        "text": "Caring for a sick relative can take a heavy emotional toll.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2/3 表达心理压力、人际交往挫折带来的负面感受时的强表现力词组。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 764,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "a sensory distraction",
+    "subtitle": "感官干扰",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why do we itch?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:35",
+    "quoteMain": "An unexpected itch often serves as <mark>a sensory distraction</mark> during concentration.",
+    "examples": [
+      {
+        "text": "Loud background noise acts as a constant sensory distraction while studying.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 谈论专注力、身体感觉或日常不便时的生动描述。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 765,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "strike a chord with",
+    "subtitle": "引起共鸣、触动心弦",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why can alcohol make you anxious?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfv2d",
+    "duration": "0:45",
+    "quoteMain": "The speaker's description of social pressure really <mark>struck a chord with</mark> the audience.",
+    "examples": [
+      {
+        "text": "Her speech about work-life balance struck a chord with many young professionals.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 2/3 评价一本书、一部电影或某个观点引起广泛共鸣时的精妙比喻。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 766,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "spark a lively debate",
+    "subtitle": "引发热烈讨论",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:40",
+    "quoteMain": "The question of whether surprise gifts are effective always <mark>sparks a lively debate</mark>.",
+    "examples": [
+      {
+        "text": "The new city policy sparked a lively debate among local residents.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Part 3 描述社会热点引发公众讨论时的流畅句式。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 767,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "constrain public expenditure",
+    "subtitle": "限制公共财政支出",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "1:00",
+    "quoteMain": "Governments must <mark>constrain public expenditure</mark> to combat escalating national debt.",
+    "examples": [
+      {
+        "text": "Rising inflation has forced the administration to constrain public expenditure.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "政府与财政话题高分学术短语，替代简单的 reduce spending。",
+    "logicChain": "经济增长放缓/税收减少 → 政府财政赤字扩大 → 必须constrain public expenditure以实现财政稳健",
+    "writingSentence": "When facing severe economic downturns, governments are frequently compelled to constrain public expenditure in order to maintain macroeconomic stability.",
+    "saved": false,
+    "id": 768,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "marginalize minority voices",
+    "subtitle": "边缘化少数群体声音",
+    "category": "writing",
+    "source": "The Guardian · 2027-01-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "1:10",
+    "quoteMain": "Majoritarian decision-making systems can inadvertently <mark>marginalize minority voices</mark>.",
+    "examples": [
+      {
+        "text": "Media conglomerates tend to marginalize minority voices in favor of mainstream commercial content.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "社会与文化话题写作利器，适用于探讨多元化及社会公平。",
+    "logicChain": "资源过度向主流商业机构集中 → 独立或少数群体缺乏曝光平台 → 最终marginalize minority voices并削弱社会包容性",
+    "writingSentence": "If cultural policies fail to protect diverse artistic expressions, rapid commercialization will inevitably marginalize minority voices.",
+    "saved": false,
+    "id": 769,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "recalibrate educational priorities",
+    "subtitle": "重新调整教育重点",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "1:15",
+    "quoteMain": "Schools need to <mark>recalibrate educational priorities</mark> to prepare students for artificial intelligence.",
+    "examples": [
+      {
+        "text": "Universities must recalibrate educational priorities to match the demands of the modern digital economy.",
+        "src": "Merriam-Webster Dictionary"
+      }
+    ],
+    "note": "教育类写作高阶动宾搭配，展现批判性思考教育改革的能力。",
+    "logicChain": "人工智能取代传统机械性工作 → 劳动市场对批判性思维的需求激增 → 教育体系必须recalibrate educational priorities以培养复合型人才",
+    "writingSentence": "As artificial intelligence reshapes the global job market, schools must recalibrate educational priorities to foster creativity rather than rote memorization.",
+    "saved": false,
+    "id": 770,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "exacerbate ecological degradation",
+    "subtitle": "加剧生态退化",
+    "category": "writing",
+    "source": "BBC News · 2027-01-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "1:05",
+    "quoteMain": "Unregulated industrial expansion continues to <mark>exacerbate ecological degradation</mark> worldwide.",
+    "examples": [
+      {
+        "text": "Deforestation and carbon emissions exacerbate ecological degradation across vulnerable regions.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "环保话题核心动宾短语，替代 worsen environmental pollution。",
+    "logicChain": "过度开发自然资源与缺乏监管 → 栖息地破坏和温室气体累积 → 最终exacerbate ecological degradation并威胁物种生存",
+    "writingSentence": "Unchecked urban sprawl often encroaches upon green spaces, thereby exacerbating ecological degradation on a global scale.",
+    "saved": false,
+    "id": 771,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "foster civic engagement",
+    "subtitle": "培养公民参与意识",
+    "category": "writing",
+    "source": "The Atlantic · 2027-01-01",
+    "sourceCode": "NR",
+    "sourceUrl": "",
+    "duration": "1:10",
+    "quoteMain": "Community volunteer programs are essential to <mark>foster civic engagement</mark> among teenagers.",
+    "examples": [
+      {
+        "text": "Public libraries play a crucial role in fostering civic engagement and community cohesion.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "政府、社会与教育复合话题的高分高级搭配。",
+    "logicChain": "学校和社区开设公共实践课程 → 青少年获得参与公共事务的渠道 → 最终foster civic engagement并巩固民主社会基础",
+    "writingSentence": "By involving youngsters in local decision-making processes, communities can effectively foster civic engagement from an early age.",
+    "saved": false,
+    "id": 772,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "curtail technological monopolization",
+    "subtitle": "限制技术垄断",
+    "category": "writing",
+    "source": "New York Times · 2027-01-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "1:20",
+    "quoteMain": "Antitrust regulations are vital to <mark>curtail technological monopolization</mark> by digital giants.",
+    "examples": [
+      {
+        "text": "Governments worldwide are seeking legislative measures to curtail technological monopolization.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "科技与商业治理话题的得分亮点句式。",
+    "logicChain": "少数科技巨头通过资本优势收购潜在竞争对手 → 市场缺乏创新活力且消费者选择受限 → 政府必须curtail technological monopolization以恢复市场公平竞争",
+    "writingSentence": "Stricter regulatory frameworks are urgently needed to curtail technological monopolization and protect independent start-ups.",
+    "saved": false,
+    "id": 773,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "undermine public trust",
+    "subtitle": "破坏公众信任",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "1:00",
+    "quoteMain": "Rife political corruption can profoundly <mark>undermine public trust</mark> in democratic institutions.",
+    "examples": [
+      {
+        "text": "Misinformation spread across social media platforms threatens to undermine public trust in journalism.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "社会、媒体与政府类话题的高频通用核心谓宾结构。",
+    "logicChain": "虚假信息或政府丑闻频繁曝光 → 普通民众对权威机构产生怀疑 → 最终undermine public trust并引发社会动荡",
+    "writingSentence": "Unchecked dissemination of fabricated news stories can severely undermine public trust in established democratic institutions.",
+    "saved": false,
+    "id": 774,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "amplify socioeconomic disparities",
+    "subtitle": "放大社会经济差距",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "1:15",
+    "quoteMain": "Unequal access to elite education can <mark>amplify socioeconomic disparities</mark> across generations.",
+    "examples": [
+      {
+        "text": "Unregulated housing markets often amplify socioeconomic disparities within metropolitan areas.",
+        "src": "Merriam-Webster Dictionary"
+      }
+    ],
+    "note": "社会公平、经济与教育话题的极佳高分替换词组。",
+    "logicChain": "优质教育资源过度向高收入家庭倾斜 → 低收入群体缺乏向上流动的机会 → 最终amplify socioeconomic disparities并固化社会阶层",
+    "writingSentence": "Without targeted state intervention, market-driven housing policies will inevitably amplify socioeconomic disparities within large cities.",
+    "saved": false,
+    "id": 775,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "hinder intellectual development",
+    "subtitle": "阻碍智力发展",
+    "category": "writing",
+    "source": "BBC News · 2027-01-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "1:05",
+    "quoteMain": "Excessive screen time during early childhood can <mark>hinder intellectual development</mark>.",
+    "examples": [
+      {
+        "text": "Malnutrition and lack of stimulation during formative years can hinder intellectual development.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "教育与儿童健康话题的学术表达。",
+    "logicChain": "儿童过早沉迷于碎片化短视频娱乐 → 深度思考与专注力训练被剥夺 → 最终hinder intellectual development并影响综合素质",
+    "writingSentence": "Excessive reliance on passive digital entertainment during formative years may hinder intellectual development and critical reasoning skills.",
+    "saved": false,
+    "id": 776,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "incentivize green innovation",
+    "subtitle": "激励绿色创新",
+    "category": "writing",
+    "source": "The Guardian · 2027-01-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "1:10",
+    "quoteMain": "Governments should introduce tax breaks to <mark>incentivize green innovation</mark> in manufacturing.",
+    "examples": [
+      {
+        "text": "Subsidies for renewable energy projects help incentivize green innovation among private enterprises.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "环保与经济可持续发展类写作的高分短语。",
+    "logicChain": "政府出台针对环保技术的税收减免政策 → 企业研发环保技术的资金回报率提高 → 最终incentivize green innovation并加速低碳转型",
+    "writingSentence": "By offering substantial tax exemptions, governments can effectively incentivize green innovation within heavy industries.",
+    "saved": false,
+    "id": 777,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "skew the statistical data",
+    "subtitle": "扭曲统计数据",
+    "category": "writing",
+    "source": "The Atlantic · 2027-01-01",
+    "sourceCode": "NR",
+    "sourceUrl": "",
+    "duration": "1:15",
+    "quoteMain": "Flawed survey methodologies can easily <mark>skew the statistical data</mark> and mislead policymakers.",
+    "examples": [
+      {
+        "text": "Unrepresentative sampling techniques will inevitably skew the statistical data of sociological research.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "科技、研究与学术论证类 Task 2 写作的高分描述。",
+    "logicChain": "问卷设计存在严重主观倾向或样本量不足 → 收集到的数据无法真实反映客观规律 → 最终skew the statistical data并导致决策失误",
+    "writingSentence": "If survey samples are restricted to urban populations, researchers will inevitably skew the statistical data regarding national living standards.",
+    "saved": false,
+    "id": 778,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "perpetuate cultural homogenization",
+    "subtitle": "使文化同质化现象长期存在",
+    "category": "writing",
+    "source": "New York Times · 2027-01-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "1:20",
+    "quoteMain": "Globalized media conglomerates risk <mark>perpetuate cultural homogenization</mark> at the expense of local traditions.",
+    "examples": [
+      {
+        "text": "The rapid spread of fast-food chains and western fashion tends to perpetuate cultural homogenization.",
+        "src": "Merriam-Webster Dictionary"
+      }
+    ],
+    "note": "文化与全球化话题的满分高级词组。",
+    "logicChain": "全球跨国娱乐和商业巨头过度输出单一文化产品 → 本土特色小众文化逐渐失去生存空间 → 最终perpetuate cultural homogenization并消解文化多样性",
+    "writingSentence": "Unchecked dominance of transnational media corporations serves to perpetuate cultural homogenization worldwide, erasing unique regional identities.",
+    "saved": false,
+    "id": 779,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "propel economic diversification",
+    "subtitle": "推动经济多元化",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "1:10",
+    "quoteMain": "Emerging nations must invest in digital infrastructure to <mark>propel economic diversification</mark>.",
+    "examples": [
+      {
+        "text": "Developing high-tech sectors is crucial for oil-dependent countries seeking to propel economic diversification.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "经济与商业发展类话题的高分替换表达。",
+    "logicChain": "过度依赖单一资源出口面临巨大市场风险 → 政府大力扶持科技和旅游等新兴产业 → 最终propel economic diversification并增强抵御风浪能力",
+    "writingSentence": "By heavily investing in renewable energy and IT sectors, resource-rich nations can effectively propel economic diversification.",
+    "saved": false,
+    "id": 780,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "exacerbate psychological distress",
+    "subtitle": "加剧心理痛苦",
+    "category": "writing",
+    "source": "The Guardian · 2027-01-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "1:05",
+    "quoteMain": "Relentless academic pressure can <mark>exacerbate psychological distress</mark> among modern adolescents.",
+    "examples": [
+      {
+        "text": "Social media comparison culture often serves to exacerbate psychological distress among young adults.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "健康、生活方式与教育复合话题的高效高级短语。",
+    "logicChain": "过度频繁的虚拟社交网络负面比较与高强度考试压力并存 → 青少年日常焦虑感不断累积 → 最终exacerbate psychological distress并引发心理危机",
+    "writingSentence": "Unrealistic standards promoted on social media platforms can severely exacerbate psychological distress among vulnerable teenagers.",
+    "saved": false,
+    "id": 781,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "dilute educational standards",
+    "subtitle": "稀释、降低教育标准",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "1:10",
+    "quoteMain": "Adopting overly lenient grading systems risks <mark>dilute educational standards</mark> in secondary schools.",
+    "examples": [
+      {
+        "text": "Simplifying university entrance requirements may inadvertently dilute educational standards.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "教育批判性话题的得分亮点搭配。",
+    "logicChain": "学校为了追求高毕业率而不断降低考试难度 → 学生深度学习和严谨训练的动力不足 → 最终dilute educational standards并损害毕业生竞争力",
+    "writingSentence": "If academic institutions continuously lower assessment thresholds to accommodate all students, they will inevitably dilute educational standards.",
+    "saved": false,
+    "id": 782,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "curb urban congestion",
+    "subtitle": "遏制城市拥堵",
+    "category": "writing",
+    "source": "BBC News · 2027-01-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "1:00",
+    "quoteMain": "Expanding public transit networks is vital to <mark>curb urban congestion</mark> in megacities.",
+    "examples": [
+      {
+        "text": "Implementing congestion charging zones has proven effective to curb urban congestion.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "城市规划、交通与环保话题的高频高分谓宾短语。",
+    "logicChain": "私人汽车数量无序增长超出道路承载极限 → 城市交通瘫痪并伴随严重空气污染 → 必须curb urban congestion以改善居民生活质量",
+    "writingSentence": "Investing heavily in efficient underground rail networks is a prerequisite to curb urban congestion in expanding metropolitan areas.",
+    "saved": false,
+    "id": 783,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "cultivate interpersonal empathy",
+    "subtitle": "培养人际同理心",
+    "category": "writing",
+    "source": "The Atlantic · 2027-01-01",
+    "sourceCode": "NR",
+    "sourceUrl": "",
+    "duration": "1:10",
+    "quoteMain": "Face-to-face community interactions play an irreplaceable role in helping children <mark>cultivate interpersonal empathy</mark>.",
+    "examples": [
+      {
+        "text": "Literature and arts education are powerful tools to cultivate interpersonal empathy among students.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "教育、社会与青少年成长话题的高分核心动宾词组。",
+    "logicChain": "青少年过多沉浸于虚拟屏幕互动而缺乏现实面对面交流 → 识别他人面部微表情和情绪变化的能力退化 → 必须通过线下合作项目cultivate interpersonal empathy",
+    "writingSentence": "Encouraging collaborative group projects in schools helps youngsters cultivate interpersonal empathy in an increasingly digitalized society.",
+    "saved": false,
+    "id": 784,
+    "date": "2027-01-01",
+    "session": "evening"
   }
 ]
