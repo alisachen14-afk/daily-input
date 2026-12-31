@@ -13313,5 +13313,787 @@
     "id": 649,
     "date": "2026-12-31",
     "session": "morning"
+  },
+  {
+    "term": "hit the nail on the head",
+    "subtitle": "一针见血；说得正中要害",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is Gen Z getting less intelligent?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:30",
+    "quoteMain": "I think you've really <mark>hit the nail on the head</mark> when discussing the impact of short-form videos on attention spans.",
+    "examples": [
+      {
+        "text": "With this analysis, the presenter hit the nail on the head.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 赞同考官或探讨社会现象根源时极佳的地道赞同与切入用语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 650,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a steep learning curve",
+    "subtitle": "需要快速掌握新知识/技能的艰难过程",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Learning from different generations》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "Navigating modern digital tools was <mark>a steep learning curve</mark> for my grandparents at first.",
+    "examples": [
+      {
+        "text": "It's a steep learning curve for all the new volunteers.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "常用于口语 Part 1/2 描述学习新技能、适应大学生活或新工作岗位的挑战感。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 651,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "think outside the box",
+    "subtitle": "打破常规思维；跳出固有思维模式",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is rejection good for us?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pb0rd0",
+    "duration": "0:30",
+    "quoteMain": "Faced with unexpected setbacks, you are often forced to <mark>think outside the box</mark> to find unconventional solutions.",
+    "examples": [
+      {
+        "text": "We need someone who can think outside the box to solve this dilemma.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "口语 Part 3 讨论创新、教育或解决职场难题时的必备高频口语短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 652,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "burn the midnight oil",
+    "subtitle": "挑灯夜战；熬夜用功",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《What should you eat for a better night’s sleep?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:30",
+    "quoteMain": "During the exam weeks, almost every university student tends to <mark>burn the midnight oil</mark>.",
+    "examples": [
+      {
+        "text": "Chris is burning the midnight oil tonight to finish his thesis.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "适用于口语 Part 1 学习习惯（Study routine）或 Part 2 难忘的学习/加班经历。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 653,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "at the crack of dawn",
+    "subtitle": "大清早；破晓时分",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《The future of Vietnam’s coffee》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:30",
+    "quoteMain": "Local coffee farmers usually wake up <mark>at the crack of dawn</mark> to tend to their crops before the midday heat.",
+    "examples": [
+      {
+        "text": "We had to be up at the crack of dawn to catch the early flight.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "适用于口语 Part 1 晨间作息（Morning routine）或旅行赶路的情境描述。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 654,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a breath of fresh air",
+    "subtitle": "令人耳目一新的人或事物",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《How to enjoy winter》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:30",
+    "quoteMain": "Going for an invigorating outdoor walk in crisp winter air is like <mark>a breath of fresh air</mark> for your mental wellbeing.",
+    "examples": [
+      {
+        "text": "His innovative teaching approach is a breath of fresh air in our school.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 2 描述有趣的人、新爱好或引人入胜的旅游景点时非常地道。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 655,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "play devil's advocate",
+    "subtitle": "唱反调；故意持相反立场以引发探讨",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is ignoring someone ever OK?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:30",
+    "quoteMain": "Just to <mark>play devil's advocate</mark>, isn't avoiding direct confrontation sometimes the kinder choice in sensitive matters?",
+    "examples": [
+      {
+        "text": "I don't necessarily disagree, but let me play devil's advocate for a moment.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨双边观点时引出反方论点的绝佳过渡短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 656,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a safe haven",
+    "subtitle": "避难所；安全庇护所",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why has gold got so expensive?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:30",
+    "quoteMain": "Investors have traditionally looked to gold as <mark>a safe haven</mark> during times of economic turmoil.",
+    "examples": [
+      {
+        "text": "The riverbank provides a safe haven for various bird species.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语中既可用于比喻令人安心的家/房间（Part 1 住所），也可谈论理财庇护所。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 657,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "jump on the bandwagon",
+    "subtitle": "盲目跟风；随大流",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Are people drinking less alcohol?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:30",
+    "quoteMain": "Many young adults are not just <mark>jumping on the bandwagon</mark>; they are genuinely re-evaluating their health choices.",
+    "examples": [
+      {
+        "text": "Many businesses jumped on the bandwagon and started selling plant-based burgers.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "口语 Part 3 探讨消费时尚、社交媒体潮流或青年亚文化时的常用批判性短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 658,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "have mixed feelings",
+    "subtitle": "百感交集；心情复杂",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《What makes a good gift?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "I must admit I <mark>have mixed feelings</mark> about surprise gifts because they don't always align with practical needs.",
+    "examples": [
+      {
+        "text": "She had mixed feelings about giving up her job to travel abroad.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语中展示思维辩证性、避免答案过于非黑即白的自然过渡表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 659,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "take something with a pinch of salt",
+    "subtitle": "对某事持保留/怀疑态度；半信半疑",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Are microplastics harming us?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:30",
+    "quoteMain": "You should probably <mark>take those unverified claims with a pinch of salt</mark> until peer-reviewed data emerges.",
+    "examples": [
+      {
+        "text": "You have to take everything you read on social media with a pinch of salt.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 讨论假新闻、社交媒体广告或谣言时的必备高分习语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 660,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a ray of hope",
+    "subtitle": "一线希望",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Could vaccines cure cancer?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:30",
+    "quoteMain": "These early clinical trials offer <mark>a ray of hope</mark> for patients fighting stubborn tumors.",
+    "examples": [
+      {
+        "text": "The new peace agreement gave citizens a faint ray of hope.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "口语中描述遭遇挫折后重见生机或科技前沿突破给人类带来的信心。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 661,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "feel under the weather",
+    "subtitle": "身体偶感不适；略有微恙",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why do we itch?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:30",
+    "quoteMain": "Whenever I <mark>feel under the weather</mark>, my skin tends to break out and become remarkably sensitive.",
+    "examples": [
+      {
+        "text": "I'm feeling a bit under the weather today, so I think I'll stay in bed.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 探讨健康状况、请假理由或日常身体微恙时比直接说 sick 更地道。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 662,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "bite off more than one can chew",
+    "subtitle": "贪多嚼不烂；不自量力承担过多",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is rejection good for us?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pb0rd0",
+    "duration": "0:30",
+    "quoteMain": "In an attempt to impress the manager, he definitely <mark>bit off more than he could chew</mark> by taking on three projects at once.",
+    "examples": [
+      {
+        "text": "We realized we had bitten off more than we could chew when the project deadline approached.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "口语 Part 2 描述时间管理不善或过于拼命的校园/职场故事时极为生动。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 663,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a vicious circle",
+    "subtitle": "恶性循环",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is aircon the answer to a heating world?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "Relying heavily on fossil-fuel powered cooling creates <mark>a vicious circle</mark> that accelerates global warming.",
+    "examples": [
+      {
+        "text": "Stress and insomnia can easily trap patients in a vicious circle.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨环境危机、身心健康压力或通货膨胀时的强有力论证词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 664,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "weather the storm",
+    "subtitle": "渡过难关；经受住考验",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why does heartbreak hurt so much?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:30",
+    "quoteMain": "With solid emotional backing from good friends, you can easily <mark>weather the storm</mark> of emotional despair.",
+    "examples": [
+      {
+        "text": "The company managed to weather the financial storm thanks to prudent management.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "口语 Part 2 描述个人战胜危机、克服生活挫折的高分结语短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 665,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "see eye to eye",
+    "subtitle": "看法一致；意见吻合",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Learning from different generations》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "My parents and I do not always <mark>see eye to eye</mark> on career ambitions, but mutual respect keeps our relationship strong.",
+    "examples": [
+      {
+        "text": "My sisters and I rarely see eye to eye about politics.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 1/2 探讨家庭代沟、朋友争议或同事合作时的首选口语短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 666,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be an impetus for",
+    "subtitle": "成为……的推动力/催化剂",
+    "category": "writing",
+    "source": "The Economist · 2026-10-17",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Public subsidies for green tech could <mark>be an impetus for</mark> private sector innovation across developing regions.",
+    "examples": [
+      {
+        "text": "The prime minister's speech provided a fresh impetus for educational reform.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "学术写作中替换 catalyst 或 driving force 的高级书面表达。",
+    "logicChain": "政府实施科研财政补贴 → 降低企业前期研发风险与资金壁垒 → 成为绿色产业技术全面转型的核心推动力（话题：环保/政府）",
+    "writingSentence": "Targeted fiscal incentives can serve as a primary impetus for corporate investment in renewable energy infrastructures.",
+    "saved": false,
+    "id": 667,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "disproportionately affect",
+    "subtitle": "不成比例地影响；对……造成格外严重的影响",
+    "category": "writing",
+    "source": "The Guardian · 2026-09-12",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Extreme climatic disasters continue to <mark>disproportionately affect</mark> low-income farming communities.",
+    "examples": [
+      {
+        "text": "Budget cuts will disproportionately affect underprivileged households in regional areas.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 探讨社会不平等、弱势群体与气候变化时的标志性高分搭配。",
+    "logicChain": "气候反常现象频发 → 边远农村地区防灾基建薄弱且缺乏对冲工具 → 不成比例地严重打击贫困农户的生计基础（话题：社会平等/环保）",
+    "writingSentence": "Severe natural calamities often disproportionately affect marginalized households that lack sufficient financial cushions to recover from crop failures.",
+    "saved": false,
+    "id": 668,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "a panacea for",
+    "subtitle": "解决……的万灵药/灵丹妙药",
+    "category": "writing",
+    "source": "Financial Times · 2026-11-04",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Policymakers should recognize that artificial intelligence is by no means <mark>a panacea for</mark> deep-seated bureaucratic inefficiencies.",
+    "examples": [
+      {
+        "text": "Technology is not a panacea for all of humanity's educational challenges.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "常用于 Task 2 批判性驳论段，否定某种单一策略能一劳永逸解决复杂社会问题。",
+    "logicChain": "过分迷信数字化手段 → 忽略师生互动与深层关怀等人文要素 → 技术绝非治愈所有教育痼疾的万灵药（话题：教育/科技）",
+    "writingSentence": "Although artificial intelligence enhances instructional efficiency, it should never be regarded as a panacea for the persistent issue of educational disengagement.",
+    "saved": false,
+    "id": 669,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "incur substantial costs",
+    "subtitle": "招致巨额成本/付出沉重代价",
+    "category": "writing",
+    "source": "The Economist · 2026-08-22",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Neglecting workplace mental health will inevitably cause companies to <mark>incur substantial costs</mark> associated with high staff turnover.",
+    "examples": [
+      {
+        "text": "The government will incur substantial costs if the proposed transport project is canceled mid-way.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "用于经济账分析，说明疏于监管或决策失当带来的后续沉重开支。",
+    "logicChain": "长期忽视工业排污治理 → 诱发大规模生态破坏与居民慢性病 → 促使公共医疗体系被迫承担沉重的后期治疗成本（话题：政府/环保）",
+    "writingSentence": "Should municipal authorities fail to penalize unregulated pollution, the public healthcare sector will inevitably incur substantial costs in treating preventable respiratory diseases.",
+    "saved": false,
+    "id": 670,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "wreak havoc on",
+    "subtitle": "对……造成严重破坏/毁灭性打击",
+    "category": "writing",
+    "source": "The Atlantic · 2026-07-15",
+    "sourceCode": "AT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Uncontrolled urban sprawl continues to <mark>wreak havoc on</mark> fragile coastal ecosystems.",
+    "examples": [
+      {
+        "text": "The recent hurricane wreaked havoc on hundreds of miles of electrical lines.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "比单纯使用 damage 或 destroy 更富视觉张力与学术力度的高分动宾搭配。",
+    "logicChain": "过度开发城市周边自然林地 → 破坏本土野生动物的栖息与觅食地廊道 → 对区域生物多样性造成不可逆的毁灭性冲击（话题：城市发展/环保）",
+    "writingSentence": "Unfettered real estate expansion into natural habitats threatens to wreak havoc on delicate local food chains and indigenous wildlife populations.",
+    "saved": false,
+    "id": 671,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be an indictment of",
+    "subtitle": "是对……的控诉/深刻证明（体现制度或体系的严重缺陷）",
+    "category": "writing",
+    "source": "The New York Times · 2026-10-30",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "The persistent homelessness crisis stands as <mark>an indictment of</mark> regional housing allocation policies.",
+    "examples": [
+      {
+        "text": "The poverty statistics are a terrible indictment of the current welfare system.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "议论文大作文高分段落中，强有力揭示体制漏洞或政策缺陷的高级修辞词汇。",
+    "logicChain": "大量高校毕业生长期难以找到对口工作 → 反映教学大纲严重脱离现代产业实际需求 → 成为高等教育与就业市场严重脱节的有力写照（话题：教育/就业）",
+    "writingSentence": "The staggering unemployment rate among young degree-holders is a sobering indictment of higher education curricula that remain disconnected from market demands.",
+    "saved": false,
+    "id": 672,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "engender widespread skepticism",
+    "subtitle": "引发广泛质疑",
+    "category": "writing",
+    "source": "The Guardian · 2026-11-18",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Vague corporate carbon neutrality pledges frequently <mark>engender widespread skepticism</mark> among conscious consumers.",
+    "examples": [
+      {
+        "text": "Unverified pharmaceutical claims are bound to engender widespread skepticism among healthcare professionals.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "Task 2 讨论公众信任度、虚假广告或政策透明度时的学术表达。",
+    "logicChain": "算法黑箱操作缺乏外部公开审计机制 → 导致民众对个人隐私保护产生强烈恐慌 → 进而引发全社会对人工智能商业应用的普遍怀疑（话题：科技/隐私）",
+    "writingSentence": "Opaque data-collection practices by tech conglomerates inevitably engender widespread skepticism regarding the integrity of digital privacy protections.",
+    "saved": false,
+    "id": 673,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "foster emotional resilience",
+    "subtitle": "培养心理/情绪韧性",
+    "category": "writing",
+    "source": "BBC News · 2026-11-25",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Extracurricular team sports help adolescents <mark>foster emotional resilience</mark> when coping with real-world failure.",
+    "examples": [
+      {
+        "text": "Supportive mentoring programs foster emotional resilience among troubled youths.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "探讨青少年心理健康、抗压能力与综合素质教育时的核心学术搭配。",
+    "logicChain": "学校鼓励学生直面竞技对抗与挫折试炼 → 帮助其掌握健康疏导焦虑与压力的机制 → 从而有效培养应对未来职场波动的心理韧性（话题：教育/身心健康）",
+    "writingSentence": "Integrating adversity training into formal curricula is vital to foster emotional resilience among students navigating an increasingly cutthroat world.",
+    "saved": false,
+    "id": 674,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "hinder social mobility",
+    "subtitle": "阻碍阶层流动/社会流动性",
+    "category": "writing",
+    "source": "The Economist · 2026-09-05",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Unequal access to elite tertiary education continues to <mark>hinder social mobility</mark> in many developed economies.",
+    "examples": [
+      {
+        "text": "Exorbitant tuition fees hinder social mobility by locking out candidates from low-income backgrounds.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "Task 2 社会学类议论文（阶层分化、教育公平均等）的核心提分表达。",
+    "logicChain": "优质教育资源过度向高收入群体集中 → 弱势阶层子女难以通过学业实现经济自立与突破 → 最终固化既有差距并严重阻碍社会流动（话题：教育/社会公平）",
+    "writingSentence": "Prohibitive costs associated with selective schooling ultimately hinder social mobility by reinforcing existing wealth disparities.",
+    "saved": false,
+    "id": 675,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "curb the reliance on",
+    "subtitle": "遏制/减少对……的依赖",
+    "category": "writing",
+    "source": "Financial Times · 2026-10-12",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Subsidizing domestic semiconductors is an attempt to <mark>curb the reliance on</mark> volatile foreign supply chains.",
+    "examples": [
+      {
+        "text": "Stricter urban congestion charges aim to curb the reliance on private motor vehicles.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "取代普通的 reduce dependence on，用于环境、能源安全与交通话题格外精准。",
+    "logicChain": "大力铺设城市密集型轨道交通网络 → 提升公共通行的便捷度与准点率 → 有效遏制居民对私家车出行的重度依赖（话题：城市交通/环保）",
+    "writingSentence": "Expanding urban rapid transit networks is the most effective approach to curb the reliance on private automobiles and relieve urban congestion.",
+    "saved": false,
+    "id": 676,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "be an impediment to",
+    "subtitle": "成为……的阻碍/绊脚石",
+    "category": "writing",
+    "source": "The Atlantic · 2026-08-30",
+    "sourceCode": "AT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Protectionist tariffs often turn out to <mark>be an impediment to</mark> cross-border technological cooperation.",
+    "examples": [
+      {
+        "text": "A severe lack of seed funding acts as an impediment to budding tech entrepreneurs.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "可用于替换 obstacle 或 barrier，使书面论文的文体风格更显严密凝练。",
+    "logicChain": "偏远乡村网络基础设施建设滞后 → 阻碍当地居民接入优质数字教育与电商信息 → 进而成为缩小城乡发展鸿沟的巨大阻碍（话题：科技/乡村发展）",
+    "writingSentence": "Inadequate telecommunication infrastructure in regional areas proves to be an impediment to closing the educational divide between urban and rural pupils.",
+    "saved": false,
+    "id": 677,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "catalyze economic revitalization",
+    "subtitle": "催化/带动经济振兴",
+    "category": "writing",
+    "source": "The Economist · 2026-12-05",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Public investment in green infrastructure projects could <mark>catalyze economic revitalization</mark> in deindustrialized towns.",
+    "examples": [
+      {
+        "text": "The establishment of a new science park will catalyze economic revitalization throughout the district.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "常用于宏观经济、老工业区转型或文旅项目拉动地方经济发展的论述。",
+    "logicChain": "地方政府改造老旧工业区并引入创意产业园 → 吸引高端人才回流与商业资本进驻 → 全面带动周边区域的经济振兴与就业繁荣（话题：政府/经济）",
+    "writingSentence": "Rehabilitating historic urban quarters into hubs for creative industries can effectively catalyze economic revitalization in neglected metropolitan sectors.",
+    "saved": false,
+    "id": 678,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "run counter to",
+    "subtitle": "与……背道而驰；违背",
+    "category": "writing",
+    "source": "The Guardian · 2026-10-08",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Approving new fossil fuel exploitation projects <mark>runs counter to</mark> national carbon-reduction commitments.",
+    "examples": [
+      {
+        "text": "Such discriminatory measures run counter to the basic tenets of democratic governance.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "用于指出某项政策或人类行为与其所宣称的长期战略目标发生矛盾。",
+    "logicChain": "单纯以应试成绩考核教师绩效 → 倒逼学校削减人文社科与体育实践课时 → 这显然与促进学生身心全面发展的初衷背道而驰（话题：教育）",
+    "writingSentence": "Prioritizing standardized exam metrics over holistic cultivation runs counter to the fundamental educational mission of nurturing critical and creative minds.",
+    "saved": false,
+    "id": 679,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "transcend geographical boundaries",
+    "subtitle": "超越地理界限/跨越国界",
+    "category": "writing",
+    "source": "The New York Times · 2026-11-20",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Collaborative digital research platforms permit scientific breakthroughs to <mark>transcend geographical boundaries</mark> instantly.",
+    "examples": [
+      {
+        "text": "The cultural resonance of literary masterpieces often transcends geographical boundaries.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "探讨全球化、互联网远程办公或跨国学术合作时的地道书面搭配。",
+    "logicChain": "云计算与高速协同网络普及 → 打破跨国学者间的信息传递与实验室壁垒 → 使得科研联合攻关能够真正跨越地理界限（话题：科技/全球化）",
+    "writingSentence": "Digital open-access databases enable medical researchers to transcend geographical boundaries and accelerate the pace of global vaccine development.",
+    "saved": false,
+    "id": 680,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "exert a stabilizing influence on",
+    "subtitle": "对……发挥稳定作用",
+    "category": "writing",
+    "source": "Financial Times · 2026-12-14",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Independent central banks usually <mark>exert a stabilizing influence on</mark> volatile currency markets.",
+    "examples": [
+      {
+        "text": "A robust welfare system exerts a stabilizing influence on civic life during economic downturns.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作中论证社会保障、法律法规或传统文化对维系社会和谐稳态的重要作用。",
+    "logicChain": "建立完善的失业救济与再就业培训机制 → 缓解低收入人群突遭解雇带来的生存危机 → 对维护动荡时期的社会大局发挥关键稳定作用（话题：政府/就业）",
+    "writingSentence": "A comprehensive social safety net exerts a stabilizing influence on communities enduring sudden industrial restructuring and macroeconomic shocks.",
+    "saved": false,
+    "id": 681,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "erode the sense of identity",
+    "subtitle": "削弱/侵蚀身份认同感",
+    "category": "writing",
+    "source": "The Atlantic · 2026-11-10",
+    "sourceCode": "AT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Homogenized commercial architecture threatens to <mark>erode the sense of identity</mark> in historic town centers.",
+    "examples": [
+      {
+        "text": "Rapid cultural assimilation can gradually erode the sense of identity among minority youth.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "大作文探讨文化多元化、传统习俗流失及全球同质化浪潮时的杀手级词汇。",
+    "logicChain": "跨国快餐与连锁商场肆意取代传统本土市集 → 弱化年轻一代对故土风俗民情的记忆归属 → 最终严重侵蚀少数族群的独特身份认同感（话题：文化/全球化）",
+    "writingSentence": "The relentless proliferation of global corporate brands risks eroding the sense of cultural identity that distinguishes traditional communities from one another.",
+    "saved": false,
+    "id": 682,
+    "date": "2026-12-31",
+    "session": "noon"
+  },
+  {
+    "term": "cast doubt on",
+    "subtitle": "使人怀疑；对……提出质疑",
+    "category": "writing",
+    "source": "The Guardian · 2026-12-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Recent archaeological discoveries <mark>cast doubt on</mark> long-held assumptions regarding ancient trade networks.",
+    "examples": [
+      {
+        "text": "These findings cast serious doubt on the efficacy of the proposed vaccination strategy.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "议论文驳论文中批判某种传统偏见或片面研究结论的高阶常用语。",
+    "logicChain": "长达数年的实证跟踪调研展现出相反趋势 → 揭示单纯增加惩罚力度并未显著减少重犯率 → 从而令以刑止罪策略的长期实效大受质疑（话题：犯罪/司法）",
+    "writingSentence": "Subsequent statistical evaluations have cast serious doubt on the hypothesis that punitive incarceration alone acts as an effective deterrent against juvenile crime.",
+    "saved": false,
+    "id": 683,
+    "date": "2026-12-31",
+    "session": "noon"
   }
 ]
