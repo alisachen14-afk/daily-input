@@ -16750,5 +16750,787 @@
     "id": 784,
     "date": "2027-01-01",
     "session": "evening"
+  },
+  {
+    "term": "chemically driven",
+    "subtitle": "受化学物质驱动的",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why can alcohol make you anxious?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfv2d",
+    "duration": "0:30",
+    "quoteMain": "Our emotional reactions are often <mark>chemically driven</mark> rather than purely psychological.",
+    "examples": [
+      {
+        "text": "Many of our daily habits are chemically driven by external stimuli.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨行为动机或健康话题时，可用以解释生理层面的影响。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 785,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "gauge one's reaction",
+    "subtitle": "揣摩某人的反应",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What makes a good gift?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "I gave her the present and waited anxiously to <mark>gauge her reaction</mark>.",
+    "examples": [
+      {
+        "text": "He watched her face closely to gauge her reaction.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 2 描述送礼或尴尬社交场景时的高级动宾搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 786,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "embrace the chill",
+    "subtitle": "拥抱严寒，坦然面对寒冷",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · How to enjoy winter",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:30",
+    "quoteMain": "Instead of staying indoors all day, locals learn to <mark>embrace the chill</mark> with outdoor activities.",
+    "examples": [
+      {
+        "text": "You can still enjoy outdoor sports if you learn to embrace the chill.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 谈论季节偏好或户外活动时地道的动词短语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 787,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "climate vulnerability",
+    "subtitle": "气候脆弱性",
+    "category": "writing",
+    "source": "BBC 6 Minute English · The future of Vietnam’s coffee",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:30",
+    "quoteMain": "Rising global temperatures heighten the <mark>climate vulnerability</mark> of agricultural regions worldwide.",
+    "examples": [
+      {
+        "text": "Small island nations face extreme climate vulnerability.",
+        "src": "Longman Dictionary"
+      }
+    ],
+    "note": "写作环保与农业话题高频名词短语。",
+    "logicChain": "极端天气频发 → 加剧气候脆弱性 → 导致传统农业供应链崩溃（环保话题）",
+    "writingSentence": "Unpredictable precipitation patterns and rising temperatures significantly heighten the climate vulnerability of developing agricultural regions.",
+    "saved": false,
+    "id": 788,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "communication breakdown",
+    "subtitle": "沟通中断，交流故障",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Is ignoring someone ever OK?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:30",
+    "quoteMain": "Ignoring text messages often leads to a severe <mark>communication breakdown</mark> between friends.",
+    "examples": [
+      {
+        "text": "A lack of clarity in management can result in communication breakdown.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨人际关系、现代社交或职场沟通阻碍时极佳。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 789,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "cognitive shortcut",
+    "subtitle": "认知捷径",
+    "category": "writing",
+    "source": "BBC 6 Minute English · Is Gen Z getting less intelligent?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:30",
+    "quoteMain": "Relying excessively on digital search engines acts as a <mark>cognitive shortcut</mark> that weakens deep memory retention.",
+    "examples": [
+      {
+        "text": "The human brain often uses cognitive shortcuts to process rapid information.",
+        "src": "Merriam-Webster"
+      }
+    ],
+    "note": "写作科技与教育话题高分名词短语。",
+    "logicChain": "算法高度普及 → 学生依赖认知捷径 → 削弱深度批判性思维能力（教育/科技话题）",
+    "writingSentence": "While digital algorithms offer immediate answers, they often function as a cognitive shortcut that hinders deep analytical thinking among students.",
+    "saved": false,
+    "id": 790,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "ubiquitous pollutant",
+    "subtitle": "无处不在的污染物",
+    "category": "writing",
+    "source": "BBC 6 Minute English · Are microplastics harming us?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:30",
+    "quoteMain": "Microplastics have transformed into a <mark>ubiquitous pollutant</mark> infiltrating global food webs.",
+    "examples": [
+      {
+        "text": "Plastic waste has become a ubiquitous pollutant in marine ecosystems.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作环境污染话题的黄金形容词+名词组合。",
+    "logicChain": "工业过度依赖塑料包装 → 演变成无处不在的污染物 → 长期累积危害生物多样性（环保话题）",
+    "writingSentence": "Unregulated industrial manufacturing has allowed microplastics to evolve into a ubiquitous pollutant within marine ecosystems.",
+    "saved": false,
+    "id": 791,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "intergenerational bond",
+    "subtitle": "代际纽带，代际联系",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Learning from different generations",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "Sharing family stories is a wonderful way to strengthen the <mark>intergenerational bond</mark>.",
+    "examples": [
+      {
+        "text": "Community centers aim to foster strong intergenerational bonds.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "口语 Part 2/3 谈论家庭、老人与年轻人关系时的地道表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 792,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "immunological response",
+    "subtitle": "免疫反应",
+    "category": "writing",
+    "source": "BBC 6 Minute English · Could vaccines cure cancer?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:30",
+    "quoteMain": "Modern mRNA technology is designed to trigger a precise <mark>immunological response</mark> against abnormal cells.",
+    "examples": [
+      {
+        "text": "Vaccines stimulate an immunological response to protect the body.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作医疗健康话题高级学术词组。",
+    "logicChain": "注射新型疫苗 → 激发强大的免疫反应 → 彻底消灭变异病灶（医疗话题）",
+    "writingSentence": "Targeted therapeutic vaccines stimulate a robust immunological response capable of recognizing and destroying malignant cells.",
+    "saved": false,
+    "id": 793,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "urban heat island",
+    "subtitle": "城市热岛效应",
+    "category": "writing",
+    "source": "BBC 6 Minute English · Is aircon the answer to a heating world?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "Concreting over natural landscapes intensifies the <mark>urban heat island</mark> effect during summer months.",
+    "examples": [
+      {
+        "text": "Trees and green roofs help mitigate the urban heat island phenomenon.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作城市规划与环保话题必备专业名词。",
+    "logicChain": "城市过度硬化与扩张 → 加剧城市热岛效应 → 导致居民能源消耗和碳排放激增（环保/城市话题）",
+    "writingSentence": "Unchecked concrete expansion significantly intensifies the urban heat island effect, escalating the metropolitan demand for air conditioning.",
+    "saved": false,
+    "id": 794,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "circadian rhythm",
+    "subtitle": "昼夜节律，生物钟",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · What should you eat for a better night’s sleep?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:30",
+    "quoteMain": "Late-night screen time can severely disrupt our natural <mark>circadian rhythm</mark>.",
+    "examples": [
+      {
+        "text": "Shift work can throw off your natural circadian rhythm.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨健康生活方式、作息规律时的精准学术词汇。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 795,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "safe-haven asset",
+    "subtitle": "避险资产",
+    "category": "writing",
+    "source": "BBC 6 Minute English · Why has gold got so expensive?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:30",
+    "quoteMain": "Amid geopolitical instability, investors increasingly shift their capital toward gold as a reliable <mark>safe-haven asset</mark>.",
+    "examples": [
+      {
+        "text": "Investors buy gold as a safe-haven asset during economic downturns.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作经济与金融话题高端专业表达。",
+    "logicChain": "全球经济动荡 → 资本涌入避险资产 → 推动贵金属价格大幅攀升（经济话题）",
+    "writingSentence": "Global economic volatility prompts risk-averse investors to allocate funds toward gold as a dependable safe-haven asset.",
+    "saved": false,
+    "id": 796,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "sober curiosity",
+    "subtitle": "适度清醒，对少喝酒/不喝酒的好奇尝试",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Are people drinking less alcohol?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:30",
+    "quoteMain": "The rise of <mark>sober curiosity</mark> among young adults is changing nightlife culture.",
+    "examples": [
+      {
+        "text": "Sober curiosity is becoming a major lifestyle trend among Gen Z.",
+        "src": "BBC News"
+      }
+    ],
+    "note": "口语 Part 1/3 讨论年轻人生活方式、健康习惯演变时的亮眼词汇。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 797,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "visceral reaction",
+    "subtitle": "发自内心的本能反应，强烈的情感触动",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why does heartbreak hurt so much?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:30",
+    "quoteMain": "Hearing the sad news provoked a very <mark>visceral reaction</mark> from everyone in the room.",
+    "examples": [
+      {
+        "text": "The movie evoked a powerful visceral reaction from the audience.",
+        "src": "Collins Dictionary"
+      }
+    ],
+    "note": "口语 Part 2 描述看电影或经历情感波折时的精妙表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 798,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "tactile sensation",
+    "subtitle": "触觉感受",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · Why do we itch?",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:30",
+    "quoteMain": "Certain fabrics provide an unpleasant <mark>tactile sensation</mark> against sensitive skin.",
+    "examples": [
+      {
+        "text": "Blind people rely heavily on tactile sensation to navigate their environment.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 谈论衣物材质或日常触感体验时的地道词组。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 799,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "socioeconomic disparity",
+    "subtitle": "社会经济差距",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Unequal access to cutting-edge technology risks widening the existing <mark>socioeconomic disparity</mark>.",
+    "examples": [
+      {
+        "text": "Policy makers must address persistent socioeconomic disparities in education.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "写作社会与教育话题经典高分短语。",
+    "logicChain": "优质教育资源分布不均 → 加剧社会经济差距 → 引发长期的阶层固化（社会话题）",
+    "writingSentence": "Unequal distribution of premium educational resources tends to widen socioeconomic disparities across different communities.",
+    "saved": false,
+    "id": 800,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "catalytic effect",
+    "subtitle": "催化作用，促进效应",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Government subsidies for clean energy have a powerful <mark>catalytic effect</mark> on private green investments.",
+    "examples": [
+      {
+        "text": "Infrastructure projects exert a catalytic effect on regional economic growth.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作经济与政府干预话题的高级名词短语。",
+    "logicChain": "政府注入关键启动资金 → 发挥强烈的催化作用 → 吸引大量民间资本跟进（经济话题）",
+    "writingSentence": "Targeted government grants for renewable energy exert a catalytic effect on private sector investments.",
+    "saved": false,
+    "id": 801,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "mitigation strategy",
+    "subtitle": "减缓策略，应急预案",
+    "category": "writing",
+    "source": "The Guardian · 2027-01-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Effective <mark>mitigation strategy</mark> is essential to combat escalating climate catastrophes.",
+    "examples": [
+      {
+        "text": "Cities must develop robust mitigation strategies against flooding.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "写作环境与政府治理话题的高分表达。",
+    "logicChain": "气候灾害威胁加剧 → 制定系统的减缓策略 → 显著降低灾害带来的经济与人员损失（环保话题）",
+    "writingSentence": "Comprehensive mitigation strategies are urgently required to minimize the catastrophic impacts of extreme weather events.",
+    "saved": false,
+    "id": 802,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "institutional inertia",
+    "subtitle": "体制因循守旧，机构惯性",
+    "category": "writing",
+    "source": "BBC News · 2027-01-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Bureaucratic red tape and <mark>institutional inertia</mark> often delay vital modernization reforms.",
+    "examples": [
+      {
+        "text": "Overcoming institutional inertia is the biggest challenge for corporate restructuring.",
+        "src": "BBC News"
+      }
+    ],
+    "note": "写作政府效率、职场与改革话题高级短语。",
+    "logicChain": "官僚作风与体制惯性盛行 → 阻碍政策高效落实 → 导致公共服务质量长期停滞不前（政府话题）",
+    "writingSentence": "Deep-seated institutional inertia frequently obstructs necessary administrative reforms within the public sector.",
+    "saved": false,
+    "id": 803,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "disproportionate burden",
+    "subtitle": "不均衡的负担，过重的负担",
+    "category": "writing",
+    "source": "The New York Times · 2027-01-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Vulnerable communities often bear a <mark>disproportionate burden</mark> of environmental pollution.",
+    "examples": [
+      {
+        "text": "Economic downturns place a disproportionate burden on low-wage workers.",
+        "src": "The New York Times"
+      }
+    ],
+    "note": "写作社会公平与环保话题经典搭配。",
+    "logicChain": "工业污染源集中于贫困社区 → 使低收入群体承担不均衡的健康负担 → 进一步加剧社会不公（社会/环保话题）",
+    "writingSentence": "Unregulated industrial emissions place a disproportionate burden on marginalized communities living near factories.",
+    "saved": false,
+    "id": 804,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "cognitive agility",
+    "subtitle": "认知敏捷度，思维灵活性",
+    "category": "writing",
+    "source": "The Atlantic · 2027-01-01",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Lifelong learning and intellectual stimulation help maintain high <mark>cognitive agility</mark> in old age.",
+    "examples": [
+      {
+        "text": "Learning a second language enhances overall cognitive agility.",
+        "src": "The Atlantic"
+      }
+    ],
+    "note": "写作教育与健康话题的高阶名词短语。",
+    "logicChain": "积极参与复杂智力活动 → 显著提升认知敏捷度 → 有效延缓老年群体智力衰退（教育/健康话题）",
+    "writingSentence": "Engaging in diverse educational pursuits fosters greater cognitive agility across all stages of human development.",
+    "saved": false,
+    "id": 805,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "commercial viability",
+    "subtitle": "商业可行性",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Many green technologies struggle to achieve long-term <mark>commercial viability</mark> without state subsidies.",
+    "examples": [
+      {
+        "text": "The startup proved the commercial viability of its software model.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作商业、科技与环保话题的高分短语。",
+    "logicChain": "缺乏政府前期政策扶持 → 导致绿色能源项目难以实现商业可行性 → 阻碍清洁技术规模化推广（科技/经济话题）",
+    "writingSentence": "Without initial state intervention, many sustainable innovations struggle to attain long-term commercial viability in competitive markets.",
+    "saved": false,
+    "id": 806,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "systemic reform",
+    "subtitle": "系统性改革",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Surface-level adjustments are insufficient; the healthcare sector requires <mark>systemic reform</mark>.",
+    "examples": [
+      {
+        "text": "True progress requires systemic reform rather than temporary fixes.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "写作政府与社会问题话题的核心高分词组。",
+    "logicChain": "小修小补无法解决根本弊端 → 必须推行深刻的系统性改革 → 彻底根除行业深层次结构性矛盾（政府话题）",
+    "writingSentence": "Superficial policy tweaks fail to resolve deep-seated issues, making comprehensive systemic reform imperative.",
+    "saved": false,
+    "id": 807,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "economic fallout",
+    "subtitle": "经济余波，经济负面影响",
+    "category": "writing",
+    "source": "BBC News · 2027-01-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Global supply chain disruptions triggered severe <mark>economic fallout</mark> for manufacturing nations.",
+    "examples": [
+      {
+        "text": "Governments introduced relief packages to cushion the economic fallout.",
+        "src": "BBC News"
+      }
+    ],
+    "note": "写作经济与灾难危机话题的高频短语。",
+    "logicChain": "突发地缘政治危机 → 引发严重的全球经济余波 → 导致多国通货膨胀率飙升（经济话题）",
+    "writingSentence": "Unforeseen international trade disputes generated widespread economic fallout, severely impacting developing nations.",
+    "saved": false,
+    "id": 808,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "cultural erosion",
+    "subtitle": "文化侵蚀，文化消亡",
+    "category": "writing",
+    "source": "The Guardian · 2027-01-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Rapid globalization often accelerates the <mark>cultural erosion</mark> of indigenous minority groups.",
+    "examples": [
+      {
+        "text": "Local traditions face severe cultural erosion in the face of mass media.",
+        "src": "The Guardian"
+      }
+    ],
+    "note": "写作文化与全球化话题的高分名词搭配。",
+    "logicChain": "西方流行文化的过度渗透 → 加剧本土传统文化的文化 erosion → 导致独具特色的地方习俗逐渐失传（文化话题）",
+    "writingSentence": "The relentless spread of globalized mass media accelerates cultural erosion among indigenous communities worldwide.",
+    "saved": false,
+    "id": 809,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "regulatory oversight",
+    "subtitle": "监管监督",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Stricter <mark>regulatory oversight</mark> is crucial to prevent corporate financial fraud.",
+    "examples": [
+      {
+        "text": "Cryptocurrency markets require stronger regulatory oversight to protect investors.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作商业、法律与政府监管话题的高级短语。",
+    "logicChain": "金融市场缺乏有效的监管监督 → 导致企业投机行为泛滥 → 最终引发系统性经济危机（经济/政府话题）",
+    "writingSentence": "Inadequate regulatory oversight within financial markets frequently creates loopholes exploited by unscrupulous corporations.",
+    "saved": false,
+    "id": 810,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "civic responsibility",
+    "subtitle": "公民责任",
+    "category": "writing",
+    "source": "The New York Times · 2027-01-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Schools should instill a strong sense of <mark>civic responsibility</mark> in young students.",
+    "examples": [
+      {
+        "text": "Voting in elections is a fundamental civic responsibility.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作教育与社会话题的高频词组。",
+    "logicChain": "学校教育忽视道德与政治素养培养 → 削弱公民的社会责任感 → 导致公众参与社区建设的积极性下降（教育/社会话题）",
+    "writingSentence": "Modern educational curricula must prioritize cultivating civic responsibility to encourage active community participation.",
+    "saved": false,
+    "id": 811,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "technological disruption",
+    "subtitle": "技术颠覆",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Artificial intelligence is causing rapid <mark>technological disruption</mark> across traditional job markets.",
+    "examples": [
+      {
+        "text": "Industries must adapt quickly to survive ongoing technological disruption.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "写作科技与职场话题的高分短语。",
+    "logicChain": "人工智能的迅猛普及带来深度技术颠覆 → 迫使传统劳动力面临失业风险 → 促使政府重组职业培训体系（科技/职场话题）",
+    "writingSentence": "Unprecedented advancements in automation trigger widespread technological disruption, rendering traditional skill sets obsolete.",
+    "saved": false,
+    "id": 812,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "natural habitat",
+    "subtitle": "自然栖息地",
+    "category": "writing",
+    "source": "The Guardian · 2027-01-01",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Deforestation destroys the <mark>natural habitat</mark> of countless endangered animal species.",
+    "examples": [
+      {
+        "text": "Conservation programs aim to preserve wildlife in their natural habitats.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作环保与生物多样性话题的基础高频短语。",
+    "logicChain": "人类疯狂进行城市扩张与伐木 → 彻底破坏野生动物的自然栖息地 → 导致物种灭绝速度加快（环保话题）",
+    "writingSentence": "Unchecked agricultural expansion encroaches upon and fragments the natural habitat of endangered wildlife.",
+    "saved": false,
+    "id": 813,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "carbon footprint",
+    "subtitle": "碳足迹",
+    "category": "writing",
+    "source": "BBC News · 2027-01-01",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Switching to electric vehicles helps individuals significantly reduce their personal <mark>carbon footprint</mark>.",
+    "examples": [
+      {
+        "text": "Corporations are under pressure to minimize their carbon footprint.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作环保与能源话题的必备高分词汇。",
+    "logicChain": "企业过度依赖化石燃料发电 → 导致其碳足迹急剧扩张 → 进一步加剧全球气候变暖趋势（环保话题）",
+    "writingSentence": "Transitioning to renewable energy sources enables manufacturing enterprises to effectively shrink their corporate carbon footprint.",
+    "saved": false,
+    "id": 814,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "public infrastructure",
+    "subtitle": "公共基础设施",
+    "category": "writing",
+    "source": "Financial Times · 2027-01-01",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Governments must allocate more funds to upgrade aging <mark>public infrastructure</mark>.",
+    "examples": [
+      {
+        "text": "Investment in public infrastructure boosts regional economic productivity.",
+        "src": "Financial Times"
+      }
+    ],
+    "note": "写作城市规划与政府财政话题的核心词汇。",
+    "logicChain": "财政预算长期投入不足 → 导致公共基础设施严重老化 → 降低城市居民的生活便利度与安全性（城市/政府话题）",
+    "writingSentence": "Chronic underfunding in public infrastructure undermines urban mobility and economic efficiency.",
+    "saved": false,
+    "id": 815,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "standardized testing",
+    "subtitle": "标准化考试",
+    "category": "writing",
+    "source": "The Atlantic · 2027-01-01",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Critics argue that <mark>standardized testing</mark> stifles creative thinking among students.",
+    "examples": [
+      {
+        "text": "Many universities are reconsidering their reliance on standardized testing for admissions.",
+        "src": "The Atlantic"
+      }
+    ],
+    "note": "写作教育话题的高频高分词组。",
+    "logicChain": "教育系统过度依赖标准化考试 → 促使学校实行填鸭式应试教育 → 抑制了学生批判性与创造性思维的发展（教育话题）",
+    "writingSentence": "An overemphasis on standardized testing often restricts educators from fostering genuine critical thinking among learners.",
+    "saved": false,
+    "id": 816,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "preventative healthcare",
+    "subtitle": "预防性医疗保健",
+    "category": "writing",
+    "source": "The New York Times · 2027-01-01",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Investing in <mark>preventative healthcare</mark> reduces the long-term burden on hospitals.",
+    "examples": [
+      {
+        "text": "Public campaigns promoting preventative healthcare save millions of lives.",
+        "src": "The New York Times"
+      }
+    ],
+    "note": "写作医疗健康与政府财政话题的高分短语。",
+    "logicChain": "政府增加对预防性医疗保健的财政投入 → 显著降低慢性疾病发病率 → 从而有效缓解国家医疗系统的财政压力（医疗话题）",
+    "writingSentence": "Prioritizing preventative healthcare significantly reduces the long-term financial burden on national medical systems.",
+    "saved": false,
+    "id": 817,
+    "date": "2027-01-01",
+    "session": "noon"
+  },
+  {
+    "term": "work-life balance",
+    "subtitle": "工作与生活的平衡",
+    "category": "writing",
+    "source": "The Economist · 2027-01-01",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Flexible working arrangements help employees achieve a healthier <mark>work-life balance</mark>.",
+    "examples": [
+      {
+        "text": "Companies that promote work-life balance enjoy higher employee retention rates.",
+        "src": "The Economist"
+      }
+    ],
+    "note": "写作职场与生活方式话题的经典高频表达。",
+    "logicChain": "职场过度加班与竞争激烈 → 破坏员工的工作与生活平衡 → 导致心理健康危机与职业倦怠现象蔓延（职场话题）",
+    "writingSentence": "Excessive working hours frequently destroy work-life balance, precipitating chronic stress and burnout among employees.",
+    "saved": false,
+    "id": 818,
+    "date": "2027-01-01",
+    "session": "noon"
   }
 ]
