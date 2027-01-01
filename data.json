@@ -17532,5 +17532,787 @@
     "id": 818,
     "date": "2027-01-01",
     "session": "noon"
+  },
+  {
+    "term": "hangxiety",
+    "subtitle": "宿醉焦虑；酒后心慌",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why can alcohol make you anxious?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfv2d",
+    "duration": "0:30",
+    "quoteMain": "Many people experience what is now known as <mark>hangxiety</mark>, where feelings of dread set in the morning after drinking.",
+    "examples": [
+      {
+        "text": "I woke up with terrible hangxiety, worrying about what I said at the party.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语谈及健康习惯或节日聚会时，形容饮酒次日清晨心理焦虑的流行地道词汇。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 819,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "regift",
+    "subtitle": "把收到的礼物转送他人",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《What makes a good gift?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pvfs6d",
+    "duration": "0:30",
+    "quoteMain": "If you receive something you do not really want, you might be tempted to <mark>regift</mark> it to an unsuspecting friend.",
+    "examples": [
+      {
+        "text": "Do you think it is acceptable to regift unwanted birthday presents?",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 1/2 谈送礼与节日习俗时非常生动的动词，指物尽其用或避免浪费的情境。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 820,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "seasonal affective disorder",
+    "subtitle": "季节性情绪失调；冬季抑郁",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《How to enjoy winter》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ptq39n",
+    "duration": "0:30",
+    "quoteMain": "The lack of sunlight during short winter days often triggers <mark>seasonal affective disorder</mark> in colder regions.",
+    "examples": [
+      {
+        "text": "Doctors often recommend light therapy for patients suffering from seasonal affective disorder.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "口语谈论气候、季节对心情与作息的影响时极为精准的医学/日常表达，缩写为 SAD。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 821,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "cash crop",
+    "subtitle": "经济作物",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《The future of Vietnam’s coffee》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0psgn8p",
+    "duration": "0:30",
+    "quoteMain": "Coffee has transformed rural livelihoods across the country, serving as a lucrative <mark>cash crop</mark>.",
+    "examples": [
+      {
+        "text": "Smallholder farmers rely heavily on cocoa as their primary cash crop.",
+        "src": "Longman Dictionary of Contemporary English"
+      }
+    ],
+    "note": "口语谈及家乡农业、乡村振兴或经济发展时非常干脆利落的用地名词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 822,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "ghosting",
+    "subtitle": "玩失踪；突然断联",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is ignoring someone ever OK?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pr6jv8",
+    "duration": "0:30",
+    "quoteMain": "Instead of having an honest confrontation, many digital daters resort to <mark>ghosting</mark> after a disagreement.",
+    "examples": [
+      {
+        "text": "Ghosting has become an unfortunate side effect of modern mobile dating apps.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 1/3 探讨人际交往、手机社交礼仪与年轻人沟通方式的高频口头词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 823,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "attention span",
+    "subtitle": "注意力持续时间",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is Gen Z getting less intelligent?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0ppzy2r",
+    "duration": "0:30",
+    "quoteMain": "Constant exposure to short-form video content has noticeably shortened the average user's <mark>attention span</mark>.",
+    "examples": [
+      {
+        "text": "Children who watch too much television often have a shorter attention span.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语中讨论数码依赖、阅读习惯与儿童专注力时几乎必用的地道名词搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 824,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "bioaccumulation",
+    "subtitle": "生物累积",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Are microplastics harming us?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pnt62q",
+    "duration": "0:30",
+    "quoteMain": "Toxins move up through marine food webs via a process known as <mark>bioaccumulation</mark>.",
+    "examples": [
+      {
+        "text": "Heavy metals are hazardous because of their bioaccumulation in human fatty tissue.",
+        "src": "Merriam-Webster Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 探讨环境污染、海洋塑料对人体危害时能展现出色词汇丰富度。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 825,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "wisdom of hindsight",
+    "subtitle": "后见之明；事后领悟的智慧",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Learning from different generations》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pmkr5c",
+    "duration": "0:30",
+    "quoteMain": "Older people can offer valuable guidance because they possess the <mark>wisdom of hindsight</mark>.",
+    "examples": [
+      {
+        "text": "With the wisdom of hindsight, it is easy to see that we made an unfortunate mistake.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 2/3 讨论向长辈请教建议、人生选择与回顾过往经验的高级措辞。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 826,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "clinical trial",
+    "subtitle": "临床试验",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Could vaccines cure cancer?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pldm3h",
+    "duration": "0:30",
+    "quoteMain": "Before any innovative mRNA therapy reaches hospitals, it must undergo an extensive <mark>clinical trial</mark>.",
+    "examples": [
+      {
+        "text": "The new drug is currently entering its final phase of clinical trials.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 聊到现代医学技术、疫苗研发与生物科技突破时极其自然的地道表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 827,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "energy-guzzling",
+    "subtitle": "耗能巨大的；高能耗的",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Is aircon the answer to a heating world?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pk7d0p",
+    "duration": "0:30",
+    "quoteMain": "Relying perpetually on <mark>energy-guzzling</mark> air conditioners only accelerates the cycle of rising temperatures.",
+    "examples": [
+      {
+        "text": "Motorists are encouraged to trade in their energy-guzzling old vehicles.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语中形容大型电器、老式燃油车或空调设施耗电/耗能严重的生动口头复合形容词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 828,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "nightcap",
+    "subtitle": "睡前酒；睡前热饮",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《What should you eat for a better night’s sleep?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0phz9z7",
+    "duration": "0:30",
+    "quoteMain": "While some enjoy a warm <mark>nightcap</mark> before bed, caffeine and heavy meals can severely impair restorative rest.",
+    "examples": [
+      {
+        "text": "He usually has a hot mug of milk as a nightcap before turning out the lights.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 1 聊夜间生活作息、睡眠改善及饮食偏好时非常具英伦文化色彩的词汇。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 829,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "hedge against inflation",
+    "subtitle": "对冲通货膨胀（的手段）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why has gold got so expensive?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pgs2w6",
+    "duration": "0:30",
+    "quoteMain": "During economic turbulence, investors reliably rush to gold as a durable <mark>hedge against inflation</mark>.",
+    "examples": [
+      {
+        "text": "Buying residential property has historically served as a reliable hedge against inflation.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语探讨理财、贵金属投资或个人金钱管理时展现学术深度和成熟思辨的绝佳搭配。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 830,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "teetotaller",
+    "subtitle": "滴酒不沾者；绝对戒酒者",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Are people drinking less alcohol?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pflmn5",
+    "duration": "0:30",
+    "quoteMain": "An increasing number of university students are deciding to become a strict <mark>teetotaller</mark>.",
+    "examples": [
+      {
+        "text": "She remained a committed teetotaller throughout her entire adult life.",
+        "src": "Longman Dictionary of Contemporary English"
+      }
+    ],
+    "note": "口语 Part 1/2 介绍自己或朋友的生活方式、不沾烟酒等健康偏好时极其地道纯正的英式名词。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 831,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "emotional turmoil",
+    "subtitle": "情感上的巨大混乱与煎熬",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why does heartbreak hurt so much?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pdc9cq",
+    "duration": "0:30",
+    "quoteMain": "Experiencing an unexpected breakup leaves people grappling with profound <mark>emotional turmoil</mark>.",
+    "examples": [
+      {
+        "text": "The family went through a long period of emotional turmoil following the tragedy.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "口语 Part 2 讲述艰难经历、压力来源或情感挫折时，比单纯使用 sad/stressed 生动深刻得多。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 832,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "phantom itch",
+    "subtitle": "幻痒（无刺激时的痒感）",
+    "category": "speaking",
+    "source": "BBC 6 Minute English · 《Why do we itch?》",
+    "sourceCode": "BB",
+    "sourceUrl": "http://www.bbc.co.uk/programmes/p0pc61lm",
+    "duration": "0:30",
+    "quoteMain": "Merely listening to someone talk about mosquitoes can trigger a distressing <mark>phantom itch</mark>.",
+    "examples": [
+      {
+        "text": "Psychological suggestion is often powerful enough to induce a phantom itch on clear skin.",
+        "src": "Merriam-Webster Dictionary"
+      }
+    ],
+    "note": "口语 Part 1/3 探讨心理暗示、生理本能或日常奇特体验时饶有趣味的细节表达。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 833,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "spur of the moment",
+    "subtitle": "一时兴起；心血来潮",
+    "category": "speaking",
+    "source": "NPR · 《Life Kit: Spontaneous Travel》",
+    "sourceCode": "NR",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "We decided on the <mark>spur of the moment</mark> to pack our rucksacks and head for the coastal trail.",
+    "examples": [
+      {
+        "text": "We hadn't planned to go away, but booked the flight on the spur of the moment.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "口语 Part 2 描述旅行、购物或突发奇想经历时极其常用的自然习语。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 834,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "cut both ways",
+    "subtitle": "有利有弊；双刃剑",
+    "category": "speaking",
+    "source": "Freakonomics Radio · 《The Hidden Side of Decision Making》",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Working remotely provides tremendous freedom, but the lack of separation can <mark>cut both ways</mark>.",
+    "examples": [
+      {
+        "text": "Publicity can cut both ways for young athletes who are unprepared for intense scrutiny.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "口语 Part 3 做正反对比论述时，替代过于陈旧的 a double-edged sword，显得更加松弛地道。",
+    "logicChain": "",
+    "writingSentence": "",
+    "saved": false,
+    "id": 835,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "precipitate a crisis",
+    "subtitle": "引发/激化危机",
+    "category": "writing",
+    "source": "The Financial Times · 《Global Economic Outlook》",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Inflexible fiscal tightening could unintentionally <mark>precipitate a crisis</mark> in municipal debt management.",
+    "examples": [
+      {
+        "text": "An unexpected collapse of the credit market threatened to precipitate a crisis across Europe.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 经济或政府类话题中，替代 cause a crisis 的高段位动宾搭配。",
+    "logicChain": "缺乏合理的公共财政缓冲 → 债务偿付负担陡增 → 引发全面的地方财政违约危机（话题：政府/经济）",
+    "writingSentence": "If municipal governments fail to maintain prudent fiscal reserves, unchecked debt accumulation may precipitate a crisis in public service provision.",
+    "saved": false,
+    "id": 836,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "exert a stabilizing influence",
+    "subtitle": "发挥稳定作用",
+    "category": "writing",
+    "source": "The Economist · 《Finance and Geopolitics》",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Independent central banks are engineered to <mark>exert a stabilizing influence</mark> on volatile commodity markets.",
+    "examples": [
+      {
+        "text": "Strong civic institutions exert a stabilizing influence throughout periods of political volatility.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 探讨政府调控、法律法规或传统文化对社会的平稳维系作用。",
+    "logicChain": "完善的社会福利安全网 → 缓解失业群体的极端焦虑 → 在经济波动期对社会治安发挥稳定作用（话题：政府/民生）",
+    "writingSentence": "A well-structured social safety net can exert a stabilizing influence on society during turbulent periods of industrial transformation.",
+    "saved": false,
+    "id": 837,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "engender disillusionment",
+    "subtitle": "导致幻灭；催生失落与不信任",
+    "category": "writing",
+    "source": "The Guardian · 《Youth Employment and the State of Modern Labor》",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Stagnating wages for university graduates inevitably <mark>engender disillusionment</mark> regarding higher education's real value.",
+    "examples": [
+      {
+        "text": "Unfulfilled campaign promises tend to engender disillusionment among ordinary voters.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 探讨教育文凭贬值、求职受挫及年轻群体心态恶化的优选书面表达。",
+    "logicChain": "学历通胀与高薪岗位短缺错配 → 青年毕业即面临低收入困境 → 催生社会成员对高等教育价值的普遍幻灭（话题：教育/就业）",
+    "writingSentence": "Persistent credential inflation paired with underemployment is liable to engender disillusionment among young graduates pursuing social mobility.",
+    "saved": false,
+    "id": 838,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "erode social cohesion",
+    "subtitle": "侵蚀社会凝聚力",
+    "category": "writing",
+    "source": "The Atlantic · 《The Fragmented Democracy》",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Extreme wealth concentration can rapidly <mark>erode social cohesion</mark> by alienating marginalized communities.",
+    "examples": [
+      {
+        "text": "Prolonged racial segregation threatens to erode social cohesion in densely populated metropolitan areas.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作探讨贫富差距、文化隔阂或网络回音室对社会整体凝聚力的破坏。",
+    "logicChain": "阶层固化阻隔流动通道 → 边缘阶层产生强烈的被剥夺感 → 最终侵蚀维系稳定的社会凝聚力（话题：社会/人口）",
+    "writingSentence": "Severe income inequality not only stifles domestic consumption but can also erode social cohesion across diverse demographic groups.",
+    "saved": false,
+    "id": 839,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "stifle intellectual curiosity",
+    "subtitle": "扼杀求知欲；抑制探索精神",
+    "category": "writing",
+    "source": "The New York Times · 《Rethinking the Rote Curriculum》",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Rigid testing frameworks often <mark>stifle intellectual curiosity</mark> in pursuit of uniform academic benchmarks.",
+    "examples": [
+      {
+        "text": "Overly prescriptive teaching methodologies can stifle intellectual curiosity in young learners.",
+        "src": "Longman Dictionary of Contemporary English"
+      }
+    ],
+    "note": "写作 Task 2 教育类高频核心句式，批判应试教育与死记硬背的绝佳语料。",
+    "logicChain": "应试导向教学过分强调机械记忆 → 学生丧失主动提问与思辨的自由 → 扼杀青少年探索未知世界的求知欲（话题：教育）",
+    "writingSentence": "Curricula tailored exclusively for standardized examinations inevitably stifle intellectual curiosity and discourage independent scholarly exploration.",
+    "saved": false,
+    "id": 840,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "foster mutual understanding",
+    "subtitle": "促进相互理解",
+    "category": "writing",
+    "source": "BBC News · 《Global Exchange Programs in Higher Education》",
+    "sourceCode": "BB",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "International student exchanges are explicitly designed to <mark>foster mutual understanding</mark> between distinct civilizations.",
+    "examples": [
+      {
+        "text": "Bilingual educational initiatives serve to foster mutual understanding within multiethnic neighbourhoods.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 探讨国际交流、多元文化主义及全球化旅游正向价值时的标配表达。",
+    "logicChain": "青年参与跨境文化交流项目 → 破除刻板印象与偏见 → 促进跨文化背景人群之间的相互理解（话题：文化/全球化）",
+    "writingSentence": "Broadening youth exchange programmes serves to foster mutual understanding and deconstruct ingrained historical prejudices among emerging generations.",
+    "saved": false,
+    "id": 841,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "curb carbon emissions",
+    "subtitle": "抑制碳排放",
+    "category": "writing",
+    "source": "The Guardian · 《The Road to Decarbonization》",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Stringent regulatory limits on coal combustion are essential to <mark>curb carbon emissions</mark> globally.",
+    "examples": [
+      {
+        "text": "Developing public rail transport is a proven method to curb carbon emissions in suburban areas.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 环保话题的核心动宾搭配，严谨克制，替换 reduce emissions。",
+    "logicChain": "政府对高耗能产业征收阶梯碳税 → 倒逼制造企业转向绿电与清洁能源 → 有效抑制全国工业碳排放总量（话题：环保/能源）",
+    "writingSentence": "Imposing progressive carbon taxes on heavy manufacturers is arguably the most decisive intervention to curb carbon emissions.",
+    "saved": false,
+    "id": 842,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "perpetuate gender inequality",
+    "subtitle": "加剧/维系性别不平等",
+    "category": "writing",
+    "source": "The Financial Times · 《Boardroom Diversity and Corporate Culture》",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "An unequal allocation of parental leave duties serves to <mark>perpetuate gender inequality</mark> in executive promotions.",
+    "examples": [
+      {
+        "text": "Entrenched cultural expectations often perpetuate gender inequality within household management.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 职场平等与社会公正话题的高频学术搭配，直指深层机制。",
+    "logicChain": "育儿负担单方面压在女性员工身上 → 导致其职业晋升遭受隐性天花板阻碍 → 最终在组织层面维系甚至加剧性别不平等（话题：职场/性别）",
+    "writingSentence": "A systemic deficiency in affordable childcare services continues to perpetuate gender inequality in high-level corporate governance.",
+    "saved": false,
+    "id": 843,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "hinder economic recovery",
+    "subtitle": "阻碍经济复苏",
+    "category": "writing",
+    "source": "The Economist · 《The Long Shadow of Supply Disruptions》",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Chronic bottlenecks in maritime transport will substantially <mark>hinder economic recovery</mark> across post-pandemic markets.",
+    "examples": [
+      {
+        "text": "Runaway interest rates threaten to hinder economic recovery by depressing consumer borrowing.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 论述贸易保护主义、供应链断裂或金融危机后果时的高度精炼表达。",
+    "logicChain": "推行保护主义关税壁垒 → 抬高进出口企业原材料成本 → 压制民间投资并阻碍宏观经济复苏（话题：经济/全球化）",
+    "writingSentence": "Unilateral trade barriers only distort market efficiency, ultimately threatening to hinder economic recovery on a worldwide scale.",
+    "saved": false,
+    "id": 844,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "pose a threat to biodiversity",
+    "subtitle": "对生物多样性构成威胁",
+    "category": "writing",
+    "source": "The Atlantic · 《Extinction in the Anthropocene》",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Unchecked commercial deforestation continues to <mark>pose a threat to biodiversity</mark> in tropical rainforests.",
+    "examples": [
+      {
+        "text": "The introduction of non-native predatory species can pose a threat to biodiversity in fragile ecosystems.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 环境与动植物保护话题必备搭配，用以清晰说明生态危机成因与结果。",
+    "logicChain": "无节制的城市蔓延蚕食原始湿地 → 动植物自然栖息地遭受破碎化割裂 → 对当地生态系统的生物多样性构成致命威胁（话题：环保/生态）",
+    "writingSentence": "Unregulated agricultural expansion fragmenting tropical forests is proven to pose a threat to biodiversity across vulnerable indigenous habitats.",
+    "saved": false,
+    "id": 845,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "broaden cultural horizons",
+    "subtitle": "拓宽文化视野",
+    "category": "writing",
+    "source": "The New York Times · 《Global Humanities in the Modern University》",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Compulsory immersion in world literature helps students to <mark>broaden cultural horizons</mark> from an early age.",
+    "examples": [
+      {
+        "text": "Living abroad for an academic semester can permanently broaden cultural horizons for undergraduates.",
+        "src": "Longman Dictionary of Contemporary English"
+      }
+    ],
+    "note": "写作 Task 2 教育与旅游类常用加分短语，替换极其单调的 open one's eyes。",
+    "logicChain": "将世界多元文化经典纳入通识教材 → 打破单一文化思维定势 → 拓宽年轻受众包容多元价值的文化视野（话题：教育/文化）",
+    "writingSentence": "Encouraging school pupils to study diverse world civilizations works effectively to broaden cultural horizons and cultivate genuine global empathy.",
+    "saved": false,
+    "id": 846,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "alleviate traffic congestion",
+    "subtitle": "缓解交通拥堵",
+    "category": "writing",
+    "source": "The Guardian · 《Cities without Cars: Urban Planning Lessons》",
+    "sourceCode": "TG",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Subsidizing light rail networks provides the most enduring mechanism to <mark>alleviate traffic congestion</mark> in city centres.",
+    "examples": [
+      {
+        "text": "Constructing dedicated bicycle expressways helped to alleviate traffic congestion during peak commuter hours.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 城市发展与市政规划类话题最标准、最符合高分规范的书面表达。",
+    "logicChain": "政府大举扩建城市轨道交通网络 → 私家车出行依赖与拥车成本增加 → 从根源上分流地面车流并缓解交通拥堵（话题：城市/交通）",
+    "writingSentence": "Expanding high-frequency subway corridors provides a permanent solution to alleviate traffic congestion in hyper-dense urban areas.",
+    "saved": false,
+    "id": 847,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "undermine academic integrity",
+    "subtitle": "损害学术诚信",
+    "category": "writing",
+    "source": "The Financial Times · 《Generative AI Inside Higher Education》",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Unregulated reliance on automated essay-writing tools threatens to <mark>undermine academic integrity</mark> across campuses.",
+    "examples": [
+      {
+        "text": "Widespread plagiarism and unauthorized collaboration inevitably undermine academic integrity.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 人工智能与大学教育话题的核心考点句式，用于批判科技滥用。",
+    "logicChain": "缺乏监管的生成式模型被滥用于撰写论文 → 抹杀真实学术科研过程与独立思考 → 严重损害高校的学术诚信体系（话题：科技/教育）",
+    "writingSentence": "The unchecked deployment of algorithmic writing software among undergraduates could fundamentally undermine academic integrity in scholarly institutions.",
+    "saved": false,
+    "id": 848,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "widen the wealth gap",
+    "subtitle": "拉大贫富差距",
+    "category": "writing",
+    "source": "The Economist · 《Capitalism and Inequality in the 21st Century》",
+    "sourceCode": "TE",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Disproportionate tax concessions granted to multinational conglomerates will only <mark>widen the wealth gap</mark>.",
+    "examples": [
+      {
+        "text": "Rapid asset price inflation during market booms tends to widen the wealth gap significantly.",
+        "src": "Collins English Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 论述税收政策、技术垄断对社会分配不均影响的高规格句式。",
+    "logicChain": "资产性收益增速远超普通劳动薪资增速 → 资本所有者财富迅速几何级累积 → 进一步拉大整个社会的贫富差距（话题：经济/社会）",
+    "writingSentence": "Allowing capital yields to continually outpace wage growth will unavoidably widen the wealth gap across stratified socioeconomic classes.",
+    "saved": false,
+    "id": 849,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "cultivate critical thinking",
+    "subtitle": "培养批判性思维",
+    "category": "writing",
+    "source": "The Atlantic · 《The Lost Art of Socratic Questioning》",
+    "sourceCode": "TA",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Engaging students in rigorous dialectical debate is the definitive way to <mark>cultivate critical thinking</mark>.",
+    "examples": [
+      {
+        "text": "Modern educational systems must actively cultivate critical thinking rather than passive information reception.",
+        "src": "Merriam-Webster Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 教育目的、课程改革论述中的极高频满分搭配。",
+    "logicChain": "推行启发式讨论与辩论型课堂教学 → 引导学生质疑未经求证的信息源 → 卓有成效地培养学生的批判性思维能力（话题：教育）",
+    "writingSentence": "Adopting project-based, open-ended seminars empowers educators to cultivate critical thinking rather than mere passive content absorption.",
+    "saved": false,
+    "id": 850,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "exacerbate social isolation",
+    "subtitle": "加剧社会孤立/人际疏离",
+    "category": "writing",
+    "source": "The New York Times · 《The Loneliness Epidemic and Digital Life》",
+    "sourceCode": "NY",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Replacing face-to-face community gatherings with algorithmic feeds tends to <mark>exacerbate social isolation</mark>.",
+    "examples": [
+      {
+        "text": "Confining elderly residents indoors can severely exacerbate social isolation and psychological distress.",
+        "src": "Oxford Learner's Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 探讨数字化生活、远程办公或老龄化社会负面影响的核心搭配。",
+    "logicChain": "沉迷虚拟社交网络导致现实人际互动匮乏 → 个体逐步丧失线下社交自信 → 最终显著加剧弱势群体的社会孤立（话题：科技/人口）",
+    "writingSentence": "Excessive reliance on virtual interactions over authentic face-to-face engagement threatens to exacerbate social isolation among vulnerable adolescents.",
+    "saved": false,
+    "id": 851,
+    "date": "2027-01-01",
+    "session": "evening"
+  },
+  {
+    "term": "promote economic growth",
+    "subtitle": "促进经济增长",
+    "category": "writing",
+    "source": "The Financial Times · 《Infrastructure Investment and Productivity》",
+    "sourceCode": "FT",
+    "sourceUrl": "",
+    "duration": "0:30",
+    "quoteMain": "Targeted public expenditure on advanced transport links will directly <mark>promote economic growth</mark> in remote provinces.",
+    "examples": [
+      {
+        "text": "Cutting bureaucratic red tape has helped to attract foreign capital and promote economic growth.",
+        "src": "Cambridge Dictionary"
+      }
+    ],
+    "note": "写作 Task 2 论述政府投资、科技创新及外资引进积极效应的书面典范搭配。",
+    "logicChain": "国家财政注资绿色基础设施建设 → 创造大量高质量工程就业岗位与商业机遇 → 持续促进欠发达地区的经济增长（话题：政府/经济）",
+    "writingSentence": "Sustained government investment in digital infrastructure will systematically spur entrepreneurship and promote economic growth across regional hubs.",
+    "saved": false,
+    "id": 852,
+    "date": "2027-01-01",
+    "session": "evening"
   }
 ]
